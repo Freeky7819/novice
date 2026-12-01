@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T03:29:11Z",
+  "checked_at": "2026-12-01T21:52:13Z",
   "sources": [
     {
       "id": "nature",
@@ -10,7 +10,7 @@
     {
       "id": "sciam",
       "ok": true,
-      "count": 28,
+      "count": 26,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
@@ -34,7 +34,7 @@
     {
       "id": "marktechpost",
       "ok": true,
-      "count": 8,
+      "count": 10,
       "feed_url": "https://www.marktechpost.com/feed/"
     },
     {
@@ -46,7 +46,7 @@
     {
       "id": "gnews-us",
       "ok": true,
-      "count": 68,
+      "count": 70,
       "feed_url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNRGxqTjNjd0VnVmxiaTFWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
     },
     {
