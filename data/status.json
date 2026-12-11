@@ -1,16 +1,15 @@
 {
-  "checked_at": "2026-12-10T07:18:26Z",
+  "checked_at": "2026-12-11T00:29:45Z",
   "sources": [
     {
       "id": "nature",
-      "ok": true,
-      "count": 75,
-      "feed_url": "https://www.nature.com/nature.rss"
+      "ok": false,
+      "warning": "ValueError"
     },
     {
       "id": "sciam",
       "ok": true,
-      "count": 39,
+      "count": 36,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
