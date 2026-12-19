@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T13:29:59Z",
+  "checked_at": "2026-12-19T17:48:52Z",
   "sources": [
     {
       "id": "nature",
@@ -10,7 +10,7 @@
     {
       "id": "sciam",
       "ok": true,
-      "count": 29,
+      "count": 30,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
@@ -45,8 +45,9 @@
     },
     {
       "id": "gnews-us",
-      "ok": false,
-      "warning": "ValueError"
+      "ok": true,
+      "count": 70,
+      "feed_url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNRGxqTjNjd0VnVmxiaTFWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": "quanta-math",
