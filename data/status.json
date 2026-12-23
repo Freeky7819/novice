@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-23T08:16:17Z",
+  "checked_at": "2026-12-23T15:54:57Z",
   "sources": [
     {
       "id": "nature",
       "ok": true,
-      "count": 42,
+      "count": 48,
       "feed_url": "https://www.nature.com/nature.rss"
     },
     {
       "id": "sciam",
       "ok": true,
-      "count": 39,
+      "count": 42,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
@@ -45,14 +45,13 @@
     },
     {
       "id": "gnews-us",
-      "ok": true,
-      "count": 70,
-      "feed_url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNRGxqTjNjd0VnVmxiaTFWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
+      "ok": false,
+      "warning": "ValueError"
     },
     {
       "id": "quanta-math",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "feed_url": "https://www.quantamagazine.org/mathematics/feed/"
     }
   ],

@@ -1,6 +1,952 @@
 {
-  "generated_at": "2026-12-23T08:16:17Z",
+  "generated_at": "2026-12-23T15:54:57Z",
   "items": [
+    {
+      "id": "005aa03a6febaf3b0cfcdc81b8f1c96cdcf4be2b",
+      "url": "https://dailygalaxy.com/2026/12/artemis-iii-rocket-heads-pad-fueling-test/",
+      "title": "NASA’s Artemis III Rocket Heads To The Pad For A Critical Fueling Test",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T15:45:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "NASA's Artemis III rocket is heading to the pad to test a fix for stubborn hydrogen leaks.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/NASAs-Artemis-III-Rocket-Heads-To-The-Pad-For-A-Critical-Fueling-Test-scaled-1.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "08e73d91204542948e96c311c18f6bee47711a65",
+      "url": "https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html",
+      "title": "A crystal with handedness could enable low-power brain-inspired computing",
+      "source_id": "physorg",
+      "published": "2026-12-23T15:40:05Z",
+      "topics": [
+        "energija",
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Conventional computers constantly move information between memory and processing units, consuming time and energy. The brain works differently: It learns by strengthening or weakening synapses, the connections between nerve cells. Brain-inspired, or neuromorphic, electronics aim to mimic this ability by bringing memory and processing closer together.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-with-handedn.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "011c7186ab7fec61a18e8875bc0491269cb148ce",
+      "url": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+      "title": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
+      "source_id": "physorg",
+      "published": "2026-12-23T15:40:01Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "A fossilized tooth found on a beach by a Suffolk schoolgirl likely came from a prehistoric steppe mammoth, according to analysis at the University of East Anglia. The fossil was discovered at Covehithe, near Southwold, by 12-year-old Jess Davey of Halesworth in Suffolk.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schoolgirls-mammoth-di.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "e0edde0e81fae2b84cb0be4d6c0af12dfec246a4",
+      "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+      "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+      "source_id": "physorg",
+      "published": "2026-12-23T15:20:05Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "The Coronagraph Instrument on NASA's Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor of more than 10 million. This surpasses the minimum level of achievement required by the agency for the instrument to be a success.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-roman-coronagrap.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "954bcfa721f72b86132ac2707fc1ae12a0a88057",
+      "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
+      "title": "Tracing how vanished oceans left their mark in Earth's mantle",
+      "source_id": "physorg",
+      "published": "2026-12-23T15:20:03Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Ancient oceans may have left a lasting mark deep within Earth, shaping both magma production and mineral deposits. In a new review, Professor Wan Bo and colleagues at the Institute of Geology and Geophysics of the Chinese Academy of Sciences (IGGCAS) trace this connection through the now-vanished Tethys oceans.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-traces-how-v.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "967a12bf8fe199aab5930416343fb42419abbd44",
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "title": "The Year Mathematics Changed Forever",
+      "source_id": "quanta-math",
+      "published": "2026-12-23T15:18:59Z",
+      "topics": [
+        "ai",
+        "matematika"
+      ],
+      "excerpt": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "a5e3d48ea084f4a1ca989fbb9185ea8dbd710cb5",
+      "url": "https://phys.org/news/2026-12-artificial-hedges-bees-pollinate.html",
+      "title": "Artificial hedges can help bees pollinate flowers",
+      "source_id": "physorg",
+      "published": "2026-12-23T15:00:08Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Picture a bumblebee leaving a patch of flowers. Her next meal may lie across an open field. Eventually she must find her way back to the nest.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bees-pollinateflowers.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "df217585ace9bc79372519e73e126640a0b7af22",
+      "url": "https://phys.org/news/2026-12-tides-dec-pacific-coast.html",
+      "title": "Near-record tides predicted for Dec. 23–26 on the U.S. Pacific Coast",
+      "source_id": "physorg",
+      "published": "2026-12-23T15:00:06Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "The California coast was pummeled by high waves in November due to \"king tides,\" the highest tides of the year, which occur when the sun, moon and Earth align and are close together. And the situation has now reached its peak.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/california-coast.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "cc19d3f1087e8856536efe8245c25e461711c324",
+      "url": "https://wccftech.com/star-citizen-alpha-5-0-step-toward-full-version-squadron-42/",
+      "title": "Cloud Imperium Games Calls The New Star Citizen Alpha 5.0 a Significant Step Toward the Full Version, Days After Dating Squadron 42",
+      "source_id": "wccftech",
+      "published": "2026-12-23T15:00:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Just days after announcing the release date of the standalone single player game Squadron 42, Cloud Imperium Games has now launched Star Citizen Alpha 5.0: New Horizons, which the studio describes as a significant step toward the long-awaited full version. This landmark patch introduces a fully realized planet, six core technology pillars, revamped mission systems, a new narrative threat, and the ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Star-Citizen-Alpha-5.0-Key-Art-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "5b0ecd584629778e280f5a6d0c9a33b0511d4d46",
+      "url": "https://dailygalaxy.com/2026/12/vertebrae-snake-47-m-year-india-15-meters/",
+      "title": "Researchers Unearthed 27 Mostly Well Preserved Vertebrae in India and They Belong to a 47 Million Year Old Snake That May Have Reached 15 Meters",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T15:00:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Paleontologists in India have pulled something remarkable out of a coal mine, and it has a famous snake looking over its shoulder. How big was it, and who gave it its name?",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Researchers-Unearthed-27-Mostly-Well-Preserved-Vertebrae-in-India-and-They-Belong-to-a-47-Million-Year-Old-Snake-That-May-Have-Reached-15-Meters-scaled-1.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "194fb7089e451d0264f7daefeda94f4b458bdf09",
+      "url": "https://wccftech.com/best-buy-ships-2700-asus-rog-zephyrus-g16-in-loose-packaging/",
+      "title": "Best Buy Allegedly Shipped $2,700 ASUS ROG Zephyrus G16 In Loose, Unprotective Packaging, With The Gaming Laptop Still Logged Under Someone’s Demo Profile",
+      "source_id": "wccftech",
+      "published": "2026-12-23T14:51:55Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "A $2,700 gaming laptop purchase would typically be accompanied by heaps of protective layers because it’s not every day that you’re daily driving a premium machine like an ASUS ROG Zephyrus G16. Unfortunately, Best Buy didn’t offer that top-tier shopping experience because, according to one customer, the gaming laptop was placed loosely inside a cardboard box lined with plastic bags alongside its ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/ASUS-Zephyrus-G16-gaming-laptop-shipped-by-Best-Buy-in-loose-retail-packaging-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "dd265137e4485719d8c067546d9d6ff0aeb50d8a",
+      "url": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
+      "title": "Let it grow, let it grow, let it grow: Mistletoe genome claims Guinness World Records title",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:45:30Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "European mistletoe (Viscum album) has been awarded a Guinness World Records title for possessing the largest genome ever sequenced and assembled at chromosome scale. The record recognizes a landmark achievement made possible by the exceptional DNA sequencing and genome assembly scientists at the Wellcome Sanger Institute and the University of Edinburgh as part of the Darwin Tree of Life Program.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/let-it-grow-let-it-gro.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "4e3dfe1f6757f2c8015a24d2bb473f4cb8a1e008",
+      "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/",
+      "title": "Carnegie Mellon’s FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI’s Skydive",
+      "source_id": "wccftech",
+      "published": "2026-12-23T14:43:21Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "The eminently flexible Qwen4-35B AI model has just gained another significant use case, courtesy of researchers at Carnegie Mellon University (CMU), who've managed to turn the versatile model into a real-time computer-use agent via the open-source stack FlashCUA. Running on a single NVIDIA B300 GPU without any additional training, the setup unlocks ~100ms end-to-end latency, making it up to twice ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_16f1535e.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "fc6b8cfaef0059b8cebfacfb9d86a56f108485e4",
+      "url": "https://phys.org/news/2026-12-electron-generates-luminescent-letters-fiber.html",
+      "title": "Electron beam generates luminescent letters on a fiber 100 times thinner than a human hair",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:40:03Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Future optical fiber networks must transmit not only classical information in the form of binary bits (1s and 0s) but also quantum information in the form of quantum bits (qubits). In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single-photon level is an important research goal. Although limited quantum networks exi",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/luminescent-letters-on.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "59032299580c93e8cabab87f0e7c3e46675ddd2a",
+      "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+      "title": "Smart plant combinations could make farming more resilient to climate change",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:40:01Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "An analysis of 12 years of farm data from western Kenya shows that push-pull farming can help make agriculture more resilient to climate change. The method, which uses different plants to repel insect pests and protect maize, produced higher maize yields than were recorded in comparison fields, even under challenging conditions of heat and rainfall.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/smart-plant-combinatio.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "16038659f1382dbf130bdd705429a196326a016e",
+      "url": "https://dailygalaxy.com/2026/12/egg-shaped-dwarf-planet-hidden-ocean/",
+      "title": "Scientists Peered Inside an Egg-Shaped Dwarf Planet Beyond Neptune, and Found Signs That It May Once Have Hidden a Liquid Water Ocean Beneath Its Ice",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T14:30:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "This planet is unlike the ones you learned about at school. Small, distant and oddly shaped, this dwarf world has kept astronomers guessing for years. Now new clues are offering a glimpse of what it may have been hiding.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Scientists-Peered-Inside-an-Egg-Shaped-Dwarf-Planet-Beyond-Neptune-and-Found-Signs-That-It-May-Once-Have-Hidden-a-Liquid-Water-Ocean-Beneath-Its-Ice-scaled.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "3e80f114999dfa4daa467f112f0d143af900771d",
+      "url": "https://phys.org/news/2026-12-people-sector-corruption.html",
+      "title": "Study examines how people judge public-sector corruption",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:20:08Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Public-sector corruption is associated with reduced trust in government and shapes citizens' experiences with public institutions. Interactions such as applying for permits or renewing licenses are linked to how people perceive public services and officials' fairness. These perceptions are also associated with social influences, personal experiences, and confidence in corruption detection and puni",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jeonbuk-national-unive-15.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "8f8a2ae91c05ee717b47e061489ee1844250438e",
+      "url": "https://phys.org/news/2026-12-male-birds-spy-neighbors.html",
+      "title": "Cheated male birds spy on their neighbors more often",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:20:06Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Curious neighbors are not exclusive to humans: Birds, too, gather information about their surroundings by visiting the nesting sites of other members of their species. In doing so, they collect information that can influence their future reproductive strategies. To better understand the significance of this behavior, a team led by Hannah Scharf from the Faculty of Biology studied the prospecting b",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/behavioral-ecology-che-1.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "292423f0ac02a78b93525ba5433cde2c02210b85",
+      "url": "https://phys.org/news/2026-12-combine-antibiotic-metals-track-drug.html",
+      "title": "Researchers combine an antibiotic with two metals that could help track the drug inside cells",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:00:04Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "A research team from the Universities of Granada and Jaén has shown that two metals can still emit light when combined with an antibiotic, even in a medium that mimics the environment around cells and contains water and other molecules that can mask their fluorescence. The study, which combined laboratory experiments with quantum chemical calculations, represents a step forward in harnessing these",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-combine-an.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "cfe270aa95f72e4fc00808f0a313959483c7c5b0",
+      "url": "https://phys.org/news/2026-12-soccer-players-corner-danger-zones.html",
+      "title": "Where soccer players first touch a corner kick matters most: Study finds three danger zones",
+      "source_id": "physorg",
+      "published": "2026-12-23T14:00:02Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "In professional football (soccer in the U.S.), teams spend hours practicing set pieces, such as throw-ins and free kicks. These are situations in which play restarts after a stoppage, giving teams an opportunity to put attacking moves they have rehearsed into practice. But when it comes to corner kicks, what are the most effective tactics for putting the opposing team's defense under pressure?",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/where-soccer-players-f.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "a8af353de3e271e1a3447d1e65283575a545e3b8",
+      "url": "https://dailygalaxy.com/2026/12/astronomers-solve-mystery-lagoon-nebula/",
+      "title": "Astronomers Finally Solve a Decades-Old Mystery Hidden Inside the Lagoon Nebula",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T14:00:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "A remarkable new map of a famous nebula has revealed why astronomers struggled for decades to measure the chemical makeup of the universe.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Astronomers-Finally-Solve-a-Decades-Old-Mystery-Hidden-Inside-the-Lagoon-Nebula-scaled-1.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "8405a71995fb873e4ae50ea70bc8cce469331cbd",
+      "url": "https://phys.org/news/2026-12-zealand-neighborhoods-hotter-planners-room.html",
+      "title": "New Zealand neighborhoods are getting hotter: Planners must make room for trees and wildlife",
+      "source_id": "physorg",
+      "published": "2026-12-23T13:40:06Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "With New Zealand potentially facing one of the hottest summers on record, urban heat is becoming a growing public health concern for city dwellers. This summer's El Niño conditions will bring new challenges to cities, both from heat and from increasingly variable weather.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-zealand-streets.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "65a2cee1b9dee000c5044797ddbde79108289e97",
+      "url": "https://dailygalaxy.com/2026/12/golden-bear-looted-tomb-with-seven-bodies/",
+      "title": "Archaeologists Found a 2,000-Year-Old Golden Bear Never Seen in the Country Before Inside a Looted Tomb, Along with Seven Bodies No One Expected",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T13:30:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Looters thought they had taken everything from this ancient tomb. They were wrong, and the tiny gold bear they missed is now puzzling the experts who opened it.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Archaeologists-Found-a-2000-Year-Old-Golden-Bear-Never-Seen-in-the-Country-Before-Inside-a-Looted-Tomb-Along-with-Seven-Bodies-No-One-Expected-scaled-1.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "3cc85b5e2d8841e386ecd0de0f5589efeabb85e7",
+      "url": "https://phys.org/news/2026-12-canada-hidden-drought-winter-great.html",
+      "title": "Canada's hidden snow drought: Is winter disappearing in the Great White North?",
+      "source_id": "physorg",
+      "published": "2026-12-23T13:20:03Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "In recent days, heavy snowfall has blanketed parts of Canada, with blizzards in Newfoundland, Alberta, Saskatchewan and Nova Scotia. However, our analysis shows that many Canadian cities have received notably less snow than usual this winter.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/canada.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "a28cd1a90c538ca2c3f036890e93e8ab27d32f43",
+      "url": "https://phys.org/news/2026-12-modular-giant-braided-molecular-architectures.html",
+      "title": "Modular self-assembly of giant braided molecular architectures from torus links",
+      "source_id": "physorg",
+      "published": "2026-12-23T13:00:05Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "The structural intricacy of braided handicrafts on the macroscale has inspired scientists to design topologically entangled supramolecular architectures at the molecular level. These three-dimensional braided molecular structures may offer hollow cavities and mechanical rigidity despite their flexible strands. However, building such an architecture at the molecular level poses serious challenges o",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/modular-self-assembly.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "558f95fb59efa89b275baf1db84df31be499b191",
+      "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
+      "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
+      "source_id": "physorg",
+      "published": "2026-12-23T13:00:01Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "The James Webb Space Telescope (JWST) has been discovering many bright galaxies that appear to be forming stars vigorously just a few hundred million years after the Big Bang. On the other hand, it has found that some early galaxies have stopped forming stars.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/2-massive-galaxies-had.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "fe4c45ff500ed1566e540eb13069a75426c60a77",
+      "url": "https://www.scientificamerican.com/article/europe-seeks-its-own-human-spaceflight-program-by-2036/",
+      "title": "Europe seeks its own human spaceflight program by 2036",
+      "source_id": "sciam",
+      "published": "2026-12-23T13:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "A space plane and crew capsules, as well as a European space station and missions to the moon, are all on the table",
+      "image": "https://static.scientificamerican.com/dam/asset/a08351f8-12ef-4389-a9ea-d27f460b153f/25995172780_9c45640416_k.jpg?m=1797879284.41&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "c7b64aae83490897daa538c72befa6f048dfb2c1",
+      "url": "https://wccftech.com/crimson-desert-dev-pearl-abyss-3-4-unannounced-games-mmo/",
+      "title": "Crimson Desert Developer Pearl Abyss Has 3-4 Unannounced Games in the Works, Including a New Project in the So-Called ‘Desert Series MMO’",
+      "source_id": "wccftech",
+      "published": "2026-12-23T13:00:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Crimson Desert developer Pearl Abyss is working on three to four unannounced games, and one of them could be a Crimson Desert MMO, based on a fresh interview. Pearl Abyss CEO Heo Jin-young spoke to Thisisgame at length about the Korean studio's plans following the highly successful launch of Crimson Desert, and it turns out the development team has begun \"full-scale planning\" of a new entry in the",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/crimson-desert-characters-1456x804.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "99d47e622a847828cbbdde1674f51ee7cb6d2387",
+      "url": "https://dailygalaxy.com/2026/12/hidden-electronic-state-never-seen-before/",
+      "title": "Researchers in Tokyo Hit a Material With Light and Discovered a Hidden Electronic State No One Had Ever Seen Before",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T13:00:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Japanese scientists have uncovered a hidden aspect of electricity by exposing a material to light. What happened in a tiny fraction of a second revealed an electronic phenomenon that had escaped observation until now.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Researchers-in-Tokyo-Hit-a-Material-With-Light-and-Discovered-a-Hidden-Electronic-State-No-One-Had-Ever-Seen-Before-scaled-1.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "50b69940e589bacac51dc24f519f9dcec604d943",
+      "url": "https://www.scientificamerican.com/article/grace-meng-explains-how-a-democratic-congress-plans-to-renew-faith-in-american-science/",
+      "title": "Grace Meng explains how a Democratic Congress plans to renew faith in American science",
+      "source_id": "sciam",
+      "published": "2026-12-23T13:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "Representative Grace Meng of New York, who will likely lead the House subcommittee overseeing the budgets of the National Science Foundation and NASA, says she plans to investigate cuts to funding and more affecting U.S. science",
+      "image": "https://static.scientificamerican.com/dam/asset/ab2d0152-645e-400e-be4c-b9892c47aef7/Grace-Meng.jpg?m=1797896679.597&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "d63f6b4165e95cb03f6ee720e30696b7456028ce",
+      "url": "https://phys.org/news/2026-12-japan-statues-reveal-politics-national.html",
+      "title": "Japan's public statues reveal the politics behind national heroes",
+      "source_id": "physorg",
+      "published": "2026-12-23T12:40:03Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Public statues are familiar features of parks, squares and streets, but the stories they tell about the past are rarely neutral. Monuments to historical figures can present simplified accounts of national history as if they were settled fact. In his article published in The Public Historian, Professor Sven Saaler from Sophia University examines how these monuments became part of modern nation-buil",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/japans-public-statues.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "f2837037d2e939d62787b6e100cb1611bb63880a",
+      "url": "https://dailygalaxy.com/2026/12/nasa-step-toward-finding-life-beyond-earth/",
+      "title": "NASA Just Took a Major Step Toward Finding Life Beyond Earth With a Remarkable Telescope Breakthrough",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T12:30:00Z",
+      "topics": [
+        "energija",
+        "vesolje"
+      ],
+      "excerpt": "NASA has overcome a major technological barrier that could reshape the search for potentially habitable worlds beyond our solar system.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/NASA-Just-Took-a-Major-Step-Toward-Finding-Life-Beyond-Earth-With-a-Remarkable-Telescope-Breakthrough-scaled-1.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "473127b58eb6da2596b4d3c6b0da0bca3573afab",
+      "url": "https://wccftech.com/two-broken-340-oneplus-phones-16gb-ram-can-run-35b-ai-model/",
+      "title": "Two Broken OnePlus Phones With 16GB RAM Purchased For Just $340 Get Turned Into A Local AI Cluster Capable Of Running A 35B LLM At 25 tok/s",
+      "source_id": "wccftech",
+      "published": "2026-12-23T12:20:24Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Two damaged OnePlus Open smartphones would typically belong in a landfill since it would be too expensive to find replacement screens, but in the age of running open-source AI models locally, these devices have found their use once more. What’s especially impressive is that both devices were picked up by one individual and linked via 2.5Gb Ethernet for only $340 just so the user could comfortably ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Two-broken-OnePlus-smartphones-with-16GB-RAM-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "243f7830b202b2f32ab319ac5ba81456bf682efd",
+      "url": "https://phys.org/news/2026-12-parents-aspirations-sons-vary-birth.html",
+      "title": "Parents' aspirations for sons vary by birth order, even where college is the prevailing ideal in rural Philippines",
+      "source_id": "physorg",
+      "published": "2026-12-23T12:20:02Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "In the Philippines, girls outperform boys on several indicators of educational participation and achievement, contrasting with the longstanding emphasis on barriers to girls' education in international development discourse. But comparisons between boys and girls may overlook differences among children of the same sex. Do parents envision the same educational future for all their children, even wh",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/philippines-1.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "71aa3854f0828a5b92faab99cc30ffbe8a03bff8",
+      "url": "https://phys.org/news/2026-12-pakistan-urban-sprawl-threatens-sea.html",
+      "title": "Pakistan's expanding urban sprawl threatens sea turtle nests",
+      "source_id": "physorg",
+      "published": "2026-12-23T12:00:06Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "In the black of night, dozens of tiny turtles shuffle toward the sea across Pakistan's sandy southern shoreline, part of a journey repeated each winter that is increasingly under threat from expanding urban areas.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/urban-expansion-from-k.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "3af618ec8dfaec9f98059d351992199cd9b3d42f",
+      "url": "https://phys.org/news/2026-12-fish-biologists-tiny-endangered-species.html",
+      "title": "Fish responders: How biologists saved a tiny endangered species after the Palisades Fire",
+      "source_id": "physorg",
+      "published": "2026-12-23T12:00:03Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Renters and homeowners weren't the only residents seeking resettlement after the 2025 wildfires. The endangered northern tidewater goby's modest Topanga home was also badly damaged during the Palisades Fire, and forthcoming winter storms further threatened to clog their lagoon with mud and debris from the newly barren hills.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fish-responders-how-bi.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "c3f9e3c73a80411ae45e44b0585dbec780a84e42",
+      "url": "https://www.scientificamerican.com/article/10-brain-discoveries-that-blew-our-minds-in-2026/",
+      "title": "10 brain discoveries that blew our minds in 2026",
+      "source_id": "sciam",
+      "published": "2026-12-23T12:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "This year we learned about psychedelic consciousness, Alzheimer’s disease, the underpinnings of language, and more",
+      "image": "https://static.scientificamerican.com/dam/asset/1f3da9b3-9f47-4872-9826-01332c12b306/brain-cutout-illustration.jpg?m=1797520785.72&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "67761d5f7f5b0218e6be0e802462427a5b471e65",
+      "url": "https://dailygalaxy.com/2026/12/dinosaur-fossil-sealed-plaster-15-years/",
+      "title": "Found in Mongolia in 2002, a Dinosaur Fossil Stayed Sealed in a Plaster Jacket for 15 Years, Then Needed Three More Years Be Ready for Study",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-23T12:00:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Some discoveries arrive with a bang. This one arrived in a plaster jacket and stayed shut for years. When scientists finally looked inside, they found something that doesn't fit the tidy tale we've been telling about how dinosaurs became birds.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Found-in-Mongolia-in-2002-a-Dinosaur-Fossil-Stayed-Sealed-in-a-Plaster-Jacket-for-15-Years-Then-Needed-Three-More-Years-of-Careful-Work-Before-Scientists-Could-Study-It-scaled.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "0fa89fe42ac13bd72ac0c0262abc253e02fbe321",
+      "url": "https://www.scientificamerican.com/article/scientists-have-chased-a-better-tuberculosis-vaccine-for-decades-two-new-shots-offer-promise/",
+      "title": "Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise",
+      "source_id": "sciam",
+      "published": "2026-12-23T12:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "More than a century after the first vaccine for TB was introduced, two promising candidates could offer better protection against the disease",
+      "image": "https://static.scientificamerican.com/dam/asset/efe28450-76fe-46f1-8263-a82bb27d4e6c/TB-bacteria.jpg?m=1797877606.272&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "77a98dc814ed36b35f84f08deec8ce5985762c8a",
+      "url": "https://wccftech.com/amd-panmnesia-cxl-3-2-multi-rack-memory-pooling/",
+      "title": "AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks",
+      "source_id": "wccftech",
+      "published": "2026-12-23T11:52:19Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Given the rapidly growing complexity of AI models, cramming more DIMMs into a single server isn't enough anymore. To dismantle this bottleneck, AMD and South Korea-based Panmnesia are now teaming up to allow EPYC CPUs across entirely different server racks to pool and share memory as one massive resource. The partnership brings an open-standard approach to massive-scale AI data centers, offering a",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_8baa3188-1-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "9860a6fa33742b7eabf0d54610a479426b767022",
+      "url": "https://wccftech.com/ex-rockstar-dev-ai-grand-theft-auto-vi-last-human-engineered-game/",
+      "title": "Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months",
+      "source_id": "wccftech",
+      "published": "2026-12-23T11:48:34Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Grand Theft Auto VI is a threshold release for open-world games for what Rockstar Games has achieved, but former Rockstar developer Joe Rubino, co-founder and creative director of CinePipeAI (an AI production automation platform), believes it will probably be the last game that's been 90% human-engineered, as even Rockstar will likely rely on generative AI for its future games, including Red Dead ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-Last-Human-Engineered-Game-1456x819.jpeg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "da12911eed1570a8c68378440540d9f2966570c6",
+      "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+      "title": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
+      "source_id": "sciam",
+      "published": "2026-12-23T11:30:00Z",
+      "topics": [
+        "ai",
+        "znanost"
+      ],
+      "excerpt": "The latest AI math achievement topples a problem that stood unsolved for more than 30 years",
+      "image": "https://static.scientificamerican.com/dam/asset/3fc464e7-bb18-4fa7-8721-b0b6cd27dca4/Mosaic-for-Beal-Conjecture-Breakthrough.jpg?m=1797982354.756&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "6300185420464b27eb5bd2c08a530d668f40b3a2",
+      "url": "https://www.scientificamerican.com/podcast/episode/why-holiday-traditions-make-us-happier-and-help-reduce-stress/",
+      "title": "Why holiday traditions make us happier and help reduce stress",
+      "source_id": "sciam",
+      "published": "2026-12-23T11:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "Discover why holiday traditions bring us closer, ease anxiety and make the season meaningful",
+      "image": "https://static.scientificamerican.com/dam/asset/cf73b486-696e-47cd-b0b1-8131c41be439/2612_SQ_WED_WINTER_HOLIDAYS.png?m=1797372017.414&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "56cc5c57ce7e3764b91aab9dabdaa22cae8bb0a7",
+      "url": "https://www.scientificamerican.com/article/asml-400-million-machine-prints-the-worlds-smallest-circuits/",
+      "title": "How ASML’s $400-million machine prints the world’s smallest circuits",
+      "source_id": "sciam",
+      "published": "2026-12-23T11:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "An optical trick borrowed from wide-screen television is ushering in a new era of chip making",
+      "image": "https://static.scientificamerican.com/dam/asset/254d0b7b-7022-4f84-859e-c35ebc5202d9/asml-high-na-euv-lithography-machine.png?m=1797968034.991&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "4bda8c52f73c4f5a3dbe7a7c472fc3d01734c032",
+      "url": "https://wccftech.com/capcom-barebones-ray-tracing-resident-evil-4-remake-full-path-tracing-nvidia-dlss-5-neural-rendering/",
+      "title": "CAPCOM Used Barebones Ray Tracing in Resident Evil 4 Remake, Yet a New PC Mod Adds Full Path Tracing and NVIDIA DLSS 5 Neural Rendering",
+      "source_id": "wccftech",
+      "published": "2026-12-23T10:59:46Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Much like the vast majority of games powered by the RE Engine, the Resident Evil 4 remake features a rather barebones implementation of ray tracing on PC with very limited scope. However, the engine's hidden path tracing features uncovered back in 2024 were overhauled on December 22, 2026, with a new mod listed as Full Path Tracing (Fixed) on Nexus Mods that makes them usable from beginning to end",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Resident-Evil-4-Remake-Full-Path-Tracing-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "6955a6f6e3fef0c42c08dd0f0c21e17b79c52533",
+      "url": "https://wccftech.com/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix/",
+      "title": "Final Fantasy VII Revelation Open-World Markers and Exploration Guidance Have Been Toned Down, as Square Enix Listened to Gamescom 2026 Feedback",
+      "source_id": "wccftech",
+      "published": "2026-12-23T10:05:52Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Final Fantasy VII Revelation's open-world exploration will be significantly improved over Final Fantasy VII Rebirth's. Not only will players have plenty of freedom exploring the game's massive world, but markers and open-world guidance provided by MAI can be toned down compared to what we as press experienced during Gamescom 2026 in August, as director Naoki Hamaguchi confirmed on December 22, 202",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation-Open-World-MAI-Toned-Down-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "a74ff3278372f949481c4710424f6bdf58525e13",
+      "url": "https://phys.org/news/2026-12-histone-shift-minutes-genes.html",
+      "title": "Histone signals shift within minutes as genes switch on and off",
+      "source_id": "physorg",
+      "published": "2026-12-23T10:00:03Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Using mouse embryonic stem cells, a research team led by Kyushu University scientists has found that modification signals of histones, the proteins that package DNA, can change near a gene on the timescale of minutes, as the gene starts or stops making RNA. Histone modification signals are often studied over the course of hours or days as cells take on specialized roles, and these new findings sho",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/signals-from-histone-m.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "48d096cd3c37e200ce4c32ef84c9d9faa99cc296",
+      "url": "https://wccftech.com/gigabyte-teases-amd-next-gen-ryzen-ai-processor-powered-aorus-master-laptop/",
+      "title": "GIGABYTE Teases AMD “Next-Gen” Ryzen AI Processor-Powered AORUS Master Laptop Ahead Of CES 2027 Debut",
+      "source_id": "wccftech",
+      "published": "2026-12-23T09:35:22Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "The company has announced that its next-generation AORUS Master laptop will be unveiled on January 5, 2027, bringing the power of Zen 6 to the table. GIGABYTE Shows Off New AORUS Master Laptop, Featuring Zen 6-Based Ryzen AI 500 Series GIGABYTE will soon transition to a new series of laptops, which will be powered by the next-gen processor family. GIGABYTE has already teased one of its high-end of",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/AORUS-Master-Zen-6-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "1dd0c42e43e2a536c49db2f33314d57b75f69515",
+      "url": "https://wccftech.com/the-legend-of-zelda-movie-first-trailer-link-stays-silent/",
+      "title": "Link Stays Silent in The Legend of Zelda Movie’s First Trailer, Keeping a 40-Year Mainline Tradition Intact Ahead of April 30, 2027",
+      "source_id": "wccftech",
+      "published": "2026-12-23T09:30:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Nintendo has released the first official trailer for the upcoming The Legend of Zelda live action feature film, generating a ton of reactions from fans, mostly of the positive kind. The movie certainly looks very high-budget, for starters, and its gorgeous real-life locations have inspired comparisons to The Lord of the Rings, especially since it was shot in New Zealand, as Peter Jackson's award-w",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Legend-of-Zelda-Trailer-1456x819.webp",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "e3384b2c643f44fcb694e7e33cf33a4b1eed60ab",
+      "url": "https://wccftech.com/intel-core-ultra-9-4950k-leak-strong-single-core-performance-vs-285k-9950x3d/",
+      "title": "Intel Core Ultra 9 4950K Scores 3,695 Points in Geekbench 6.7 Single-Core, Nearly 22% Above Core Ultra 9 285K and 17 % Above Ryzen 9 9950X",
+      "source_id": "wccftech",
+      "published": "2026-12-23T09:05:21Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "The latest entry shows a decent bump in single-core prowess for the upcoming Intel Core Ultra 9 4950K processor, which features a 28-core configuration. Geekbench 6.7 Benchmarks Put Intel Core Ultra 9 4950K 10% Ahead of its Predecessor and Competitor in Single-Core Performance With 3,695 Points With the Intel Core Ultra 4000 Series nearing its launch, the benchmarks are surfacing more frequently t",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Intel-Core-Ultra-9-4950K-desktop-CPU-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
     {
       "id": "2ff61b859353928b221c83cf77d391e4e4f99346",
       "url": "https://phys.org/news/2026-12-tax-credits-income-workers-link.html",
@@ -16,10 +962,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "8b130da17504512d369cba81b153bd5bb64541e8",
@@ -36,10 +982,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "815290ab58d26538cdeee53a8a97369cb64ca55b",
@@ -56,10 +1002,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "6baa0b7062ba6bc1d1a86e6021e0c739607ea6d5",
@@ -93,10 +1039,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "5859270597ef0d109bf85202881ee29c63d64e62",
@@ -113,10 +1059,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "7f705f6a5c74043322da4287af2d31dd9702deac",
@@ -220,10 +1166,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "7ef01f1fe3380c8d7d04c5fea4a39c62c44b7fd4",
@@ -274,10 +1220,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "ec6a0c4b5305afae0d3d3a651abcd7560b7aecf4",
@@ -311,10 +1257,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-23T08:16:17Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "b53c0f2ea72b6a077d3becce4218777091ecca9b",
@@ -714,6 +1660,128 @@
       "image_attempts": 1,
       "summary_neutral": null,
       "summary_mine": null
+    },
+    {
+      "id": "f57f31f9fe20284cac8326096c9ad1c6f5f5bb8f",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
+      "title": "Lost in the machine: what AI still can’t translate",
+      "source_id": "nature",
+      "published": "2026-12-23T00:00:00Z",
+      "topics": [
+        "ai",
+        "fizika",
+        "znanost"
+      ],
+      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "c57a079598e35dbb8a0dec5114278519e704d459",
+      "url": "https://www.nature.com/articles/d41586-026-04093-w",
+      "title": "Improving our historical record",
+      "source_id": "nature",
+      "published": "2026-12-23T00:00:00Z",
+      "topics": [
+        "fizika",
+        "znanost"
+      ],
+      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "b02d82cef1a095bc2f06269fc867bce07441ecd9",
+      "url": "https://www.nature.com/articles/d41586-026-03321-7",
+      "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "source_id": "nature",
+      "published": "2026-12-23T00:00:00Z",
+      "topics": [
+        "fizika",
+        "znanost"
+      ],
+      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "72098beef61978658d740e2e3b6ffc82c379b74d",
+      "url": "https://www.nature.com/articles/d41586-026-04105-9",
+      "title": "PubPeer to pay moderators as numbers of comments climb",
+      "source_id": "nature",
+      "published": "2026-12-23T00:00:00Z",
+      "topics": [
+        "fizika",
+        "znanost"
+      ],
+      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "6259e9b71b52976fdb4527929e27bc58845c0296",
+      "url": "https://www.nature.com/articles/d41586-026-03858-7",
+      "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+      "source_id": "nature",
+      "published": "2026-12-23T00:00:00Z",
+      "topics": [
+        "fizika",
+        "znanost"
+      ],
+      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "10168f7d707eceae72d3d03e03d6a9dfac93d65f",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "source_id": "nature",
+      "published": "2026-12-23T00:00:00Z",
+      "topics": [
+        "ai",
+        "fizika",
+        "znanost"
+      ],
+      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 1
     },
     {
       "id": "15ddf0974cdecd6225fae1eafa59ab46d9b65816",
@@ -4832,8 +5900,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-22T08:22:41Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4870,8 +5938,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-22T08:22:41Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4890,8 +5958,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-22T08:22:41Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-23T15:54:57Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -8162,999 +9230,6 @@
       "image_is_thumbnail": false,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b0c8cb45f3858f5c7db3dfff17824c0636455543",
-      "url": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
-      "title": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
-      "source_id": "physorg",
-      "published": "2026-12-21T15:00:08Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Despite Antarctica's remoteness, what happens to the icy continent and its ecosystem is deeply tied to daily life due to its global influence on the climate and nutrient flows. Its massive ice sheet and surrounding Southern Ocean regulate temperatures across the planet, and its nutrient-rich waters feed the plankton and other tiny organisms that form the foundation of marine food webs worldwide.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/embargoed-antarctic-se.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-22T21:37:33Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "3e734377587297261e79361b6b15d87bd6f797cc",
-      "url": "https://phys.org/news/2026-12-lion-bones-cuban-dictatorship-torture.html",
-      "title": "Lion bones found in ruins of Cuban dictatorship's torture center likely came from a circus",
-      "source_id": "physorg",
-      "published": "2026-12-21T15:00:01Z",
-      "topics": [
-        "energija",
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "The Peñas Altas Battery in Cuba had a long history as a coastal fortification, a military enclosure and a torture and detention center before it was demolished and replaced by an apartment building. Despite this long and varied history, the last thing archaeologists expected to discover was the remains of a lion—the first ever found at an archaeological site in the country.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lion-bones-found-in-ru.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-22T21:37:33Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "dc1adf178817fb9d27ed9f7b2e306e638acd4a45",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzlZS3BlRUZSeTM1ZVlhRG55dkVyRHp0NFJmeFVSNjZLZkp5VF92dW11bW9jbTM1ZmhURXk1cXd3aURWYVFLX2xkaVpkMG15RlhsQkNxaExGOEViNlgzRXg5eWJySXFPUS1yNy1ndmNiUHBrRXdTMGJyMF8xcFEydExPcw?oc=5",
-      "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - CNN",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T14:55:05Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "CNN",
-      "publisher_domain": "www.cnn.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "37b832646e4f400312a265a9e771b799425bead1",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2M2ZmRfNER6dmxOQjd5UFk0dUFrMm52RFZsS2N3WVRHS3RJT0RYdGpYaFUyci1mSGFqRVNHZ3pkenlhaVJRcXpua1hHaGhGMFZWVDdoUmNLd2FWaXRLWmd2SGtWXzhPRld2b1l3TDJwNm4zbVY2Z2dkYm4tWFpHNlhsN0pnUHVFdEtCNUVEMXVacjJ0TDJRYktjZUd0Mzkt?oc=5",
-      "title": "Numerous crashes, slide-offs reported as light snow falls across Maine during morning commute - WMTW",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T14:47:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WMTW",
-      "publisher_domain": "www.wmtw.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "dece596adb5cee41fae5ba549f4048a97444dd99",
-      "url": "https://phys.org/news/2026-12-routes-diamond-cubic-boron-nitride.html",
-      "title": "New routes proposed for growing diamond and cubic boron nitride wires",
-      "source_id": "physorg",
-      "published": "2026-12-21T14:40:06Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Rodney S. Ruoff, director of the Center for Multidimensional Carbon Materials within the Institute for Basic Science (IBS) and a distinguished professor at Ulsan National Institute of Science and Technology (UNIST), has proposed new experimental strategies for growing diamond and cubic boron nitride (cBN) wires.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-routes-proposed-fo.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-22T21:37:33Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "4cdce97b21d8dae647c0e799b180b9a4d8c939bb",
-      "url": "https://dailygalaxy.com/2026/12/oldest-known-neanderthal-engravings-cave/",
-      "title": "Researchers Say This French Cave Holds the Oldest Known Engravings, Made by Hand on the Wall. Did Neanderthals Leave Them?",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-21T14:35:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "On a cave wall in France, a set of lines traced by hand has researchers rethinking what they know about our ancient cousins. Who made them, and how can anyone be sure?",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Researchers-Say-This-French-Cave-Holds-the-Oldest-Known-Engravings-Made-by-Hand-on-the-Wall.-Did-Neanderthals-Leave-Them_-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "0d05c2253320e1b4215965dbfaa9df53f7f132ed",
-      "url": "https://phys.org/news/2026-12-gender-based-discrimination-banking-women.html",
-      "title": "Gender-based discrimination in banking hits women in leadership roles particularly hard, study finds",
-      "source_id": "physorg",
-      "published": "2026-12-21T14:30:01Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Women are less likely than men to advance to leadership positions in banking, but the reason does not appear to lie in their motivation, career ambitions or job performance. A University of Vaasa study covering 21 countries found that women reported experiencing gender-based discrimination particularly at higher levels of the organizational hierarchy.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/gender-discrimination-2.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-22T21:37:33Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "ee9f2182f7b537e548a5f1f2771f4803c3d9ff69",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSHNTNThTYmx0SktZOElrUEVzQ29aUjlqR0sxTXloUkFaMU95MnI0U0ZBX3VFNDJ4Z0s5dmZLcnl3aGt2bzgxaEc3MU5jSGp3bFZfeXJaMGsyelB4RE12cUJ5ell2ODV3blhhSm10MjZZX01jenc1VTFiQlBxSjZ6VkdZS2xRdGNncW1QaTg4aXQtNnZESUpDc2F0MXpzSWRuMjQwTjRSV3JSVkRtbFlaZ0d1RWhYTVRLZ0ZQWC1USWpEd1ZaTXdB?oc=5",
-      "title": "Senate passes chip export control legislation, House vote set for Monday - Yahoo Finance",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T14:29:19Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Yahoo Finance",
-      "publisher_domain": "finance.yahoo.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "6940566a5d90786f9c3a6dc93d599cbf05ccaa27",
-      "url": "https://wccftech.com/asus-rog-zephyrus-ces-2027-teaser-nova-lake-medusa-point/",
-      "title": "ASUS Teases New ROG Zephyrus Gaming Laptop Lineup For CES 2027; Intel Nova Lake, AMD Medusa Point CPU Options Expected, Along With Higher RTX 50 Series Power Limits",
-      "source_id": "wccftech",
-      "published": "2026-12-21T14:17:49Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "ASUS has kicked off the countdown to its next flagship gaming laptops, posting an official teaser video on X from the ROG Global account, confirming that a new ROG Zephyrus lineup will debut at CES 2027. Though the exact models weren’t mentioned in the small clip, we do see the company’s signature slim CNC-milled aluminum silhouette coupled with a precision-machined hinge displaying the Zephyrus b",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/ASUS-ROG-Zephyrus-2027-teaser-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "fa3e4db3898c3a9fa4b70e098d6c447354218e94",
-      "url": "https://dailygalaxy.com/2026/12/scientists-bring-worms-back-from-the-iss/",
-      "title": "Scientists Bring Microscopic Worms Back From The ISS To Investigate The Effects Of Long-Duration Missions",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-21T14:00:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "After seven months in space, microscopic worms could offer valuable insights into the future of human space exploration.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Scientists-Bring-Microscopic-Worms-Back-From-The-ISS-To-Investigate-The-Effects-Of-Long-Duration-Missions-scaled-1.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "a01f612524baaa2457d91e4c76f5687f8a35847d",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObE55TFdtTGw0cmo4c0VJaHVWd1ZzYS1xd0NMVXZBLXNPVW9Id0tReHJJSk5TNHc0RXFQVXFJX21rYTVENHhJVGxVUkpVOU9GdEQ4SFgwZTlseEZRclprOWkzRThhNkdVZjZvQU9xRkhOeVlvdG5XRENXMm5abm1iVks3UU9rSnY3UmxKMU1abVFtd2lUbHM4WG5OMXl5elBSdC05bVc4dkxQNndXLTRTdXdGZmhKS3RG?oc=5",
-      "title": "Schools are grappling with AI policies. Everyone has a different viewpoint - The Seattle Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T14:00:00Z",
-      "topics": [
-        "ai",
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The Seattle Times",
-      "publisher_domain": "www.seattletimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b382dab49b3f907d4745fe8aacd41d5c6092a990",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjRYcjNPa0xObkxQTFRTMFZvbDZDeWxMMkg2a29heWZ0QlBXZ0hPR1JjeFRMQzRLT1R0QmJyYU5NMUVIUXo2OG00MW9ibGVnQVA1ZDhuakdRUFVnU19VZnNXOU85YWxkZnRwOW1nUGRyenZ5X0JUQnlnbTNYSkh6cWg1TzdydEtqUFNlTW1rX0FrZHh00gGaAUFVX3lxTFBOREZJSjdQUlYzMkxmcVBKOG9kSEVidDNsbngxemFuRUhSeHNWM3pXOVlhdTh3dGU0T1ZVVGRrR3pKSjJaUHZpZzNYTDE1UklDampNd29YNFBIREZzLXp1bkZhS1FRa1c2cXFpakVZNC11d1FLNjBrZndsRFJyeEFLYmJ4TnU4anFZZVU3SmFmMGI0MzduYUY0UFE?oc=5",
-      "title": "Senate balks at some Trump nominees, confirming dozens of others - Fox News",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T13:36:34Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Fox News",
-      "publisher_domain": "www.foxnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "c0187a50b81a756ea79e6229f95e1f162408f4ca",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWdfWDVOTWVsbU9FQmV3WkJKbURSVmxkNWJDQjJtekJRNkdhaFgyRDhMMzFvNDZkUV9OcDF5RDVhVjgtTTNWbTc3YmRUcXdQWDJNTU9VWjdnc1JRMTZCWVUtWFlfaTJZN0oydW10SlhadTBnNXZfRmFIVFRtRmxIQ0JiRlY0OGpJX2N2TV9uSDV3dURJNzJDbTBvYzU5dTBCcnllSmVQeTJvUVpyNm5ib0hBWTBzd9IBuwFBVV95cUxPRGVYbW9LZGRLbld0VjJ1SGNiaUo5akcxUF96QjQ5Rmt4SDhEZFJadzVTNmpyWkNBZlRaU1FaNGdKSnpIY0ZtX0JmUGVXSFZoc2hOUHdQbFJIRnljSlNDcjVjRXI4ZFhaR1piSFh3MVRxT2ViX3NvLTh4QllnNlQzNGx1d196MkYyc3dFVUp4bTRPTjc1akJwMXg5TkFiazZwR0Nkek1wT0JPUjdHejQxclZFSnpiRlVrRnU4?oc=5",
-      "title": "First winter storm on the way: Heavy snow band expected through central Iowa - WHO13.com",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T13:30:07Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WHO13.com",
-      "publisher_domain": "who13.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "1c7b7ca4606167a2e12f45f8329b1541d3889bb8",
-      "url": "https://dailygalaxy.com/2026/12/volunteers-found-mystery-roman-object/",
-      "title": "Volunteers Digging Near a Roman Villa In the English Countryside Unearth a 1,700-Year-Old Mystery Object Dubbed “the Find of a Lifetime”",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-21T13:30:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "These strange objects are small, metal and covered in curious holes. The Romans clearly spent real time and skill making them, yet they left no instructions, no drawings and no written explanation",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Volunteers-Digging-Near-a-Roman-Villa-in-the-English-Countryside-Found-a-1700-Year-Old-Object-That-Archaeologists-Still-Cant-Explain-and-They-Are-Calling-It-the-Find-of-a-Lifetime-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "0543d265757a5a94477b86e58cd6740fdb93d203",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
-      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida - Al Jazeera",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T13:21:57Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Al Jazeera",
-      "publisher_domain": "www.aljazeera.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "02f4dd12c997bb4be88f4e77acffed58f800f1f6",
-      "url": "https://wccftech.com/amd-fsr-4-mod-brings-up-to-6x-multi-frame-generation-to-radeon-rx-6000-rx-7000-rx-9000-gpus-no-optiscaler-required/",
-      "title": "AMD FSR 4 Mod Brings Up To 6X Multi-Frame Generation To Radeon RX 6000, RX 7000 & RX 9000 GPUs, No OptiScaler Required",
-      "source_id": "wccftech",
-      "published": "2026-12-21T13:18:04Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "While AMD has yet to officially roll out its multi-frame generation technology, an independent developer is already bringing machine-learning-powered Multi-Frame Generation (MFG) to three generations of Radeon graphics cards through a new mod called NoExcuse. NoExcuse Unlocks FSR 4 ML Multi-Frame Generation On Older Radeon GPUs, With Multipliers Up To 6X Shared on Reddit by student developer umutc",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-10-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "fd56263e6ac9ae6511e1a686cb9e5649c8976204",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa080ZVJzUlRxOHRvMWZVdFQtVFZDOVhfQklTLUhSMmREVHhpTHh5ZnpQeHVOQlFSR2pYWmpPWWdMa1JfTy04R3U3QzlwcEhlQTE5ZjJSV1JGS01fdXNoYmRNblJsYWlWSzlNb2hQTmJ4YXA4WHAtTjdjTW5SSHJ6Q1N2VDh4TFR5c0hSZlNzSExfdFFPR05TWEtxamU1QXZSMk1nWElFbFpZdUdWX2loU3MwSFpBNlRJ0gG-AUFVX3lxTFBLc2cwTXlEdlNoZWVEcXJTNTBtc0M0WUwybTNZZTNyZ0pLQWlKOGxxWGlkOHVJaEdnb0Z1aDhCbm9ZWHBEdjBOOWthUlpQc2s0ZXM4a1htcGVlR3dFekZWNFJ0RkUzSk1lSWlnQUI3aG9xYW1IbmNEaDU2aXMwRndJeUU2REkxUjBZTDRUZ0RKc0p2TWl4blVRMWtTeS1RWDR0OUpZcExCQWRubzAtTFhRWmxwUzdtVWdXNVZFNHc?oc=5",
-      "title": "16-year-old girl on scooter killed after being struck by Virtua ambulance in Pennsauken, New Jersey - 6abc Philadelphia",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T13:18:01Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "6abc Philadelphia",
-      "publisher_domain": "6abc.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "98e1f5ecf4136f5186b3dd671ab61a61e3d6f1c6",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlkzSjJzNU11TzloSF9RZVJmbHhUYkFvbEZnZU9VVXNPbmR4aVZHN2RKMEtBa0o3QkljazZJU183S0Y4Vm8xdnNCci0wREdmbzVDdHA0UFQ0cWZFRkZ2Nk9vcVdHZjBfbFZSVzhvczRWb0pheTVwSEVUUXFwV1N4ZmEyXzZ3SjRBWXBicTlqMHdNU25lTG9fTFNYSHUwVklNelpNVEszejcxVTZ2cXfSAbMBQVVfeXFMUGxISUhlbmMzRUtUaFNaejMwR3BOc0ZEM3hwQVRWRk43UThiX1FVa3FZVlM5NHFsMHRSRGZlWlJNbDFRNVBCYl9aM2RFR0hMaFp4S29ZU3o2OWxrZE0tVy0ta0dYMWdoc3J4dDNMSlZ5WTRTYkJYUFVxaWZ3dlI3bmxmSmVqOGF0MEtPQjJadW1IUjJoMHhYYnltUXMtdjhyR2h4Y01QYTBkMWk4TEY4enRrZ2s?oc=5",
-      "title": "Off-road vehicle involved in San Fernando Valley crash that claimed 2 lives - KTLA",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T13:15:22Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "KTLA",
-      "publisher_domain": "ktla.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "e7703b67eebc4aa43efee5f3f9d35657da0e0b10",
-      "url": "https://wccftech.com/halo-movie-warcraft-tv-series-skydance-jonathan-nolan/",
-      "title": "Halo and Warcraft Swap Formats for Their Next Adaptations — Halo Film and Warcraft TV Series (Produced by Fallout’s Jonathan Nolan) in the Works at Skydance",
-      "source_id": "wccftech",
-      "published": "2026-12-21T13:15:00Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Microsoft's Xbox announced that it has extended its existing partnership with Skydance to adapt the Halo and Warcraft franchises into live-action film and TV series, respectively. The news was unveiled by Kayleen Walters, president of Xbox XP, the new division established two months ago by Xbox CEO Asha Sharma in an effort to adapt Microsoft-owned gaming franchises for other media. Walters wrote o",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Halo_Xbox_Skydance_Warcraft-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "813dd8418fe48a4d33ff9d2663e9cfb78f109c4e",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3YwRm8wUTFpbURRc0s0d2ZZVWVkWkxDUVkyckZySWdHTTBCMFNRUTNVUVF0UEVkYkFxSXpyc210UmtYcVN3dmo4OG83N0hnZHExR1RQd2RCbDNXOTV4Ml9ISlB1RmowM3BMVlZZV0MwRzc0c212bzAza1pTSS1YbDFtcU00MUx2QTcxSzhR?oc=5",
-      "title": "New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List - The New York Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T13:08:40Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "648b7f8743ba7fbfd46719e6b685fc3a03adb811",
-      "url": "https://dailygalaxy.com/2026/12/deep-sea-rocks-burst-into-flames-lab/",
-      "title": "Scientists Pulled Rocks from the Ocean Floor, and Two of Them Suddenly Burst into Flames in the Lab",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-21T13:00:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "Some rocks spend years in total darkness at the bottom of the ocean, untouched and seemingly harmless. But when a team of American scientists brought a few of them back to the lab, something happened that nobody had planned for.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Scientists-Pulled-Rocks-from-the-Ocean-Floor-and-Two-of-Them-Suddenly-Burst-into-Flames-in-the-Lab-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "62fdd474957cd1a42628f20fa01a5b7d7dac21c0",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1JZaGtITFFid2VERjlocDFyOG50Y09YZ2ZPbEZSNUNzYWM3c0tSVVJrakhUbjNPRWlNckVXd1dwMmNFb2Izc0RKZTZXU2dSd01pcW1DRmNEMVhKTE9lTWR1eGZsb3Y1SUJUYUxNa2Q4TEY4Skw4MjFzaUZiNUtiV1hyTFVtc2lYRnlXYWRSX3gxSS1YOWNvWVA4TDFObFQ1V1dRbXJhd3lSdFdGaWdQbGRlSFAtRW8?oc=5",
-      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S. - NBC News",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T12:46:44Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC News",
-      "publisher_domain": "www.nbcnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b363996acd18216d019c8c0eb7248ff898a9c931",
-      "url": "https://dailygalaxy.com/2026/12/burned-scroll-europe-oldest-surviving-book/",
-      "title": "Workers Widening a Road in Greece in 1962 Found a Burned Scroll on a Funeral Pyre, and It Turned Out to Be Europe’s Oldest Book",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-21T12:30:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "Researchers have long asked how such a priceless scroll ended up in the fire. Was it an accident? Kindling? A new study suggests something much more intentional, and the explanation may be written in the pages that escaped the flames.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Workers-Widening-a-Road-in-Greece-in-1962-Found-a-Burned-Scroll-on-a-Funeral-Pyre-and-It-Turned-Out-to-Be-Europes-Oldest-Book-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "6c2eb1187f64377f301f5994998645bb3405f953",
-      "url": "https://wccftech.com/trump-tariffs-playstation-5-owners-no-refund-judge-rules-sony/",
-      "title": "Trump’s Invalidated Tariffs Won’t Put Money Back in PlayStation 5 Owners’ Pockets, as Federal Judge Charles Breyer Rules in Sony’s Favor",
-      "source_id": "wccftech",
-      "published": "2026-12-21T12:30:00Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "This past Saturday, Judge Charles R. Breyer of the U.S. District Court for the Northern District of California ruled in favor of Sony against plaintiffs Amorey Walker, Bryce Foster-Quarles, and Jamal Quresh, who had claimed that PlayStation 5 buyers were entitled to a share of Sony's federal IEEPA tariff refunds following console price hikes. The lawsuit In re Sony Interactive Entertainment Tariff",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PS5s-HD-1456x826.jpeg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "772842d23489818d5aa97e923bf284fa7acb799c",
-      "url": "https://wccftech.com/nintendo-switch-2-homebrew-ps4-exclusive-infamous-second-son-ps-vita-2-sony/",
-      "title": "Nintendo Switch 2 Homebrew Runs PS4 Exclusive inFAMOUS Second Son, Turning Nintendo’s Handheld Into the PS Vita 2 Sony Never Made",
-      "source_id": "wccftech",
-      "published": "2026-12-21T12:20:55Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Ever since the Nintendo Switch 2 specs leaked online, the discussion on Nintendo's current-generation system has focused on how it compares to the previous-generation PlayStation 4 and Xbox One, and thus how it would handle multiplatform ports. If some of the ports released so far, like Cyberpunk 2077 and Resident Evil Requiem, didn't drive home that the Switch 2 is a more than capable system, see",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Nintendo-Switch-2-PlayStation-4-Exclusives-1456x819.jpeg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "1e39b0c04f6f3a17ed97e957e39c25352261af7b",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdk9qMlNKYzcwNDl0MjYtSE5xcGYwRF8wRFNvWWR6WVEwTkZRUkdNa28xTjBwejJQYm1UODhoOVp4Z25JcHNxX1JJUjNVdEJOUkFKWlVtbEhRTF9RSW5MZTg0OXRfZ2U2S0FDMXVVcTRkeXdsOXQ2amw3MWJkTWcxWElWTzdPUzRvcXQ1YnhoaDljdGhDdUdjMWZoZUFVSW80V1F1dzBsTmFZbEN6dVZ2Y2pIVVAyNER6dFBpN25n?oc=5",
-      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent - NPR",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T12:10:21Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NPR",
-      "publisher_domain": "www.npr.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "4dd77e73e2a7fd8243f9d5d24c64d803f46e52ff",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2s1cVdQMVdLSnItaGR5RktsZTE5QzhzUGpHdHJFejcxWGJHZTRTbmE0NERXRE9NSnMtTWlxRDhNMXFqZGhiSUNyeUFqajVIdFEwRjFpclk2YjhkSmRMYkZrQnRXMFpLUF9ZNGxzZHBxTXNUcFB6dk9GSVFlWFl3Z3J3YjlxMnE3U3V2d2hOeHZVTkQtTTl2bE9WcWxXQlhFY3MyWFRYVjdLMG10X250cdIBtgFBVV95cUxNQXpTbjZmc0RyUFcxQU5xdThmM1F3d2ducmtEMnZJRUM3dmtFVjhmR2NhQXlLWUJ5Y3FzWUgxYklCc003ZHVqajl6RWFveG44SGxja05mVHlJWWJPZ0F3bnRmbWFSZC02NXZoWnZ6dTJLVENHLVpDOVViVmFiVEt3MjFucmx3MlVTR0xPYkdIeHp3ekRKb1FucDZoTmtQSnh4ZXdjR2dQZ1JKMDdnM1dlWVdVSFhHZw?oc=5",
-      "title": "Georgia father fumes as illegal immigrant with criminal record is charged in son's road rage murder - Fox News",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T12:00:37Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Fox News",
-      "publisher_domain": "www.foxnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "1940c3df2ccc96733f787c678e9e6f49a540abef",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions - NPR",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T12:00:25Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NPR",
-      "publisher_domain": "www.npr.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "c0e657fdbb7ca1e2eaaa81e8459280ac086c77b3",
-      "url": "https://dailygalaxy.com/2026/12/roman-road-beneath-istanbul-tunnels/",
-      "title": "Archaeologists Were Looking for Ancient Water Tunnels Beneath This Cathedral In Istanbul. What They Found Instead Had Been Buried for 1,500 Years",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-21T12:00:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "For years, archaeologists have been working their way through the tunnels beneath Hagia Sophia, expecting to find the remains of an ancient water system. Then something appeared in one of the tunnels that didn't fit the pattern at all.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Archaeologists-Looking-Ancient-Water-Tunnels-Beneath-Cathedral-Istanbul.-What-They-Found-Had-Been-Buried-for-1500-Years-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "719fc87067acb2293b703cf27ab9e87eaff3cd14",
-      "url": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/",
-      "title": "Oil supplies will stay down in 2027—will CO2 emissions?",
-      "source_id": "sciam",
-      "published": "2026-12-21T12:00:00Z",
-      "topics": [
-        "znanost"
-      ],
-      "excerpt": "Supplies are crunched, and oil and gas demand is lagging, but whether future CO2 emissions will decline is less certain",
-      "image": "https://static.scientificamerican.com/dam/asset/92db4059-c212-4a92-af13-09aa17b3a269/shutterstock_2649447229.jpg?m=1797629638.179&w=1200",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-21T19:17:17Z",
-      "image_attempts": 1,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "618447e07164ea356f636de676ed753619ca7df0",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjZPNUhGOTRQVkJmRTdORXRtZXhxUFc5YXVCOFJ0UmpNTUZUZElnR2gzYkE3UDVQdlhWMW9keVNKOV9TZ1lhTmxxSzVYZHdTcm82c2RvdS1zTGx5OU1vU1BUY0V4YzBWSVVfWThPbDQ5SW9NejhsazFFQ0RIU1M2SDNZSWh0YklDRWJwT3NrRTBkVDY5a3c?oc=5",
-      "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law - The Guardian",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T12:00:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The Guardian",
-      "publisher_domain": "www.theguardian.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "6238aeb1307389863f578c22dcb1468f4e421c14",
-      "url": "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/",
-      "title": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
-      "source_id": "wccftech",
-      "published": "2026-12-21T11:45:09Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "China’s HBM manufacturers like CXMT were already facing difficulties in producing acceptable DRAM yields, and the latest decision from the U.S. is positioned to push its technological nemesis into a corner. On December 20, the U.S. Senate unanimously passed the Export Controls Modernization Act of 2026 (S.6088), a bipartisan package that folds in the Multilateral Alignment of Technology Controls o",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/China-HBM-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "90a340ccc6f39f9baef8eab75e19abd16ddd74a2",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelliTFBJNzFwUWF1UUdtZG84eldKT21TM3VxN0Z6R1A4ajh1dlVkazlpYmtGWFFGbnBxd1RyeGpyUU9EVDc5YllvOXhmZWNYYm9Vc2JlUU5WblJzTEtBRVhnVVVUVVBFTlZGWGpHaERnQk56aGt3bHQ4VFZpVnlqRkJibE9rR1hZQW1yMWFJYTJybFZsbzZaelhPYVVQTmpDRm80dFZkZmJuekFnLUtReTRuZ1dtNU5nTXBaNl9jV1Y2RkdXS0lFVQ?oc=5",
-      "title": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement - Reuters",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T11:40:35Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Reuters",
-      "publisher_domain": "www.reuters.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "4610bce58be93a60decf2ad0296aa594bb74b86b",
-      "url": "https://www.scientificamerican.com/article/what-are-the-odds-of-a-white-christmas/",
-      "title": "What are the odds of a White Christmas?",
-      "source_id": "sciam",
-      "published": "2026-12-21T11:30:00Z",
-      "topics": [
-        "znanost"
-      ],
-      "excerpt": "El Niño has put a damper on the chances of seasonal snowfall for many parts of the U.S.",
-      "image": "https://static.scientificamerican.com/dam/asset/36338eb3-e37a-483b-aa2f-7dc6d483b105/shutterstock_2699793763.jpg?m=1797616559.096&w=1200",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-21T19:17:17Z",
-      "image_attempts": 1,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "e1eb576f173a201a6022721031fff841351dd1cd",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHpKRTBYTFdnS0pQZUJxRlNOYXZ4aFlGaktjdnE1amo3M2NoU0F2aEpkbVlMaGxlMmxnZGVZOWpwcEtfQzdIVzh1ZWdvQmtZRWQ0a2M1WVFKc2dEQjNvWFJmWjJKdElCc0czWnV1eGF3R3NERHNOYjUwS0RHMkNySENwczI0YVJDQkNhTA?oc=5",
-      "title": "Andrew Mahn Appears on Russian TV After Fleeing US - Newsweek",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T11:18:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Newsweek",
-      "publisher_domain": "www.newsweek.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "864779573a9348c8be114c0145407b4d4c52ede3",
-      "url": "https://wccftech.com/the-witcher-iv-ciri-clues-shape-quests-end/",
-      "title": "In The Witcher IV, Ciri’s Reading of the Clues Will Shape How Quests End, as CD Projekt Red Moves Past Click-Every-Clue Investigations",
-      "source_id": "wccftech",
-      "published": "2026-12-21T11:17:57Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "The Witcher IV will feature more organic exploration inspired by Red Dead Redemption 2 and plenty of side content built by a dedicated team, but according to narrative director Philipp Weber, CD Projekt Red is also aiming to deepen actual role-playing by letting players' interpretations of clues change quest outcomes. \"A lot of the job of a Witcher is the research. Like, what is the thing I'm deal",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/The-Witcher-4-Investigations-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "2cd0f8fe84df4ce009114a9a97032fd4d87ad932",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlNyeDltYWFURUhTZVB0TC1LYVdZcTB2dFhTa0J5TGlrX1NtUEhyZm9jb2ZHQUxlclI1bGZkV2Z3WlBYZC1oUjFweWdtYVV3ZWpFU3BLdk13bWdXeDNkckRNak5sMmVUZlVuLXpISC1UYVIycjJJdk5maEJYM1o2RTBTUEdub0lWSDNXT3IxUnhqQkZXOUpaX3h3SlVHVnNjbDVzZF9rWTY2VmxCbnhmaW1ZcVZ6UVhBUGc?oc=5",
-      "title": "Hochul endorses Ocasio-Cortez in New York Senate race - NBC News",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T11:00:41Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC News",
-      "publisher_domain": "www.nbcnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "202f1b78e9cc39c106896c2dff73625158f12f8d",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3dWMWR4NHEtb1VQNUdnTXYyZnZ6Mm9ta1ZWcGp2emxxWTl2bUxXejViUG5iX0Q5STJaNjhUSUQyaEFaNi1XNXRqMFVHRWp5U05TTm5fOEp4YnRjSEY5MTZ1MkptM0ppMm1nX016Y1JmMDl1MkVwUVIwSUo5d056UTVqSjM?oc=5",
-      "title": "MAGA’s sharpest legal tool is now in Democratic hands - CNN",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T11:00:26Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "CNN",
-      "publisher_domain": "www.cnn.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "afb933005567719f458ef5fdfed04d51017aee0d",
-      "url": "https://www.scientificamerican.com/podcast/episode/new-covid-variant-home-alone-concussions-and-fun-science-history/",
-      "title": "New COVID variant, Home Alone concussions and fun science history",
-      "source_id": "sciam",
-      "published": "2026-12-21T11:00:00Z",
-      "topics": [
-        "znanost"
-      ],
-      "excerpt": "Why COVID is on the rise again, why the BBC once thought women shouldn’t be radio announcers, and why burglars from the popular holiday movie Home Alone make a great concussion case study",
-      "image": "https://static.scientificamerican.com/dam/asset/c2cdc65a-1946-4617-b2a9-df6e7afec149/2612_SQ_MON_DEC_21.png?m=1797620883.006&w=1200",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-21T19:17:17Z",
-      "image_attempts": 1,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3963e341e93d224340089e33974cb3769e9da76f",
-      "url": "https://www.scientificamerican.com/article/the-worlds-first-nuclear-clock-is-ticking/",
-      "title": "The world’s first nuclear clock is ticking",
-      "source_id": "sciam",
-      "published": "2026-12-21T11:00:00Z",
-      "topics": [
-        "energija",
-        "znanost"
-      ],
-      "excerpt": "With work, this could become the world’s most accurate timekeeping device",
-      "image": "https://static.scientificamerican.com/dam/asset/cb4fc554-dc5c-475b-9d14-49d37f835a74/thorium-atomic-clock.webp?m=1797620545.659&w=1200",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-21T19:17:17Z",
-      "image_attempts": 1,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "5fd8f6dc3f81d1202f5facf814bd4143ad6a3f20",
-      "url": "https://wccftech.com/harvard-researcher-claims-anthropics-claude-conjectures-are-wasting-everyones-time-after-flagging-critical-errors-within-the-100m-biology-push/",
-      "title": "Harvard Researcher Claims Anthropic’s Claude Conjectures Are “Wasting Everyone’s Time” After Flagging Critical Errors Within The $100M Biology Push",
-      "source_id": "wccftech",
-      "published": "2026-12-21T10:55:41Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Anthropic intended to shake up the relatively staid biology sphere with its collection of 270 Claude-generated hypotheses, which forms a centerpiece of its $100 million life sciences push. And yet, the so-called Claude Conjectures might end up as a bundle of damp squibs if the latest warning from a respected Harvard researcher pans out. Thousands of AI agents combed 600 billion DNA letters, and a ",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_18574acd-1-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "e690d151432d461ae81d907c953d29c2d653f676",
-      "url": "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-dark-areas-fire-orb-rt-shadows/",
-      "title": "Final Fantasy VII Rebirth Path Tracing Mod Fixes Dark Areas With a Summonable Fire Orb That Casts Real RT Shadows and Stays Out of Cutscenes",
-      "source_id": "wccftech",
-      "published": "2026-12-21T10:38:39Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "The launch date for the Final Fantasy VII Rebirth PC path tracing mod in development by Catalyst for the second entry in the Remake trilogy by Square Enix has yet to be revealed, yet it already impresses not only with its stunning lighting rework, but also with its features. Among them is one that solves a long-standing issue for path tracing mods, which would have required hours of manual tweakin",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Final-Fantasy-VII-Rebirth-Path-Tracing-Mod-Fire-Orb-1456x819.jpeg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "ad4358f7963b01def0a5f1d44033721a1a998cb9",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblJybkM3OW02N1FrSUs3WDZJMHRuZFlOdnFsNDliaHJxN1MwYU1ZV0lXeVppQlpWNHNWUDg3YUJPSVljcnI2WGZtZDFCcG1CQm8xMFo5UVN6T3VRTGltUjRMV0s4NEkyLTEtT1ZKVmJFMlVDS0taR1dVYktOUlJGZ0JRQXNQcVk4S3k0SWVmbV9SUkZGS2VBbElZRzNpVEdBN2JKcjFZZ1g2OWYxdzVBY3BR?oc=5",
-      "title": "Meet the 36-Year-Old Former Trump ‘Body Man’ Tapping Young Men’s Anger - WSJ",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:30:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WSJ",
-      "publisher_domain": "www.wsj.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "079db4562e24081dfea07a90dc6f5be2e8d0f696",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDBKR1Z0TkhsTEJnWVdxc21yU1ptanhHZTUycWpuZ3ZJYkpTejEzTEdUeWphRGNPTlpYNE1Qdm0xcHdtM2NRcFFyN3pEVTdJRzF1ZENJZ2xjWDBGNU10a2h1a0dhd1lvWkx6Z25jdHNqWm9CNlQtV1puZDVqdnUxQUhTREFhYmk1ZUM0aDU1OUhuekozNDhfT1ViUQ?oc=5",
-      "title": "Deluded Trump, 80, Melts Down Over Crackpot Theory - The Daily Beast",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:29:23Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The Daily Beast",
-      "publisher_domain": "www.thedailybeast.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "7d4eecf68a5455c2d990b88b3037b60f9d8ca8b2",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUg5bTA2dGxLZFNsTmJpNFI2ZHQzWlJyNjVuM3B4dFBiV1pPc091UGdMU1pGdDBQV1FhNDNnRXF3bHZpRWJnQ0xvRUt1R2VrS1ozNHBkd0I5eUpocUdRSlJVVUpQXzhZcW5lNXZPSzljeFlHdTk2amFIaGNQSVJiQnA3blZDOEVOaG5XbDV4VDIwcUlSN0JxYTRMTm1TSUprS1lOSllHRjFUNE85blo40gG0AUFVX3lxTFBYTjROQTFVeVpvbmdabjN0UVFQSDBuaG4weDA3dUQtcy0wZVRUdDVqQ1ZIMUw1eFA1djM4d3ZoMVp5NzZwd2VxZF9WMGlyeFdfMGxXLWdJX1lYOGtMZnBJTlQ1OW5DZzlCWFBOd1E2RWxKeE94YmpvRE0ycmI4VDZpZHZnM2NYOGgxQkRBRHA1emh6OEdUQzIxbTVwX2hrVnljT1N0MENaX1d1Z2xLalJKQnhXZg?oc=5",
-      "title": "Chicago shooting: 2 police officers shot, suspect killed in Chatham, CPD says - ABC7 Chicago",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:26:17Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "ABC7 Chicago",
-      "publisher_domain": "abc7chicago.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "a9c83c8cbe74412c6aa07ccba0e743c5db5d30ef",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnAxWjEyZ2RBU3dBdVVESjZjZ1laUXJzMUR4NGFUYVFwalV2VHJ5M1RRNGQ5SkJwaVZ3NDF6b0JTbG5qRUJwTXlpQ0pQM1F2RENIZVhmZjJYWE9pVlpSaXVvMXMtNGh6TjNMX1BRX2g2anFVVDNDNEUyV0puUUFRVFlvOEIzNTBDYjRqdmVaWHVZcXQ0LUE?oc=5",
-      "title": "Chestnuts are such a hit for Midwest farmers, they’re planting more trees to keep up - KCUR",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:07:05Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "KCUR",
-      "publisher_domain": "www.kcur.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b3bfa7894c9020643c90e572d9cd415173a3f6b1",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdU5GZWZpVy1LQkp4WW1iSFJwU1hSQ1E5ekZDbk5TOTFtMGNnQkVrWkk4VFY5aGJ0dzEzUUVJRGt0TmNZc3VEZFAwZ1RqdUVkYXo4R3h3ZWl3LWRPSFd5OGxUYWQ0VV9NOFhOanF5eGZrS3NfV2NENmxVWWhIaEM3bEpDc3BfYkc2WVdB?oc=5",
-      "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices - The New York Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:01:10Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "9e9401ff170cab38166d31a5ce3d83808954c66a",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3pxdVQwYzJKQlFXNGxYYXlSdy1TWjBMMDdZNlhlRnpYdnBJb0R3ajMxWnM0a3o1eE5uOVRMSWdEenE1WHduMlJGbF9raTBseVhpNnZ4eHRfbDBUSm5hXzU2REdaMUg4NnNqeTczNjg3WVVrc2s5aXl5RWpDczhraHFtQlJSNU1PWlM5QWNtM2Q3eEJZV3dzdTVVUnFqd3pkbnpFc2xsUXJVLXhxNzJnRnZkbEYyZw?oc=5",
-      "title": "A new generation of conservatives face an uncertain future after Trump - NPR",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:00:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NPR",
-      "publisher_domain": "www.npr.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "7173d28917222eb5f29c1dc66a49a8b3fab1a3f3",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjU4cEU1VjNEdEJNd3drM18tN1hwWEZLMFYzVC1iVTZGbVZ5T2hwbGhvZEl6aC14WU5IeENadEtGM29VYzJVMVF4cGlsZ1dyU19rSVJ2MzlYUjVsVTJiMTgwYlRVRlVmRUV5MWMyVHhIcmxfRVpBYUF5V0lycWhLdldPNy1PYVBJQ3gtSXlvSGthaTA?oc=5",
-      "title": "‘Monumental’: Energy regulator sees major power shift from permitting law - Politico",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T10:00:00Z",
-      "topics": [
-        "energija",
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Politico",
-      "publisher_domain": "www.politico.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "a371d123dc3b45faef249a2636e63008b6a35c92",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU1VwVHdhaTdEYkw4UEhtUlowUHJ2bEhraWRQZXN5em1tTnRuMUpOcUIwT0lodFIybWRHUzZpXzEtYS1yRGt6dHFTTlBEYzNOMGE1WEJaV3R1MGRNSXo2Z2NVWUlrNmRXaXJkU3U2U0RiYlFXQ2hyVDBhR2tUeGE5emdUOS0xa0VZWUJVd1FnUQ?oc=5",
-      "title": "The clock is ticking. These Democrats seem closest to a 2028 launch. - Politico",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T09:45:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Politico",
-      "publisher_domain": "www.politico.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3ffb04897075528ad4b037320e51964247db4ffb",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTAxUU9IRDNGZzMwa0t3eDJORFY3V0hOcFdTaVE2cmhSbHdQWlRldkNta2lSWDFIU1ZuSXdKaEJzWDF3ZElKcnZkVVNkRURuRlJXdzRzaXNkT0FmZzlENW00eUNYcEZTSl9GMlNxTDlhV2g0cElCSDdfb2U1b3JLZjRkNkdYZWVSS1RvWFdmV1R1TnZRTEU4TEQxdmRFMXVTR0NhTVBYTTdPUQ?oc=5",
-      "title": "‘A historic and very powerful moment’: Black women ascend Congress’ leadership ranks - Politico",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T09:45:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Politico",
-      "publisher_domain": "www.politico.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "98d3f104af9c0f2eb2589fbf61cf95372e0a1d7f",
-      "url": "https://wccftech.com/tsmc-soic-3d-packaging-memory-foundry-ai-chips/",
-      "title": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips",
-      "source_id": "wccftech",
-      "published": "2026-12-21T09:33:45Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Despite TSMC publicly maintaining that it will remain a pure wafer foundry and stay out of standard memory manufacturing, the foundry giant could be brewing something legendary behind closed doors. The latest report claims that accelerating demands from major AI customers like NVIDIA are pushing the Taiwanese wafer manufacturer toward an entirely new business model where, instead of building stand",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/TSMC-custom-3D-DRAM-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "5b4f0e65cc4945dd56f7d867a109d871e8c8e338",
-      "url": "https://phys.org/news/2026-12-displayed-precision-centuries-winter-solstice.html",
-      "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
-      "source_id": "physorg",
-      "published": "2026-12-21T09:19:27Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Rising some four stories above the Ohio River in Indiana, this pyramid-like monument still leaves archaeologists wondering just how long it took the region's early inhabitants to build the ancient earthen structure.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/winter-solstice-native.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-22T16:01:20Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "2a43296b60c109268c6dcf96b8d83dbe1d885f45",
-      "url": "https://wccftech.com/insane-ai-compression-developer-fits-an-entire-8979-parameter-neural-tts-model-inside-one-2-8-kb-qr-code-unlocking-real-time-offline-voice-ai-on-3-esp32-microcontrollers/",
-      "title": "Insane AI Compression: Developer Fits An Entire 8,979-Parameter Neural TTS Model Inside One 2.8 kB QR Code, Unlocking Real-Time Offline Voice AI On $3 ESP32 Microcontrollers",
-      "source_id": "wccftech",
-      "published": "2026-12-21T09:17:09Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Ampixa Labs is on a quest to answer a bold question: how small can a neural text-to-speech (TTS) model get while retaining utility? The results of its open-source sanoTTS project are astounding, to say the least. By aggressively pruning its 110,143-parameter English voice model, dubbed en-hfc-nano, down to just 8,979 parameters (2.8 kB), the developer managed to pack all of the neural weights and ",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_24646c6d-1-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "15b26c79a53556ef4bf396d0972b197be3d82403",
-      "url": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
-      "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
-      "source_id": "physorg",
-      "published": "2026-12-21T09:14:58Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "A fuel leak nixed SpaceX's attempt to launch its Starship rocket on Sunday afternoon.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-15.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-22T16:01:20Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "4ad736b268ee1a5851fa88bc765f5ceb539a0ae0",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM2dwaklVdXV5S0FVcWZWQVZIbDhHZ2tRdHROcjB3R1ZOcmRVb2M1UTBtRVhOWGJMSUVjbkNGYWMyR0syNXpoWmJKR01zMlZOdVlMWTJBcmpQVlh4SXZRZHgyb1FwNTZmdjdlanlDcGpqSTNXWFloQVV1T0dmNG9jcnNNVUZockVRQWdDZ2psSzBVSTZyVFZlcEVDOGFSYUhBNUotRzNuakNMNmpnYmQ2UGQ4LTZWRUU1U2Y4OVVJNWZtUW5GUUR6eWtFb3BLZ3d0aUU2N0ZqdmxkUkpkRmx3R3gtZTcya0xMajdtZXEzdER5OVRoYTNyZkdvWE5SZk54cXllR3dkSV9yMjV0VGhZSmNjV19RME0?oc=5",
-      "title": "Snow, ice trigger 500+ flight cancelations for Seattle-Tacoma International Airport - KOMO",
-      "source_id": "gnews-us",
-      "published": "2026-12-21T08:37:30Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "KOMO",
-      "publisher_domain": "komonews.com",
       "summary_neutral": null,
       "summary_mine": null
     }
