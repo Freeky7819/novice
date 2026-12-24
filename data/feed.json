@@ -1,6 +1,82 @@
 {
-  "generated_at": "2026-12-24T01:39:11Z",
+  "generated_at": "2026-12-24T08:11:00Z",
   "items": [
+    {
+      "id": "9bf58806cf435244dcc399dee9adab9057395ed6",
+      "url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+      "title": "Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm",
+      "source_id": "physorg",
+      "published": "2026-12-24T07:24:38Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "The U.S. Department of Agriculture said Wednesday that the next line of defense in the battle against the New World screwworm outbreak will be in Arizona, with a new sterile fly dispersal center filling a geographic gap as the agency works to eradicate the flesh-eating parasite.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/screwworm-sterile-flie.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "aa30d4af62232fa53c5add3292311394f59ade80",
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "source_id": "marktechpost",
+      "published": "2026-12-24T06:45:15Z",
+      "topics": [
+        "ai"
+      ],
+      "excerpt": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-1-scaled.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "f3ec4a9fc0c9e0542e5aed1878c4a6fe6a48e71a",
+      "url": "https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/",
+      "title": "First AMD Medusa Point “Ryzen AI 500” Laptop Listed Online, ASUS Zenbook S16 2027 For $3500 Features 10-Core Chip, 32 GB RAM, & An OLED Display",
+      "source_id": "wccftech",
+      "published": "2026-12-24T06:30:17Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "The first AMD Ryzen AI 500 \"Medusa Point\" laptops have started to show up at online retailers, showcasing new designs from ASUS. ASUS's Zenbook S16 Laptop Gets 2027 Update With AMD's Medusa Point \"Ryzen AI 500\" Chips Laptop manufacturers are readying their latest lineups featuring next-gen SoCs from various chip makers. We know that HP, ASUS, and Gigabyte have already teased their next-generation ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/ASUS-Zenbook-S16-2027-AMD-Medusa-Point-Ryzen-AI-500-Laptop-_F.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "12990fb5236064e7e877d65b7cafd67dc3e1e6cb",
+      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "source_id": "marktechpost",
+      "published": "2026-12-24T06:13:54Z",
+      "topics": [
+        "ai"
+      ],
+      "excerpt": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-1-1-scaled.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 1
+    },
     {
       "id": "e8e61c6f815ae51359fcd55067fa48f2e48c726d",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
@@ -152,10 +228,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "93562215a7f0bc1562decf0754c9150d5614183b",
@@ -172,10 +248,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "18ccdee00000e592db86b5325f4f9e98e28ed58a",
@@ -192,10 +268,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "b5bf16c8664e0ded6b28bf4198ed9ee2611865ca",
@@ -246,10 +322,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "87381e585b6ef3bdfb6b50aec971874180d5e96d",
@@ -300,10 +376,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "7897920cbb30ec5098768aa400d3b2f36b07dcf8",
@@ -320,10 +396,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "e0c4278a33f68f4053cf97bc6e2c2f922281b6bd",
@@ -358,10 +434,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "3e4e6126041c68581c7f0f1577469ce51b40a4fa",
@@ -413,10 +489,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "3a4e83b0015b7f6ce6925d206914708eceacfab5",
@@ -433,10 +509,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "871011c008d744101a1b669d474aa24f7b6b0daa",
@@ -470,10 +546,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-24T01:39:11Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "0d8e8053affe425093f8afdbed6dbb771b35a1d1",
@@ -3921,8 +3997,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -3958,8 +4034,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -3995,8 +4071,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4067,8 +4143,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4087,8 +4163,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4124,8 +4200,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4144,8 +4220,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4198,8 +4274,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4218,8 +4294,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4238,8 +4314,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4898,8 +4974,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -4919,8 +4995,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5007,8 +5083,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5028,8 +5104,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5048,8 +5124,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5102,8 +5178,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5173,8 +5249,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5211,8 +5287,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5232,8 +5308,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5269,8 +5345,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5345,8 +5421,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "a5b3790e10e28fcd5752a537495813520beebd84",
@@ -5366,8 +5442,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "e04f8393416c5aaf3e7037c53f91de4a5568589d",
@@ -5403,8 +5479,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "e731eb74976392aa63a01003d33293b8d98291f8",
@@ -5423,8 +5499,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "dfc8e09fd32c07b6bbcd183ad0de3eadfed04b2c",
@@ -5479,8 +5555,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "4ace68ea5c0207ec701113bb42cdcef32f70e469",
@@ -5499,8 +5575,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "afde9846797702d237ad86bcc736494826856499",
@@ -5534,8 +5610,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -5556,8 +5632,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "9c53ae8fc4ea0040564a687453eea6c6cd375a9f",
@@ -5576,8 +5652,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "9d4100a7ef4e714bb3170555262702341b341e2a",
@@ -5596,8 +5672,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "bcc029b841a7d53161ffc59392618ef8f407689f",
@@ -5616,8 +5692,8 @@
       "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null,
-      "image_tried_at": "2026-12-23T01:55:53Z",
-      "image_attempts": 1
+      "image_tried_at": "2026-12-24T08:11:00Z",
+      "image_attempts": 2
     },
     {
       "id": "39cd522a3123972734adc7637f63f6f8054dbb71",
@@ -9162,74 +9238,6 @@
       "publisher_domain": null,
       "image_tried_at": "2026-12-23T15:54:57Z",
       "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "e878fa0277ee8b776cd4ace75cba99f816c7e413",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUNaQkwzaGJCMlFTSDRkejdwMzRYU04xeUJ3YmswUVZISVpoYmJweEkzVWFUc1BPZXN1WnljVGdZU183NE1XSWRqRF9nbGhkamFZc1Q3Z1FDdG9JMnR1WUF4d0lSc3NoT28xaHpVTEFUdVlTbGRBTmhBRWN5VlNHUElzSDBfZVdkVU9FdC0zM2c4QWdIZm5KdXlWd0N6MHNlS2NYSUktREJSbmdPZmZoZ1hINXVQUdIBuwFBVV95cUxOWlhEMmVMODBBMFFiRW5fYkhZQ3Q0NEpHVGc5N3dpOUlzUFVsQ3FEWHlENmVlSE1nUDRUS3FhaE84WHd3bWFFaGxaekJtcmlnLWRnc3Fzc282Q0dza1NYcldzM0dsSkN0dFBqa2NFN214Z21ZMjJKSGhoQ3dFYWRYUldibEd0c212LWNHYzFucFVVUEVLVDhjbkg0bjZOSkZZVVZLdXk4QzdQSmdPLWxKNVR4SWlGZGQzeUpF?oc=5",
-      "title": "West Hollywood assault victim describes terrifying attack; suspect photos released - KTLA",
-      "source_id": "gnews-us",
-      "published": "2026-12-22T06:47:40Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "KTLA",
-      "publisher_domain": "ktla.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "e66ed0aa3f4ff15b713ef069e94a83d3132a0ef5",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVDRGUUdfMW0tN2xWMGlvQlpyNDFJM1NYdnhrSUpPdmpmcUI5NGlFeEd3SXdsV282cU83a3puWklIdkVWZG1TbElOQ3g4SFFza0RYOG5vRXhoeV9kSWJiT3dmbm4yQjc4RTVyT2Vpd2x4NzVxQXVhdHNKTFVxU3lwSm9XSHdPODNBYVBYZDJZZEdnU0MyVEFEZlJrYUJBa3E3eGI0aXJYM0UzNms?oc=5",
-      "title": "Former Trump aide tests if online popularity can support a presidential bid - The Washington Post",
-      "source_id": "gnews-us",
-      "published": "2026-12-22T05:19:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The Washington Post",
-      "publisher_domain": "www.washingtonpost.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3743fe95abd2aa604f707ba8502cb339d699cb59",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc3dwZk5ydGtpWWYxQVgyLVM0V3VkenRla0RpaHlpMkI2RUlNMEczRFlpQ2xGMk1ZMnBGeFhYeGk1OV9lSnlhX2dUeF9BU00xdTBCOURjOUROdVhsRmZSZmYzRTJOQW0yZl84Qms2ZTZicFFqcGhKUzFUajJqM3MtWW45X3RaYUdSb3RxUklhRkJKRFloTEZjbzBreVNPN0JzWGhHOXdfNTNxemxiSGlHc0c4M29ocWVZbmxhdE0wZWs1OGRqN2xyRmVKT0JuOXdSS0h4SmFjS1UtRmc?oc=5",
-      "title": "Localized lake effect snow likely for some on Christmas - WGRZ",
-      "source_id": "gnews-us",
-      "published": "2026-12-22T05:19:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WGRZ",
-      "publisher_domain": "www.wgrz.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "0b9cdfd7fd2c0d3721b0dcb09c55cf9ce391cd4d",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0?oc=5",
-      "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole - AP News",
-      "source_id": "gnews-us",
-      "published": "2026-12-22T04:57:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "AP News",
-      "publisher_domain": "apnews.com",
       "summary_neutral": null,
       "summary_mine": null
     }
