@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T02:11:18Z",
+  "checked_at": "2026-12-27T09:09:01Z",
   "sources": [
     {
       "id": "nature",
@@ -9,7 +9,7 @@
     {
       "id": "sciam",
       "ok": true,
-      "count": 38,
+      "count": 39,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "marktechpost",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "feed_url": "https://www.marktechpost.com/feed/"
     },
     {
