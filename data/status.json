@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T18:26:26Z",
+  "checked_at": "2026-12-29T02:02:22Z",
   "sources": [
     {
       "id": "nature",
@@ -44,9 +44,8 @@
     },
     {
       "id": "gnews-us",
-      "ok": true,
-      "count": 70,
-      "feed_url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNRGxqTjNjd0VnVmxiaTFWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
+      "ok": false,
+      "warning": "ValueError"
     },
     {
       "id": "quanta-math",
