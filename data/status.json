@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T11:02:54Z",
+  "checked_at": "2026-12-30T18:38:05Z",
   "sources": [
     {
       "id": "nature",
@@ -10,7 +10,7 @@
     {
       "id": "sciam",
       "ok": true,
-      "count": 32,
+      "count": 25,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": "quanta-math",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "feed_url": "https://www.quantamagazine.org/mathematics/feed/"
     }
   ],
