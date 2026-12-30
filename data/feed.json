@@ -1,6 +1,244 @@
 {
-  "generated_at": "2026-12-30T03:21:39Z",
+  "generated_at": "2026-12-30T11:02:54Z",
   "items": [
+    {
+      "id": "a4415335c44bd04629b6bad23d1fc1f8bbe07405",
+      "url": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "source_id": "physorg",
+      "published": "2026-12-30T11:00:04Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jaguar-spotted.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-30T11:02:54Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "6ec630a529aa45b6a9753bff1dbc0db718c7007b",
+      "url": "https://www.scientificamerican.com/podcast/episode/what-the-biggest-science-stories-of-2026-were-and-what-they-mean-for-2027/",
+      "title": "What the biggest science stories of 2026 were, and what they mean for 2027",
+      "source_id": "sciam",
+      "published": "2026-12-30T11:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "Science had quite the year. Here’s what shook 2026 and why 2027 could be even wilder",
+      "image": "https://static.scientificamerican.com/dam/asset/8e7c79c5-93ea-4a0f-8c08-9325b9b63e5f/2612_SQ_WED_2026.png?m=1798564399.561&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-30T11:02:54Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "0b887accaab379de5bc757fb57510a06baf3ec78",
+      "url": "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027/",
+      "title": "How the super El Niño will define 2027",
+      "source_id": "sciam",
+      "published": "2026-12-30T11:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "The record-breaking El Niño that shaped much of 2026 may have even more influence in 2027",
+      "image": "https://static.scientificamerican.com/dam/asset/5e08fc15-86cc-4905-8bbc-cb7ac347fc66/snapshot-2026-12-20.jpeg?m=1797971594.054&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-30T11:02:54Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "e9d681eb1bf82e2dcaae062060da370b730830be",
+      "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+      "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+      "source_id": "marktechpost",
+      "published": "2026-12-30T10:56:04Z",
+      "topics": [
+        "ai"
+      ],
+      "excerpt": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "4ab46cc4aac5da0f14a0023e76ef5cd18deaa54d",
+      "url": "https://wccftech.com/fromsoftware-elden-ring-expansion-the-long-night-dark-souls-nightreign/",
+      "title": "FromSoftware’s Elden Ring Fan Expansion The Long Night Opens 4 New Realms Including Lothric, as Dark Souls Bosses Return Alongside Nightreign’s Nightlords",
+      "source_id": "wccftech",
+      "published": "2026-12-30T10:43:20Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "A massive fan-made Elden Ring PC expansion and overhaul called Elden Ring: The Long Night launched in early access on December 29, 2026, bringing over features and mechanics from Elden Ring Nightreign and Dark Souls III to deliver the culmination of the latest games released by FromSoftware. \"Play through Elden Ring and Shadow of the Erdtree as any of Nightreign's ten Nightfarers. Discover an enti",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Elden-Ring-The-Long-Night-Fanmade-Expansion-1456x818.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "47f585531942befed27e56a7c32939a96b2cb012",
+      "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "source_id": "marktechpost",
+      "published": "2026-12-30T10:43:15Z",
+      "topics": [
+        "ai"
+      ],
+      "excerpt": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost .",
+      "image": "https://www.youtube.com/embed/qyXYZVHlVHY",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "37046f940ac1a2085f7d719238ad1a2199ad60c3",
+      "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
+      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
+      "source_id": "physorg",
+      "published": "2026-12-30T10:38:01Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/environment-indoor-cri.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-30T11:02:54Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "86e8ae0115fa942769d4b23e88feb0ccadd9136f",
+      "url": "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/",
+      "title": "Supposed CPU-Z Screenshot Reveals 16+32+4 Core Configuration For Flagship Ultra 9 4990X BFC Alongside A Whopping 474 W TDP And Up To 5.7 GHz",
+      "source_id": "wccftech",
+      "published": "2026-12-30T10:28:04Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Apart from seeing the CPU in action, we got to know its specifications from a leaked CPU-Z screenshot, which confirms earlier speculations and reports. Core Ultra 9 4990X BFC Reportedly Brings 52 Cores, Up To 5.7 GHz Boost, and 288 MB of bLLC Cache, as Seen in Leaked CPU-Z Screenshot (We can't confirm whether this is a real or a fake screenshot. So, take this leak with a grain of salt) Prominent l",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Intel-Nova-Lake-CPU-Die-Shot-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "626acf5398d6234f80b2d264fb0c408111d1d310",
+      "url": "https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns/",
+      "title": "NVIDIA Patents AI-Controlled Swiveling Coolant Nozzles To Snipe Hotspots That Liquid Baths Miss, Preventing Server Meltdowns",
+      "source_id": "wccftech",
+      "published": "2026-12-30T09:39:32Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Standard immersion cooling has a huge drawback: stationary dielectric liquid is a lot less adept at removing heat from AI servers, especially for smaller server components that lack dedicated cold plates, which then necessitates the incorporation of an air cooling element into the proverbial mix. Fortunately, a newly granted NVIDIA patent now offers a viable solution, one that uses AI-driven nozzl",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_4f3d2898-1-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "f1616589e02433c0292b84fa8830a629080fabe0",
+      "url": "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/",
+      "title": "Intel Flagship Nova Lake Core Ultra 9 4990X BFC Dismantles Ryzen 9 9950X3D2 And Threadripper 9960X In CPU-Z, While Also Breaking The 1,000 Points Single-Core Barrier",
+      "source_id": "wccftech",
+      "published": "2026-12-30T09:39:29Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "The Nova Lake flagship CPU was spotted at CPU-Z, beating the flagship Zen 5 desktop processor in both single- and multi-core tests. Intel Core Ultra 9 4990X BFC Spotted in CPU-Z, Breaking the 1,000 Points Barrier in Single-Core, While Delivering a Staggering 44,908 Points in Multi-Core Test Intel's upcoming Nova Lake flagship is looking like quite a monstrous chip according to the latest leaked be",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/06/Nova-Lake-LGA-1954-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "c68b5a1245aec6aa04ecaeb416bfe10b2bc0046d",
+      "url": "https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom/",
+      "title": "Star Citizen Will Get CIG’s Full Focus After Squadron 42’s Release, with RTGI, Star Hair, Maelstrom Physics and Much More on the Way",
+      "source_id": "wccftech",
+      "published": "2026-12-30T09:00:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Just a few days after the release of Star Citizen Alpha 5.0, Cloud Imperium Games founder Chris Roberts published his annual 'Letter from the Chairman' blog post, in which he recounts the progress on the game (and Squadron 42) made during the year and looks ahead to what's next. Starting off, Roberts shared his joy at being able to finally allow select fans and content creators to play Squadron 42",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Star-Citizen-Alpha-5.0-HD-1456x819.jpeg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "bfb2e796f387fcd0c3d8d541b13576d746a59b47",
+      "url": "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/",
+      "title": "Moore Threads MTT S180 Disappoints In 3DMark Speed Way Benchmark, Performs Way Below NVIDIA’s RTX 5080, Results On Par With An RTX 4060 Ti",
+      "source_id": "wccftech",
+      "published": "2026-12-30T08:02:03Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "China’s Moore Threads unveiled the MTT S180 yesterday with a whopping 96GB of VRAM, with the company claiming that the GPU could deliver 7x better performance than NVIDIA’s RTX 5080 in local AI. While the aforementioned remark could be true thanks to the massive levels of video framebuffer at the GPU’s disposal, the MTT S180 struggles immensely in the latest 3DMark Speed Way test, where it barely ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Moore-Threads-MTT-S180-GPU-1-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "93c03c5527971ea4c7f3528990112f6d8f89ce2a",
+      "url": "https://wccftech.com/meta-ai-chief-alexandr-wang-leaked-audio-apology/",
+      "title": "Meta’s AI Chief Alexandr Wang Was Caught Calling Humans “Retards” In Leaked Audio; Issues Apology By Saying The Remarks Were “Totally Dumb And Wrong”",
+      "source_id": "wccftech",
+      "published": "2026-12-30T07:22:55Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Alexandr Wang, the 29-year-old executive spearheading Meta’s AI division, has issued a public apology after leaked audio from a private event surfaced, capturing Wang making distasteful remarks about humanity’s intelligence and what the future holds for artificial intelligence. Speaking to a room full of startup founders in a 45-minute recording reviewed by The New York Times, Wang declared, “We’r",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Metas-AI-Chief-Alexandr-Wang-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
     {
       "id": "7afcab71b3069fe7c5025c95bc9510f929b96b7c",
       "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
@@ -16,10 +254,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-30T03:21:39Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "de54d5d6b9bc09e5cecf9fb507cf5fc72fe6a40b",
@@ -206,10 +444,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-30T03:21:39Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "2bb72f944bf8230b2f55227dadd24e89498b4c3c",
@@ -346,10 +584,10 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-30T03:21:39Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "8fb8c918c447d13b7760ea85a31b786821caa29d",
@@ -3365,8 +3603,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-29T09:49:44Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-30T11:02:54Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -8653,233 +8891,6 @@
       "image_is_thumbnail": false,
       "publisher": "WMTW",
       "publisher_domain": "www.wmtw.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b54c267c8c6626649dd92c5d22f6a26c0339ccf3",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR4UEs3V28teVpVOHR3aDljRHRDUFNzWGQ2VGxtVkdCMmdtM0FaNjJuOHU5RmpvcU1mU1lsSVRSQU5DWC0wVjBBdkRLT2VPQ0g4VDFVTnFVZEJrYzBzbUNUMFdXaFhtTjFkN3U0anV0ajUzczVBWVVyN3ZONGJ4TVY1NWhLRzlwVlR2ZkVsT2x6akx6YTRwV3RuNGE5NjJ2cmpqM1B3?oc=5",
-      "title": "Doctors worry that children glued to screens during school may be damaging their eyes - NBC News",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T12:00:42Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC News",
-      "publisher_domain": "www.nbcnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b36e98376fc70d11d0c20751f2c81e2fc2a7619f",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc25JcEZudy1Pb3QtcDJmTHotT3lLSWJrUUhVVUhJQ3loeXk2VHh0ZzJxd2otOXlvN1VtTmctTXE1WW5uYUVUY01HVUh1Qy0tSHRudnNvRWVEMGprczV0YUFlRDdZdGpMMndCVTcxeVhZU1NfOFBMUkJTZ2E2d1JvNU9La3ZyaExOcmNPOE94UWVZU2Zr0gGoAUFVX3lxTE5DeXpuWUh0LTZYcXlhY3paSVZ1cC1TdjhzdklMNDdnTktHUFoxQVRkazdrS0phUWV5NEpOODBqMFRmWjNlU2tUWm9UWGJDeHczdWM0blhRMzNkS0hJbW5KZVliLVdRM05qOEFJNk5lMFVRSHNQbHhhNG1za2toNDBVVTJMLVFtazFqOHZFbm50M09udkR3LVN3U2YtQjd5dG8yZDRhQlBCcQ?oc=5",
-      "title": "Several people injured in overnight shooting in Central Lubbock - KCBD",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T12:00:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "KCBD",
-      "publisher_domain": "www.kcbd.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "375d49cf47b66941f304ef16721875df72dec195",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSEFXX3J4WG9TVlFwcWtrNGNHZ3FqYXJ5LU9YdEdNWnQ3aTc2RG5DS1gtMnpFTzl2Q1BhZHhoeTNDVVdxYk9JS2RrZDU1aTZxaGNEQlJyS2hnNG1ZVVNCcGVvYU9YRV90U1VYVDFOaWlqUnI5TUd5OXVpUjJfRUpHVENuMERSUnFDSkRtNzdaeExBTk5WSWVtWk1QMHJLQTBlalpIdGVuSGw?oc=5",
-      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared - NPR",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T12:00:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NPR",
-      "publisher_domain": "www.npr.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "1bba5b96746866e07f611e70084fe9c553ce835b",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFZElVRHpaUEM1anpPTkF2ZHN2M2UyTG5xcXQwQmtRWjVPZGcwNl90Qk51NFJmQVVNUnZsTFpuZlF2a3RhZVBJa19DQ3EwNUFfX29BbXg4VGFvbmpoUWpCOHlMMTc5OUlheWpNY09SSDRTYi0wUEJGWmhJTUo?oc=5",
-      "title": "Silicon Valley’s defense startups worry their Trump bet might go bust - Politico",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T12:00:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Politico",
-      "publisher_domain": "www.politico.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "c3832bee3e7dda93b699a52ee3e455144f3a761d",
-      "url": "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon/",
-      "title": "FLEXTAILGEAR MB200 Cordless Electric Air Duster Drops 33 Percent To $39.99 On Amazon, Packing A 110,000 RPM Motor And A 5,000mAh Battery",
-      "source_id": "wccftech",
-      "published": "2026-12-27T11:46:08Z",
-      "topics": [
-        "ai",
-        "energija",
-        "strojna-oprema"
-      ],
-      "excerpt": "Disposable compressed air cans add up quickly to your financial total if you regularly clean out gaming PCs, mechanical keyboards, car interiors, and more, making a rechargeable electric duster a much smarter long-term investment. Right now, Amazon is offering a limited-time deal on the FLEXTAILGEAR MB200, slashing its price by 33 percent from its $59.99 list price down to just $39.99. Equipped wi",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FLEXTAILGEAR-MB200-portable-air-duster-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "103898abb8830e37eda641beaa714c32fbd7b5ac",
-      "url": "https://dailygalaxy.com/2026/12/diver-found-cave-paintings-marseille/",
-      "title": "A French Diver Swam 175 Meters Through a Pitch-Black Underwater Tunnel and Stumbled Upon 20,000-Year-Old Cave Paintings Near Marseille",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-27T11:45:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "A diver followed a dark underwater cave without knowing where it would lead. What awaited him had escaped human eyes for millennia.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/A-French-Diver-Swam-175-Meters-Through-a-Pitch-Black-Underwater-Tunnel-and-Stumbled-Upon-20000-Year-Old-Cave-Paintings-Near-Marseille-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d0308e2911267dc948e71650cdfea9e48f13dc6c",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSG12LXR6aUZkUko4MmdsMmRlcWh1RmxveXJKNkx2Uko5VXJ6d09jeVdsMDVyYVl1UGdmTWVzS3JnM2F6WmdEWm1fY0dlQjRvV1R3c0w3c2N4OEZwa1I4UWpBRVFtOUVrQUhoQTNLSjFSTW5vTDVpeFh6U1BTMW9XQjNIb3FZR3ZHX3c1bG5ZSENXdlN30gGaAUFVX3lxTE5xeWJYcjg4NFlmdEg0azVNZ2dsUi1UT1I5b3hBTVg1azlSVXliLWdLYXBCcXo1RnZqWi1fTlpKM1VSQkhza3pGX0dwNkF0UzNWWXYzd2wteGNwRUVzX2x2V201YTNDUW5vTjVsTUxfUTZfc3UzQjhRYmswcU5YbWk1eXhRci1jdlUtc0lSUUQ2djRRMnJGOG43VEE?oc=5",
-      "title": "Driver killed in head-on crash with pickup truck in Annapolis Junction - FOX 5 DC",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T11:33:54Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "FOX 5 DC",
-      "publisher_domain": "www.fox5dc.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "235066b11be848dd153f30045e235b4cc4ed63e4",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Kei1IVUJJQjJqZm9xZTlOV1JWWnN4UXV5dlE1MGFJelhLYzJWc1JrdGpPZS0tVmhwVXI3WU5hU0FMWmd2WUQ3cWp5RXp4Rmc5Y2hEd2dJMU9KQTU0cC00SkIyd1ZTUWo4cE8weV9xUG93TGtsTk1oT3JaR3Jwdw?oc=5",
-      "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader - The New York Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T11:28:51Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "1b00dbcb6297c0ec65ddd9c7ca88bf8a0e6663d3",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjRjNWJEdzR6Vl9ncXBYdllIV3JqbmNrU3lUUTl3QVl0Y2JXT2ZSWHhyNm1TVFV2LU1ITjhPamJyZkpma2ltZThhLVdqLWxjczQ2elVrQUJFWnNKbEVFWGhXN1dLWV8za1hkWU1pcTVDWmd2cTQ1MFd0ek9nU3ZyNFZmY3JDMlp4QVpCZWQ2d0szU3owRXNBa2tCVzJJLTB5M2FFZdIBrAFBVV95cUxNZzRvU000Y05mYjBhYmFmNjNwc0JieWFkU25EaUtvTWxnUFJUNlU2MWFfWklLNVh5MV9UVldCUW5pVHg3S3VLRGRBS0lvWVRoeldMaU1xVERBNzk0LXI5ZVkzb1Z6QXY3QVpzWnpnR3ZGQ0R5STF0Rkd1YURYSFdOLUdfT0ZmQWMycWZTS0N1SnprZk9fZTJxMGd6bG1JTU9sblFEU19fRHdzR3Fn?oc=5",
-      "title": "4 shot during suspected illegal car meet along Kelly Drive in Philadelphia - NBC10 Philadelphia",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T11:10:38Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC10 Philadelphia",
-      "publisher_domain": "www.nbcphiladelphia.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "f2c254958841c6aa739ba14c78f1535d870a6a9c",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMTNsSTI2UmM4ek1aR0hRTmROcnJPS0hGcUNsRG1nQVJxMEl4THQ3MEhtYXFOcDV4X0hUZjU4NjJ1QVRhNmNyaXFMeVJJY2RlbXpvRVZlMmtGb2REUmZPMXhPUUFQY1NYZS1MZTd6T1ZEQmhVU0g0VnBFeEJYZEcwaFVjcnctSzVSMjROMEJ3SDlHM29admhkbUJtaGJwTlZNUDdqeHVPSDFTVkhmQ2Q4QW1xTQ?oc=5",
-      "title": "5-year-old boy found dead after vanishing from NY home on Christmas - Syracuse.com",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T11:02:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Syracuse.com",
-      "publisher_domain": "www.syracuse.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "af9fdcde155ed3ff6a03a4a40a757904d095be66",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekVzdV9CTXU0TDJZTXpLVWpaVGt1NlhWa3k4VjYzLXhxUkRLZXVOWFBuLVlrSWFyYnIxclE5Q1FCRXN0YXpTMlo1aW82SndzOUw0bXpZeDVIWVVEcXktblhic0JWcmdwNnFubXRSVVJGUjI5YzJoS2NucXI5ZnM1alFHQU9vM2lwTnZfOTE4b0t4UUNjdUduYWpvOHNxMWhnYmJGeXlhaWZPZWNtR2IxcnFJYlRZT29f0gG-AUFVX3lxTE9JWmoxUEVBdGhOaXRVTWtFNHlxdThoTmh5SUk4V3g3RGM0OGpMWGZYWUI2OEpyUHNad29kZHBEc3pKSlBOWnlwQ3NVdXRyTEJoQ0REZXRDdTVKNlFYVTF5dXVqYV9NMDJHTW43NmRzSTJBbTNOTFhNNUVZbFRPZmQ2enp5eWVoVjFlOGMydTgyS3hhelp5Y004TzlHU1pnOGctUXhKekEwek9OMVp6ODZTSV9FT3k0WUVwRTlrZ0E?oc=5",
-      "title": "Hunt for fugitive football coach stirs up mountain town mystery of pastor’s son who vanished after murder - Fox News",
-      "source_id": "gnews-us",
-      "published": "2026-12-27T11:00:54Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Fox News",
-      "publisher_domain": "www.foxnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d3ac6ba1c3f0c07d6cbdd303f6be51ae12e3f6aa",
-      "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
-      "title": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
-      "source_id": "sciam",
-      "published": "2026-12-27T11:00:00Z",
-      "topics": [
-        "ai",
-        "znanost"
-      ],
-      "excerpt": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
-      "image": "https://static.scientificamerican.com/dam/asset/edd57870-07ce-4233-9c09-96d370560820/ASCII-bug.jpeg?m=1797976184.434&w=1200",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-27T16:26:47Z",
-      "image_attempts": 1,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "26a21bd6cafb45369692fed6895e585a0c50cc01",
-      "url": "https://wccftech.com/review/blacklyte-kraken-pro-review-a-kraken-good-seat/",
-      "title": "Blacklyte Kraken Pro Review – The Seat Felt Like Sitting on a Wall at First, but After a Week It Won Me Over",
-      "source_id": "wccftech",
-      "published": "2026-12-27T11:00:00Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Having previously reviewed a chair costing more than some people's first cars, it seems right that my next review would look at something a bit cheaper. Of course, that is still relative when we’re talking about hundreds of pounds for somewhere to park your arse. Also, unlike the LiberNovo Omni Pro, the Blacklyte Kraken Pro is very much a traditional gaming chair, with a few interesting features o",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Blacklyte-Kraken-Pro-Review-01-Header-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null
     }
