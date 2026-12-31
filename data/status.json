@@ -1,11 +1,10 @@
 {
-  "checked_at": "2026-12-31T00:16:24Z",
+  "checked_at": "2026-12-31T07:00:08Z",
   "sources": [
     {
       "id": "nature",
-      "ok": true,
-      "count": 0,
-      "feed_url": "https://www.nature.com/nature.rss"
+      "ok": false,
+      "warning": "ValueError"
     },
     {
       "id": "sciam",
@@ -46,7 +45,7 @@
     {
       "id": "gnews-us",
       "ok": true,
-      "count": 70,
+      "count": 66,
       "feed_url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNRGxqTjNjd0VnVmxiaTFWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
     },
     {
