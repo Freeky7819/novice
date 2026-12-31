@@ -1,12 +1,70 @@
 {
-  "generated_at": "2026-12-31T07:00:08Z",
+  "generated_at": "2026-12-31T15:12:51Z",
   "items": [
     {
-      "id": "a13cfdd012f3905ade65e73d5dd987babcda8a62",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS09CN1ZIdFZzenBubFh6VEVOdXFMWkNTdzUtWndtMlBXN0R3NUc5elc4d0xzNllIWXRFbjlmZElDTi1Ec1IzWnhaVlkzSHFLY1U3SGs5SWpvMzFsZ0lfR1J4TGZxa3BoZU1UM1FsTllXY0MxblY2VGVnbC10TXpEeTZiU3pZckw4bGJlc0tQRU5EakJWVWktSmQtRjN1aWplOXN1UmVqejhpbFIxV3pfeXpzelo4ck0?oc=5",
-      "title": "Trump vetoes follow-up to permitting bill, setting up fight with Congress - The Washington Post",
+      "id": "0e58fceb0b77044b1e30404f1be3f1990ad12d47",
+      "url": "https://www.discovermagazine.com/3-3-million-year-old-stone-tools-suggest-our-ancient-ancestors-made-tools-before-the-first-humans-appeared-50130",
+      "title": "3.3-Million-Year-Old Stone Tools Suggest Our Ancient Ancestors Made Tools Before the First Humans Appeared",
+      "source_id": "discover",
+      "published": "2026-12-31T15:00:00Z",
+      "topics": [
+        "vesolje",
+        "znanost"
+      ],
+      "excerpt": "Learn what reseachers can tell about our ancient ancestors based on the stone tools they may have used.",
+      "image": "https://cdn.discovermagazine.com/assets/image/61270/ancient-stone-tools-meta.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "0185e705b76d35c10a084605be4d84f1621d593f",
+      "url": "https://dailygalaxy.com/2026/12/tiny-microbe-ancient-ancestor-clues/",
+      "title": "Scientists Swelled a Tiny Freshwater Microbe Like a Diaper Gel to Uncover Clues About an Ancestor That Lived Over a Billion Years Ago",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-31T14:45:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "You share a very old relative with every oak and mushroom. It had no mouth, yet it ate. A tiny microbe living in freshwater may help explain how.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Scientists-Swelled-Tiny-Freshwater-Microbe-Like-a-Diaper-Gel-to-Uncover-Clues-About-Ancestor-That-Lived-Over-Billion-Years-Ago-scaled-1.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "156fb179bc1602d0eeb15509085697f6fa705937",
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+      "source_id": "physorg",
+      "published": "2026-12-31T14:40:01Z",
+      "topics": [
+        "energija",
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/experiment-finds-first.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "1718d52522f3a2602ef1c85b3a13a548f4412053",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdk01RWMtbjJJSVBjTi1XbE4xMllnUkRELXdPY3VjSVRJazQySVhZMVJSZUR5OUxPR2ZPM3JpV3VGZ3Jya1d3RzIyZ2NiTEFIeVFWVnE0QXpPOHAzNmt2aHNTUTNKTzAxcE91Tm5SM0pYVWpMNnY1VmgxM0VacXFDTXctd3k4VW9aN2tfdWUxVnlURkkwVHhqRWFkSVBxWUtiMTlka2ZDZEc2T2hGcVN1SjZKZGlIa3A2X0hIM3pTV2Q3X3RNUVE?oc=5",
+      "title": "How Trump’s golf club manager guided the flawed Reflecting Pool renovation - The Washington Post",
       "source_id": "gnews-us",
-      "published": "2026-12-31T06:08:06Z",
+      "published": "2026-12-31T14:37:06Z",
       "topics": [
         "us"
       ],
@@ -19,11 +77,646 @@
       "summary_mine": null
     },
     {
-      "id": "e5f14fd83ed3fc737f01e88b61b5a6a787fdcb30",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlJZdmlSUWlPUzhkN3ZXTUtENXVlSXFqb2h2RUtnU05UMzVGWmRiV3hKMl9QbE9PSXpzWUNLQ1lXeVNFVENKeVpTZzk3ZTNBcDNaTHRSLWNSWXo4bnQtdTBabC1GbWpzVHpvcUlLN1B5M1FZaUU2elZacll4X01XV1ZrX3lDeEtLQlFWbzVqbjFUMUdhMVFLS3lWcE1GbE5iWnNzYkhLdU8?oc=5",
-      "title": "Washington Supreme Court upholds pause on trans sports ban - The Washington Post",
+      "id": "33766f96a6204fdd43c78a075f040dd83cfb2ae0",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
       "source_id": "gnews-us",
-      "published": "2026-12-31T06:05:47Z",
+      "published": "2026-12-31T14:22:13Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Reuters",
+      "publisher_domain": "www.reuters.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "e332c352246c51881a594ed77cd8dcf9da7da5a6",
+      "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+      "title": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
+      "source_id": "wccftech",
+      "published": "2026-12-31T14:17:22Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone! Following yesterday's discovery of a GeForce GTX 1650 with 71% more CUDA Cores, another enthusiast has successfully unlocked the entire TU106 GPU powering their graphics card, restoring its prev",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/1650-Feature-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "77319b384e8b3d39eeeff6469a8c2d102f00a750",
+      "url": "https://dailygalaxy.com/2026/12/life-on-mars-millimeters-beneath-surface/",
+      "title": "Life on Mars Could Be Hiding Just Millimeters Beneath Its Hostile Surface, Scientists Suggest",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-31T14:16:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Scientists have identified remarkable survival strategies that could allow microorganisms to persist in some of Mars' harshest environments.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Life-on-Mars-Could-Be-Hiding-Just-Millimeters-Beneath-Its-Hostile-Surface-scaled-1.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "dfc49bcb7412b5aa5a1f7647373ba42033a2b09f",
+      "url": "https://dailygalaxy.com/2026/12/underwater-lost-city-giant-white-towers/",
+      "title": "Scientists Discovered a “Lost City” at the Bottom of the Atlantic, Where Ghostly White Towers Rise Nearly 200 Feet From the Dark Seafloor",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-31T13:45:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Deep beneath the Atlantic Ocean lies a mysterious underwater world that could hold clues to one of the greatest mysteries in the history of life on Earth.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Scientists-Discovered-a-_Lost-City_-at-the-Bottom-of-the-Atlantic-Where-Ghostly-White-Towers-Rise-Nearly-200-Feet-From-the-Dark-Seafloor-scaled-1.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "7f7fb1d7b00d0698fd164a9495542d9a140b8930",
+      "url": "https://wccftech.com/epic-games-tim-sweeney-ai-devs-10x-productivity-ai-slop/",
+      "title": "Epic Games Boss Expects AI-Equipped Game Developers With 10x+ Productivity Boosts to Outcompete Both Old-School Studios (Who Have Only Months to Adapt) and ‘AI Slop’",
+      "source_id": "wccftech",
+      "published": "2026-12-31T13:30:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Epic Games founder and majority owner Tim Sweeney has once again caused a bit of a stir on social media following one of his comments on the impact of AI in the gaming industry. It started with Sweeney pointing out that companies like Adobe, Chegg, and Duolingo saw their market caps significantly reduced, largely due to their failure to adapt to the AI revolution. Now, Sweeney says, game developer",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Tim-Sweeney-Unreal-Engine-HD-1456x764.jpeg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "1f055eaa677140785b70fc587ee175738f8e25af",
+      "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+      "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+      "source_id": "physorg",
+      "published": "2026-12-31T13:20:02Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent alloys, these grooves become so deep that even a microscope cannot show where they end. How such \"bottomless\" grooves form is an old puzzle.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/figure-1-a-bottomless.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "c5c5460fe1df55ff7638572ead6eba0c8380d965",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - AP News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T13:19:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "AP News",
+      "publisher_domain": "apnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "4e185ea8306fce62ce3939c3c71fd193aebe8846",
+      "url": "https://dailygalaxy.com/2026/12/hidden-planet-twice-earth-mass/",
+      "title": "A Planet Up to Twice Earth’s Mass Could Be Hiding in a Region of Space We Barely Understand",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-31T13:15:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "Strange orbits beyond Neptune have led astronomers to propose the existence of another hidden planet, and a powerful new telescope could help uncover it.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/A-Planet-Up-to-Twice-Earths-Mass-Could-Be-Hiding-in-a-Region-of-Space-We-Barely-Understand-scaled.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "bf9d52daf08930f3fa8b872ff35f3382992e0705",
+      "url": "https://wccftech.com/square-enix-final-fantasy-vi-remastered-true-widescreen-support-gba-exclusive-content/",
+      "title": "Square Enix’s Final Fantasy VI Remastered Project Brings True Widescreen Support And GBA Exclusive Content, As A Lifelong Software Engineer Updates The Classic",
+      "source_id": "wccftech",
+      "published": "2026-12-31T13:00:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Final Fantasy VI Remastered, a fan-made preservation project adding new features to the sixth entry in the series by Square Enix, was launched on December 31, 2026, providing fans with what could be considered the definitive edition of the game, surpassing the Pixel Remaster version available on PC, PlayStation 4, Xbox Series X|S, Nintendo Switch, and mobile devices in terms of content. The projec",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Final-Fantasy-VI-Remastered-1456x798.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "334cf44858dea43b494d54978f9ba7e15122af3c",
+      "url": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+      "title": "Brain waves could be the key to understanding consciousness",
+      "source_id": "sciam",
+      "published": "2026-12-31T13:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "A new theory argues that brain waves are more important than we thought—and could explain a fundamental mystery of consciousness",
+      "image": "https://static.scientificamerican.com/dam/asset/161b65a5-a116-47ef-8b8c-973338788a10/brainwaves-illo.jpg?m=1798473179.74&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "f5e5186e6fc18bec2ba2ce4e203b722c34a4270d",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelozd1BBOXhHZElqMEhzU09ld0JRTjFOZnNZeUVCS0lDYWRtTmFKN1pxMmMxR054Y3RRSTBLM1R6eUxYVmllakE1STQ1aUhoa3k1UVRUWVF2NE83SnZEQklWV1hoUkJtR1FGeFpEelpoQ19VelNYMVU2OEltbmFoYkxOZ090LUk?oc=5",
+      "title": "Trump Is Considering New Strikes on Iran - WSJ",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T12:47:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "WSJ",
+      "publisher_domain": "www.wsj.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "040e4c8186c3c0fde60f4b524db0cdbbc2a3d21b",
+      "url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/",
+      "title": "Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up",
+      "source_id": "wccftech",
+      "published": "2026-12-31T12:46:15Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Despite frontier AI models continuing to smash intelligence benchmarks, a growing number of users are reporting a seemingly contradictory phenomenon: their favorite AI chatbots and coding agents are becoming noticeably less intelligent, sometimes just days after launch. While accusations of AI companies quietly \"nerfing\" their models are nothing new, recent reports across GitHub, developer forums,",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Frontier-LLMs-Feature-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "2297711f4f81c9a90924b10bf09ccb48bf2e9371",
+      "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/",
+      "title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
+      "source_id": "wccftech",
+      "published": "2026-12-31T12:45:42Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "It looks like memory and SSD prices have finally started to stabilize, at least as per the latest report by Korean news agency. 16 Gb DDR5 Contract Price Drops from $51 to $46 After Months of Increases, DDR4 Contract Price Stagnates, and NAND Declines by 20.8% in Two Months Signs of stability in both the DRAM and storage market have started to appear, although it will take a long time for these pr",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/07/G.Skill-AMD-EXPO-ULL-DDR5-Memory-1456x854.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "fc0f91c9646c0fe0289f1f2283fe2dc230587a9f",
+      "url": "https://dailygalaxy.com/2026/12/milky-way-swallowed-galaxy-ancient-heart/",
+      "title": "The Milky Way Swallowed an Entire Galaxy 11 Billion Years Ago, and Its Ancient Heart May Still Be With Us Today",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-31T12:45:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "A galaxy vanished long ago, but it may not have disappeared completely. Researchers have followed a trail of stellar clues, and it leads to an unexpected place.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/The-Milky-Way-Swallowed-an-Entire-Galaxy-11-Billion-Years-Ago-and-Its-Ancient-Heart-May-Still-Be-With-Us-Today-1-scaled.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "e0d335fc166b63912fce571726d26c092bc44234",
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "source_id": "physorg",
+      "published": "2026-12-31T12:20:01Z",
+      "topics": [
+        "fizika",
+        "vesolje"
+      ],
+      "excerpt": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
+      "image_is_thumbnail": true,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "7c1179b5466d2242e587ccc39bf8d85449c67941",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T12:16:31Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Reuters",
+      "publisher_domain": "www.reuters.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "1d198d98105d8d21f897df5035242d013d8fea3b",
+      "url": "https://wccftech.com/review/acemagic-f5a-amd-ryzen-ai-9-hx-470-mini-pc-review/",
+      "title": "Acemagic F5A “AMD Ryzen AI 9 HX 470” Mini PC Review: One of the Fastest & Coolest Gorgon Mini PC With OCuLink & Near-Silent Operation",
+      "source_id": "wccftech",
+      "published": "2026-12-31T12:15:05Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "The adoption of AMD's APUs in modern-day mini-PCs is at its peak right now, with several PC manufacturers emerging on the scene to capitalize on the market demand. This indeed has made it difficult for an average consumer to opt for a specific manufacturer, but out of all the options available, ACEMAGIC definitely stands out, and this isn't just a statement; rather, it is backed by reviews of the ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DSC_1380-Custom-1456x971.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "daf6256eb0464201732572bc284f39c924386a2f",
+      "url": "https://dailygalaxy.com/2026/12/tiny-animal-india-fossil-jaws/",
+      "title": "It Weighed Less Than Half a Kilogram, Yet This Tiny Animal From India Remained Unknown to Science Until Its Fossil Jaws Were Studied",
+      "source_id": "dailygalaxy",
+      "published": "2026-12-31T12:15:00Z",
+      "topics": [
+        "vesolje"
+      ],
+      "excerpt": "It lived millions of years ago, but scientists have only now put a name to it. A closer look at its fossil jaws reveals a creature with unexpected proportions.",
+      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/It-Weighed-Less-Than-Half-a-Kilogram-Yet-This-Tiny-Animal-From-India-Remained-Unknown-to-Science-Until-Its-Fossil-Jaws-Were-Studied-scaled.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "d68bb6a9d8ab51ffd1c4747c4ff77d5addafe710",
+      "url": "https://wccftech.com/nvidia-dlss-5-on-your-entire-windows-desktop-neuralscreen-3-0-brings-improved-neural-rendering-and-up-to-6x-frame-generation/",
+      "title": "NVIDIA DLSS 5 on Your Entire Windows Desktop: NeuralScreen 3.0 Brings Improved Neural Rendering and Up to 6X Frame Generation",
+      "source_id": "wccftech",
+      "published": "2026-12-31T12:01:01Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "While NVIDIA's DLSS 5 Neural Rendering technology was designed primarily for integration into individual PC games, an ambitious community project called NeuralScreen takes a considerably different approach, allowing users to apply the technology to virtually anything displayed on their Windows desktop in real time, including unsupported games, movies, emulators, and photographs. With approximately",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/NeuralScreen-3.0-Feature-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "a8dd804447ccca8847f9a3962a73a608829a8b48",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUtVNERtcjN1OW04LW9WYTdqNzAySUJHYm4tLWFiWWFudXpzd2hfTUpFUTZYc2drUElLb2M3QWJ2UF9US0VoWG1tb1lCaVZIWk5iOEptOThYZGd2Rl81TkpkZkFPZXdsWW1GRWtCdTZsdFFMUFBtTkp6SGRrdjV4bVNMaWt4cUpOSGotSDl6cldPNjlzWnJDTVFnUmFYbEN2RktoWEtIMXgxb0hQTmNqMWlxSVNNcmxy?oc=5",
+      "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown - NBC News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T12:00:34Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "NBC News",
+      "publisher_domain": "www.nbcnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "a9bedd45fb1f2246cf328d0f9a64f5cdec6e4f99",
+      "url": "https://wccftech.com/nier-automata-path-tracing-mod-dlss-5-frame-generation/",
+      "title": "NieR: Automata Gets Full Path Tracing Mod with Strand Hair, Volumetric Clouds, Frame Generation, NVIDIA DLSS 5 Support and Much More",
+      "source_id": "wccftech",
+      "published": "2026-12-31T12:00:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "One day, all PC games, be they official or unofficial, will have a path-traced version, and that day may not be too far in the future at this rate. The latest game to receive it is NieR: Automata from PlatinumGames, thanks to a path traced mod posted on Nexus just a few hours ago by Swiftlyx. The author, who claimed the mod has been in the works for three months, shared the following features list",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/NieR-Automata-PT-HD-1456x819.jpeg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "73ce5cca5d0df18acebc11c0d781d50e1279510f",
+      "url": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+      "title": "See how U.S. glaciers are shrinking",
+      "source_id": "sciam",
+      "published": "2026-12-31T12:00:00Z",
+      "topics": [
+        "znanost"
+      ],
+      "excerpt": "The country’s glaciers are disappearing at an astounding rate",
+      "image": "https://static.scientificamerican.com/dam/asset/c4646f46-e837-4e9d-a0a9-a6657a3a139f/saw0227-Advances-shutterstock_2262576997.jpg?m=1798039567.587&w=1200",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 1
+    },
+    {
+      "id": "560d24a819907cad1fae712a32279c3a148357bb",
+      "url": "https://wccftech.com/modder-brings-shadow-of-the-colossus-ps4-to-pc-with-sulphurs16-sotc-port/",
+      "title": "Shadow Of The Colossus PS4 Runs At 275 FPS At 1440p On An RTX 4090 Through A Community-Made Native PC Port",
+      "source_id": "wccftech",
+      "published": "2026-12-31T11:26:51Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "A new community-developed project just ported Blueprint's 2018 remake to Windows PC with uncapped frame rates, ultrawide support, and several graphical enhancements. The First Public Build of SOTC-Port for Shadow of the Colossus PS4 Delivers 275 FPS at 1440p on RTX 4090, While Also Enabling DLSS, FSR, XeSS, and RT The official PC porting scene is witnessing some rapid developments lately. We have ",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Shadow-of-the-Colossus-PC-port-featured-1456x787.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "cb9099c4a17ca9d8fb20e01ef355f6317e8f22f7",
+      "url": "https://wccftech.com/amd-rdna-5-alphatrion2-disguised-rx-9070-1ghz-3-cu-variants/",
+      "title": "Early AMD RDNA 5 AlphaTrion2 Engineering Samples Are Reportedly Disguised As RX 9070 GPUs To Avoid Discovery And Capped At 1GHz; 3 Compute Unit Variants Tested",
+      "source_id": "wccftech",
+      "published": "2026-12-31T11:23:52Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "New details regarding AMD’s upcoming RDNA 5 graphics architecture have surfaced, highlighting that the company is secretly working on its next-generation processors called AlphaTrion2 (AT2), and to avoid any eagle eyes prying at the company’s progress, AMD has seemingly disguised these GPUs as Radeon RX 9070 and ATLite entries. Leaked driver information also reveals that AMD has 17 different AT2 v",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/AMD-RDNA-5-architecture-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "a369f3d4dbc0525499d80ad3440859b32a3bab3b",
+      "url": "https://wccftech.com/final-fantasy-vii-rebirth-shader-injector-3-0-reworked-ssgi-final-fantasy-vii-revelation/",
+      "title": "Final Fantasy VII Rebirth’s Visuals Hit the Next Level with Shader Injector 3.0’s Reworked SSGI and Dynamic Skies, With Promising Future-Proofing for Final Fantasy VII Revelation",
+      "source_id": "wccftech",
+      "published": "2026-12-31T11:12:32Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Final Fantasy VII Rebirth's visuals are about to hit the next level on December 31, 2026, as modder David Matos released the Shader Injector 3.0.0 mod to further improve the vanilla game's flat lighting and provide a more performance-friendly option than the upcoming path tracing mod. Available for download on GitHub and Nexus Mods, the new 3.0.0 update brings various lighting, reflection, and pos",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Final-Fantasy-VII-Rebirth-Shader-Injector-3.0-is-now-out-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "3ac2efda88f095a53644c895827fc1e9b5d65694",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5",
+      "title": "Trump's Lincoln Memorial makeover, D.C. golf course face New Year's Eve hearing - CBS News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T11:00:17Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "CBS News",
+      "publisher_domain": "www.cbsnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "6dc264716b43c599239ef40d331b196179e376b0",
+      "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "source_id": "marktechpost",
+      "published": "2026-12-31T10:33:17Z",
+      "topics": [
+        "ai"
+      ],
+      "excerpt": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost .",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline.png",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "e6a35a1d02372c29451c0e896767014c14fbe3bf",
+      "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+      "title": "NVIDIA Taps Jensen Huang’s Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+      "source_id": "wccftech",
+      "published": "2026-12-31T10:02:34Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "If you got it, flaunt it. NVIDIA is brimming with cash these days, courtesy of the incessant AI-driven demand for its FLOPS-heavy GPUs. And it is putting its massive cash hoard to good use, locking in exclusive supply by directly funding Samsung Electro-Mechanics' (SEMCO) production lines for FC-BGA, the high-density, multi-layered \"foundation\" board that connects massive AI silicon dies such as G",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_65afd7f7-1-1456x819.jpg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "4e893e30b75d3d4c54cbdf20c807dc18cac6fc66",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVk0LWJxVXd0ckFjY19taThLZlNQcVhSOU1naEc5UkhQaDFlR3lKOHlTMWxhMTlzS1BNaEpPUmZoV1lqcURUaFNJZ1M4MXE2UlBDM2NZU0V3QWhBZEtoQklmWVZQdXhxUWFxa0phejR5VF9VMVo4YVpUMDVJWWNQa0RibTdzUkxuaGhIRWx0REhtMzMxeDFJWFFVSkVYd01sa2FnSlJKR0J4MHM2aEZYRHRNQWVRQQ?oc=5",
+      "title": "The Legal Roadblocks Looming Over Democrats’ Plans to Investigate Trump - WSJ",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T10:00:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "WSJ",
+      "publisher_domain": "www.wsj.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "f3b2ba0f674035b212c938e055d1088d625ebc76",
+      "url": "https://wccftech.com/infamous-native-pc-port-278-fps-dlss-fsr/",
+      "title": "inFAMOUS Unofficial Native PC Port Reportedly Hits Up to 278 FPS at 1080p on an RTX 2070 Super and Supports DLSS, FSR and Much More",
+      "source_id": "wccftech",
+      "published": "2026-12-31T09:30:00Z",
+      "topics": [
+        "ai",
+        "strojna-oprema"
+      ],
+      "excerpt": "Another day, another console exclusive ported to PC: this time, it's inFAMOUS, the 2009 open world superhero game originally released by Sucker Punch Productions for Sony's PlayStation 3. Modder SamiEnazi had already ported the franchise's second game, 2011's inFAMOUS 2, and now he released a native PC version of the original entry. It's no mere port, either, as it comes with a bevy of enhancement",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/infamous-PC-HD-1456x728.jpeg",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "7ac4dc65714db5a0c0e7d1c9998bdb4c63751512",
+      "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "source_id": "marktechpost",
+      "published": "2026-12-31T08:32:43Z",
+      "topics": [
+        "ai"
+      ],
+      "excerpt": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost .",
+      "image": "https://www.youtube.com/embed/dldqwevCLcc",
+      "image_is_thumbnail": false,
+      "publisher": null,
+      "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "bac49398b63d16e4ddc160edd0fed8090d9f644f",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDJPQ1ZtQW5tbUN5MExKUTZBXzVaNXlocEVQUzNjTmRmdzQ1cGJreDBUV0FTM3hMYS0tMzVlbFdZMEpzOUZNdjUtQVd4OXNtM2NQRHJEd3N2Z1d3RW1VM1VkbFphMEdWd24tVjNKWXNQZVFWbVBCak84OW4xc1I5cDVtRjlDZldUaHI5WURVMnh0NlFORjFoMXZ3VTMxX0lLbTJBUFZhRVZxX0RReEc0NmZn?oc=5",
+      "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says - AP News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T08:20:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "AP News",
+      "publisher_domain": "apnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "cd1918cc7cac92f72399c71ecc45d1632d20dab8",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUl9jSnczVzJkZk5JTVZ1aEZMeFpLYnFoSF9LT1NucUtRbmV0WHJZUWlKby1iTnpIakF5VGZPdUpfUm5QekNncjlWcHBVV2VNQm9leDdOSk5OX3c1M1pfTXVnT3A2Z2FscWVPcVhRWVdnVy1NRDJsTS16OG1MazRScXhkaXJjSnExZU5SYnd4UXlrbTcxWWR0Q3NLVnRXRkZrWV85QTNhRjh2eGxNWVhFelZPVjRoZS15bm1GdXZxM2TSAcYBQVVfeXFMT25xRzNIMmIwWE1iSE1QbUQwRlFjZUVsQXowV3I5RldyNnd6RjdRNEF3dmhmdlNUQk10VG1tX29HSnhpQ3hKa2xhd3poZmY0RkZmNnhhejZncVFIak1abDcyZ1FORzJSTXR4aWFwb2FyNnZ0aEl2OVZpcm1KU2RpUUhCLTVORWZpOVY0SWtTNFptYnFtbUNsdmJYeFdyRjNfZm1ISURNZmNLeDBNUklRNUdneE1ab2pZLUthUVJycjJwYUlNZVpR?oc=5",
+      "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect - Fox News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T07:54:49Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Fox News",
+      "publisher_domain": "www.foxnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "212741f927b52af249d78e38eab4058cb9bf4064",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWkgyRUJpZ1Npa01xdlctUXNjUXRhcmhVYkZtdUg5MU91X3Q5S3JRQkZEbGZ2RWdkQ0NBMzRlc3FyMEMtMlJmVjNDdlhfbDA1V2VvR2dqZUIta3RaWGV0SWRjQ0lUZS1JZzk4OQ?oc=5",
+      "title": "December 30, 2026 - Letters from an American | Heather Cox Richardson",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T07:40:17Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Letters from an American | Heather Cox Richardson",
+      "publisher_domain": "heathercoxrichardson.substack.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "f1447c12a3f13329925516e3ae09314df69a03c6",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNREM0V2hfTFFOZE5uWmtodDAtXzVkd3lyREY0QkpJaXh0MGFZR080dlRzWENXZHRONEpWTUJZVjBUbDJ2a0JfaWpmU01YT3NZX2pCQjFzaFhXNjloRFBaSGVmek0wNmJTUWlXZmVIaDFRWUV2U2Q1eVhRZFB1TDFoaVNxLUlrN2RENjFDanhRQ0JBYW44bmxCQ24zS3pDcVh6cmU3M0tLUFNWNmd1cnhnSUQwQUhrSHllcTFtV0p2VXY4eENpUTZYb0NCRFlkZVNLazREbTk1SQ?oc=5",
+      "title": "Trump administration reinstates mining leases near Boundary Waters wilderness - The Washington Post",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T07:04:05Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The Washington Post",
+      "publisher_domain": "www.washingtonpost.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "1b4b31a18066544f1c35810bcfe65bd503446c40",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVlVbFZqQXluSFg1TW5WNklUVm5KQVc0M2phUzZZLUJLNUU0cHB0aXNQZi0yU3FveGhFQWRaa01mUWtBTXRLa0VScDY1SDNFTDJsb09QNDNWeFZMdW5hdEgxNzZMeDRzMXdBQWx6d3R2RDhLQlpnTXhnby1QNnlIZmdkeGxCdWdIWndodGYwUFRzUTFHb1V5OXlLcVhmVUV6NTlWdTg3LWh6amFxa3VV0gG0AUFVX3lxTE9penVaRE9hY29QdU9GbUx1bnB0NlJhNmJHR1BFWkROcDQyVVdkTHR0VmQwZjR0RUtidGlDOFhRV0tRNW1oYTd0TjkwMy1OeWxaN2ktNktFNnVSVDhhWVBtc0pNNDFpLUpuUkxiYzNudV9vaDRIdmtmWmJxb0pvTGQza0dtb1hfcV9iYm1zeGVmNUV4UFdhbUNUYlV4N1l6MUNvS2pqRFJJckNiYmExZVJNUE1GMg?oc=5",
+      "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers - Fox News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T06:25:10Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Fox News",
+      "publisher_domain": "www.foxnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "a13cfdd012f3905ade65e73d5dd987babcda8a62",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS09CN1ZIdFZzenBubFh6VEVOdXFMWkNTdzUtWndtMlBXN0R3NUc5elc4d0xzNllIWXRFbjlmZElDTi1Ec1IzWnhaVlkzSHFLY1U3SGs5SWpvMzFsZ0lfR1J4TGZxa3BoZU1UM1FsTllXY0MxblY2VGVnbC10TXpEeTZiU3pZckw4bGJlc0tQRU5EakJWVWktSmQtRjN1aWplOXN1UmVqejhpbFIxV3pfeXpzelo4ck0?oc=5",
+      "title": "Trump vetoes follow-up to permitting bill, setting up fight with Congress - The Washington Post",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T06:08:06Z",
       "topics": [
         "us"
       ],
@@ -49,6 +742,74 @@
       "image_is_thumbnail": false,
       "publisher": "Bloomberg.com",
       "publisher_domain": "www.bloomberg.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "b4aa9294afde29d2cb856ac27e70e1d4d3e87bf7",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPekFuOUszMTgxS3hJTXVNSUdPaEVMZElqQkYyaXFJSWFTVUEtYnVjOXlFdkxpa3VEQklUQlV0SnNTb2dPaWdfNnNkNnE4ZVBQc0RGb1BHbmpaUkl0NGxVNUxXcDVVcDNpemtpZElUOHlMZm52eHBkTVpWdXVwU3pqYWNoMmxXMXp2ZVEzdENDMHZ3ZDNFaWJicTVhU3pBS0dzOWhEel9aLWlkVXpGMUZHMFpLMXE0UjYyd2VBS3RYYkZmOTQ?oc=5",
+      "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police - New York Post",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T05:56:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "New York Post",
+      "publisher_domain": "nypost.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "6ad474ed1d592bc73f3cd6463ec499aa1911567a",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5",
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says - CNBC",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T05:39:43Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "CNBC",
+      "publisher_domain": "www.cnbc.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "f91eed6b97992f099fcf1d806a4e297d93b62ce3",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
+      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve - NBC News",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T05:11:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "NBC News",
+      "publisher_domain": "www.nbcnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "1a7bb27a9a6d4b566e2d1117e6994954136ada02",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T05:01:22Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The New York Times",
+      "publisher_domain": "www.nytimes.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -87,6 +848,40 @@
       "summary_mine": null
     },
     {
+      "id": "f3feb6342fe49de4a40d260f1d43b51e442708f9",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTFwQWZxU29iaVJYdjlZZ3E5WWRiSUJrMFdtVHhsMHZqT1NNY3RaX3dMSllCWVRGYUxqVk5vZ1lnTTRnMUZvdkp0Mk0zNnBXTGFEUjNrMzlfeTlEMC1sbGtKRTlNTGlJUDBBU3RjbzZZLUlOZmFvdXZHOTVKcW5LZUtJbmRpUXZtaWtCRTljRjZ3NzF5aWJBaWRoelo?oc=5",
+      "title": "Omaha police identify 27-year-old killed after tire crashes through windshield while on I-80 - KETV",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T04:05:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "KETV",
+      "publisher_domain": "www.ketv.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "e5f14fd83ed3fc737f01e88b61b5a6a787fdcb30",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlJZdmlSUWlPUzhkN3ZXTUtENXVlSXFqb2h2RUtnU05UMzVGWmRiV3hKMl9QbE9PSXpzWUNLQ1lXeVNFVENKeVpTZzk3ZTNBcDNaTHRSLWNSWXo4bnQtdTBabC1GbWpzVHpvcUlLN1B5M1FZaUU2elZacll4X01XV1ZrX3lDeEtLQlFWbzVqbjFUMUdhMVFLS3lWcE1GbE5iWnNzYkhLdU8?oc=5",
+      "title": "Washington Supreme Court upholds pause on trans sports ban - The Washington Post",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T03:33:31Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The Washington Post",
+      "publisher_domain": "www.washingtonpost.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "84b5d7fd92cf57a0255960625fcc15258148dd29",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5",
       "title": "Trump sends formal war powers notification on Cuba to Congress - NBC News",
@@ -121,6 +916,23 @@
       "summary_mine": null
     },
     {
+      "id": "4fbf9e63704746d8eb139b224e32c6f9eb34a3ab",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bHhJeDcweENNU2pIYzJzVzU5VWRXcmVPZTFieHc1TWstbVNFTW01aVZJbVhDS1c3b2cwYmNQUFZVWC05X3VZZDF1Y0Z6NFo1N0ExellNTU0tNTNjUDhfVEp6YWJ6MUVPM21adU84a1B1Wlk5ZjlaRGFfZ1FBUQ?oc=5",
+      "title": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest - The New York Times",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T01:26:49Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The New York Times",
+      "publisher_domain": "www.nytimes.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "214b8ef804beb8d505f98b3d5feaf3d8951a0bf4",
       "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
       "title": "Study identifies invasive plants that can intensify wildfires in Chile",
@@ -135,10 +947,27 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
       "image_tried_at": "2026-12-31T07:00:08Z",
-      "image_attempts": 1
+      "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "7d686e458033fbe6e0b2bc290cd1713ef91a961e",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRktaZHJxMTN1QmpGWWxUQlVQT0hxOHlEb0Vhb19BZUliQjF1N0hfUERsclh6MnAyX2ZSVGNYeTBZTGpRQ2I2bkdzQVYyc2RRVkJVT0hCOG5XblNqUE9KeDFheHphZ29Rc3IyOEtNdS1DS21SQ0VGMXlVeE1uc1VONXA1Q0pXNWkyanRXVV9pdWxqTlR1V09Ya3dTRUZiRHlKMGxDM1ZhbTdQZVg1bnd3V0dWQjA4a0lVbi1NZmxKUk4wZG1ETkE?oc=5",
+      "title": "Trump again vetoes bipartisan bill to finish southeast Colorado water pipeline project - Colorado Newsline",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T00:36:51Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Colorado Newsline",
+      "publisher_domain": "coloradonewsline.com",
+      "summary_neutral": null,
+      "summary_mine": null
     },
     {
       "id": "7d31b45f1bb197fe23e9ed5c2d285f9f9f8d49c5",
@@ -175,6 +1004,40 @@
       "summary_mine": null
     },
     {
+      "id": "83ce6e69a74bad33b4b1a1a925edf289a22142e9",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVVXMlgySDV0V1lEamFuVHFTLUluSzFMSnhwT0gzNWR5SFhEdjZhdmQwV1p1QWhrTHRzUmhjV2h5YUxwLTVvNXg5dFF0LWxNZW81ZFdlbURiLUQyWWR4eHVzQnZvUnFXbkxMZi12UkY5RmdZamlDQXIzYWx1T2t1dGNpNlFrSmQ0elhBVlI3Z2kwUUtfSW9xd0t4dFJNMzV4RXI3d0N5LXN0Wmx0M3E3Ym0yR3UzdUhFcDRtSw?oc=5",
+      "title": "Suddenly smashed with a metal pipe: Unprovoked WeHo, Santa Monica assaults linked to one suspect - Los Angeles Times",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T00:13:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Los Angeles Times",
+      "publisher_domain": "www.latimes.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "94e06aa8e334c22a3e13f0e07d4e4a6fe9ae57e7",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzQtOWlXNlRhNmJMZmE1YktBcURrUVRxd1EyY0IxcE1FUi1xcGxMQk9SdW1jbEx4SGREbWJCNnZkcFZuS2tZa0FRU3JreXBIYjNRMGlpRmkyeHFNT1hOd2lRUUJRQ3NOS25jYTFRWmVLOVpYMl9PUkNsUXRMS19oWHdVZWtlRXJTQVlPNGtpaHRZLUtlMFB2eTlTcjdzcjRjYjdBUGZaR2dVRFJ6dXpaYWYzOEJSQUs1U0ZtWVItZ9IBxAFBVV95cUxQcElaQXBRZDNuMnZEMS1SblY3T19Xd09VNkdvemFjbFdVSXZDM0xydDhqTDhyTFhOYW9VUWR1RzFZMFFJZ2lIeER4NmhiTng3WnpEYjB5ek5Vb18wdTZJNmh4LVdDYVgyQ25LV2x0dGZlZXV1Zmg3bEY2MXNNUEpOVFdOay1oNjNTX2dHQWwyVDJLUktQT2FTUWR1TjdfU0JvN0ZhZm1BV3VaYnNCR0VkeFpXWDFldjdfQ1R3eWRsY0RSa0po?oc=5",
+      "title": "Chicago Mayor Brandon Johnson weighs next move after City Council approves $17.6B budget without his support - ABC7 Chicago",
+      "source_id": "gnews-us",
+      "published": "2026-12-31T00:02:16Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "ABC7 Chicago",
+      "publisher_domain": "abc7chicago.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "f4bc6fd07d9f4ed4763e9497b724b46bdacec5fb",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUcxU0tTNEJVOFR0akQ2SlEzczhlSjJBWmxueE1tYzFBVkVvM2JIN1VzUE9wYW1tRHp4YlB3R0cxd0ZDSEpqdVJQUjJKNkU5OHpvNGNFakNEZHRLTnVrLUVTRWpvVDNXbFAtYkhrR29EU1BDUU9jLXFUNnUzX0tNX3ZqZVh5UGRFa1ljbTFwWU9WVFdCNVk1Q1hJeVp1QkRMcTUwWA?oc=5",
       "title": "What makes this week's storms in California so powerful and dangerous - PBS",
@@ -192,19 +1055,19 @@
       "summary_mine": null
     },
     {
-      "id": "4fbf9e63704746d8eb139b224e32c6f9eb34a3ab",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bHhJeDcweENNU2pIYzJzVzU5VWRXcmVPZTFieHc1TWstbVNFTW01aVZJbVhDS1c3b2cwYmNQUFZVWC05X3VZZDF1Y0Z6NFo1N0ExellNTU0tNTNjUDhfVEp6YWJ6MUVPM21adU84a1B1Wlk5ZjlaRGFfZ1FBUQ?oc=5",
-      "title": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest - The New York Times",
+      "id": "c28ee802e06f8fe32b8946d64c146e8d0c467916",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlo0U1FSUVBSZlpaYk43dDBkYjFwdmJXNmxDSnRTNXlzeGppQ01aT2RCcUVLaER6Tm9kMDdwUjBmTTRlSEQzVE96dS11cl9taGVydFowcGxQSHI3WS1RcUJiOXd0WE91LW9RQ1l3TjNYdUVtQ2dLNFJaYWNXdURrNTlzU1QzcXNBWnZmR0U4U3lRTkpHVEtTTERYcTJHNHFlc2JXeg?oc=5",
+      "title": "Trump Issues Surprise Vetoes in New Challenge to Congress - WSJ",
       "source_id": "gnews-us",
-      "published": "2026-12-30T23:22:42Z",
+      "published": "2026-12-30T23:32:00Z",
       "topics": [
         "us"
       ],
       "excerpt": "",
       "image": null,
       "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
+      "publisher": "WSJ",
+      "publisher_domain": "www.wsj.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -311,6 +1174,23 @@
       "summary_mine": null
     },
     {
+      "id": "4e96eb1248cb66c8dc81baad517bf6545fbd065c",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHhfQVNxYmtpNEJGYm9nc3BvNk5UZTM0aUl5MEE5eXNpS1JuUHZmWXpLRVFvUEloUDlFMzl4d1NGMkRqV25kNG1BV2hiUm55LVlweVIta1pJSTFacDFlYmxsN2wzRk0tNm82bnczVXBLektLMTJGN1BzaTFrUkVzVmtHYXhTZU5DRFJISQ?oc=5",
+      "title": "California Sierra blizzard could dump up to 11 feet of snow - The Weather Channel",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T22:36:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The Weather Channel",
+      "publisher_domain": "weather.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "a6b0ebefce9321e989d3ca8d340456999fd262c3",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1JMb05CTm9fN1BiSThTZ1dEVm14MVFLVUVGWVVrVjFRNXh6SWdiUHNMWGRtOWxEZHg5TGd1QlFrMTBiaVZBNkhDQVdUa1hWRVdVdFQ3REVpNFZybkZ5NXFLTlIwVDJMTDJRTTBuTUt2RVJQR3V4YWRJNHJyWFkzMDlRc0VoTFhH?oc=5",
       "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike - The Guardian",
@@ -399,6 +1279,58 @@
       "summary_mine": null
     },
     {
+      "id": "1ee14ef5837ed1bbcce7baad8cd1d483d25107d4",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wdVF5SzFVcjhhUmYzSXRiYUtvWU9BWHpLMVhXS21BVFlLMmdpTnllQ2hjWm9PYnZUQm90TTEzeWxzZjBGeGhhQjdXVXUxOW9Hdi1FNmJaaWZkOHoxQW5nRUZRVHJxSms4ejJRQy03eVRBNW1iUHBSZTFMZi0yUQ?oc=5",
+      "title": "Polymarket draws more scrutiny amid reports of bets placed on US strikes in Cuba - Politico",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T21:45:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Politico",
+      "publisher_domain": "www.politico.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "30ba67db8a3ec680e38bc784ecc8cfac2832b517",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjJEVDUxQm4wUW1ZbkV1cHJtalgwaUdRMkdvREw1RGRDNC1kY0RDTE9RZHNnTHB4R2dyakJVNHltV0YxWGg4ajFQS0ZtRS1tRFd1cldmdGJRRGg3MmM0eWRKR05hcVlvMHI0MV80ZkNsQktxTnMtajViWFluM2Rac2JGanpMblB2VzJCd0FsZ29jR3QzWU1xakh1YUtkaUF6X1M0OVhMWnY4ZEtWWFN3MDZFcHc?oc=5",
+      "title": "Cuba strikes underscore Vance’s 2028 challenge: Trump - Politico",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T21:41:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Politico",
+      "publisher_domain": "www.politico.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "79c80d86e7dde45635cb20217814de917abc871f",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know. - CBS News",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T21:40:00Z",
+      "topics": [
+        "ai",
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "CBS News",
+      "publisher_domain": "www.cbsnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "6d0ca643df45d5e196453fc04cc551979fddda61",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
       "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty - AP News",
@@ -450,6 +1382,23 @@
       "summary_mine": null
     },
     {
+      "id": "57d59b8c2ece81e5c4fc62b10a17ea394a6f7dcb",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFRCX09VUFQzR1VUcE9wVjl2UkhnY2JoTnBTVDl6bW4wOVJNT0ZMRWZwT05iUzJXRUpGTzZJWDFNWW9JRm96bUJsSm4xOG5CRlpldW1iWUF6S09HOW5ud1RocUFvejVIeEZxWnZZRGl4dk9vRHhnZ0VIV084NUI5NVl4Um1XR1JFS3hwRk04THpKZndmeGxQY3MwY1ItVUtyTHExZERyTERzRHBpQjE3WDZLU0NadkNTQXVadU5CZnVaTWRERzM5M2RiZUdIRnBVX2U0clR1RUNpc1pxa2pfV0dEaHhNZWVzUkNrRw?oc=5",
+      "title": "Rep. Al Green to file articles of impeachment against President Donald Trump again before leaving office - Click2Houston",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T21:26:06Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Click2Houston",
+      "publisher_domain": "www.click2houston.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "4d4c0644ac1d06ab5e9bbe1e28cc997ea61a8ac3",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNODQ4cy01R1ViRkR1RUctR2hFVDFmN2JFdVA3S0NTQTl3TG9maklIQWpreS15LTcwc2k4X09aZjVaQXF3ZUJ2VVRrakxkN19UTlRmX1FoNnhHekVublU2RkhiMFNrOTBVdmlCdHJueFJ3QjFtaXBQSTlENXg0bURrVEIzWkVtdDg?oc=5",
       "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting - The New York Times",
@@ -463,6 +1412,23 @@
       "image_is_thumbnail": false,
       "publisher": "The New York Times",
       "publisher_domain": "www.nytimes.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "4bbc15f75ea45e5f1123ec252f9f197e4ae8e9ba",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZl8takVvUExzVHE5WnNnbThXeUEwckhhTFh5aFhlY21nX2MtZFNFcEIyaEh6TFlSeDlLV2FDZU50MUxMRmNxS2I4eEJobmxvQ29xcy1BLVN3THBCWFFaUWlfcE5RcjRVOEgyNmRMWXJzcEx1RlVGZGNCXzEwZFNCb3dhTmVQd2FpUEJnbTNoaDFJeVpEN0NxOWcyYUtKb2NfVkVUWk5jSHNDRmJzdjNqQzNHTXY?oc=5",
+      "title": "New laws for New Yorkers to look out for in 2027 - Spectrum News",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T21:20:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Spectrum News",
+      "publisher_domain": "spectrumlocalnews.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -569,6 +1535,23 @@
       "summary_mine": null
     },
     {
+      "id": "bad91562714a485409d637aa6473d7a767f674f1",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaGxaa09BZUhZeExEWVJjVDFiZW5OV1FQZ0hoNmU1RkdkcnFnNzRCX0w5aXRmSnBVQW9wbU52U01DaHFQNkxkc0h1X2Z1N0pub3ZJaGVuNFQyWXNjMGFoNDhqRnBpdmd0WWZNZ181YTcybFM2MEhIY0pYOFMzOTlkbkxZSWlkMGc3TjBRdTQ4M1hzVTJ6OTdvNTdRX2Z3TXpkT2JTRHhGZmJjYU1lTVVKaDFHOWJpN2gzbmI5a3VfSWZXc3pvbnQ3SmctVWVTRkxCekFSQ1o2czlseVRQQ250b2dmTlZFd01GbzZKSmVPcm1HRkN3dWpoZ1laVEZTQQ?oc=5",
+      "title": "Sister of Burns shooting victim speaks out: \"Something doesn't make sense.\" - KATU",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T20:16:48Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "KATU",
+      "publisher_domain": "katu.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "01d214b6507d76ef05d828f87d5165c26ab2ebb2",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPckk0MFZMODNDNlZwREZFMm5TSVhVVE5RNnR6UG9fRTE4VTJXN3ZUTDc2VlRRU3pGUHVrLWRFMWw3Qlp4Q0QzcXZQQTNPRHRkRkRkZkNZMWtnaEVBeEZOa1k0QXBIUS1EbUMySmYxYm9JT2ZiZW5QWTQyakFVTXQyNDdrZ0N5eDlOX2dtSzIyak5XQXlOa0k0RFhiZlEwUmNlUmExeUwxa3N5d1RLcjFxcmNFNURPS1VVYzQ5dQ?oc=5",
       "title": "Cuba detains and harasses dissenters after US strike, rights groups say, fueling fear of a crackdown - AP News",
@@ -636,6 +1619,40 @@
       "image_is_thumbnail": false,
       "publisher": "Politico",
       "publisher_domain": "www.politico.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "ed6d228f03b0201aece7edd007b86362ed428175",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ0pxWW9OT09UeWNrMlZkQTdULVYxallURDBGeWJqS0ZYY3RFVlFBTzFnVWgzWkpESkpuaHhPdVBnejNiUDJvNXVfcVkxbXJjaDU0ekM5dGswU29jSUEwcXJfMnFieldVeDA3VWVhMElQaXdGZ0ozX2FlUHVzQ01BNXlR?oc=5",
+      "title": "Highway 50 closes over Tahoe's Echo Summit, no estimated time of reopening - SFGATE",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T19:51:21Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "SFGATE",
+      "publisher_domain": "www.sfgate.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "ec21a52ebb4ae3fa7ff549e48c756b813193e363",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3NpSlExeFg0YUh1UWhPamR5QUNuOVQ0dG9HajVUaTZGbk5DN1FjNnU4ZTNyUGthak82NDNEc0RwRjVQVldmMjFfWmplYlRMblBGNEVqRUw4UXFER29ITTM0T3RtUHp6T2p6cjJMTGdiVVNOWnFBNVhuTzNWZ2ZUR1ZGdHRMVVFHV2tiSm92ZERJbWYtY2gyd3ZwdGgtY04tRkp6RnFVbXJkUQ?oc=5",
+      "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options - TWZ",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T19:27:05Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "TWZ",
+      "publisher_domain": "www.twz.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -784,7 +1801,7 @@
     {
       "id": "b5d546b14d137f8a2852dc70586c806181bc0f35",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWo1dm55SFJxR3NhZ09uSDJCOHZiN2Z3bFdSdjRmNGptRF83WDg4T0tEWlZrZ3B5RXhzR3BmRGl5T3VQRnpCRHhlMnRQNjhJSExTT2phcllLNWdFTngxTGZZZHEzdDJVN2VOX2tSRWVnalVDTzctYnMxcTNKTkN2QlpiSUs?oc=5",
-      "title": "Raft rescues needed as flooding turns Marin town into river - SFGATE",
+      "title": "Raft rescues needed as flooding turns downtown San Anselmo into river - SFGATE",
       "source_id": "gnews-us",
       "published": "2026-12-30T18:42:22Z",
       "topics": [
@@ -1050,6 +2067,23 @@
       "summary_mine": null
     },
     {
+      "id": "53b3cf49740496d948edeb80c622a1259547657b",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTE1rSHIwMGZVZXA4YjR2S2ZyN1laejIxTlJ6emo4T1VUNmhaU2c4dTNPNmlpY3IwZ29IVUJBRDJpNTRyX201ZmZwekY5ODFrRFlmOXVKRVktekRNMi1mSktSZW5SR0U3OWtFRUxCZWtuMmg3Tlppc0ktRUhqT0N3eW5YWXV4cHNxZGdXcThQOEd0NnpDd1kycll4ZlkwNndGRE1HWmJtS0VGNmUzZTNneFRQX0J4dmVhNVlhVmZ1TFZRbTB5Rzlz?oc=5",
+      "title": "Lawyer at elite US law firm WilmerHale worked for Chinese intelligence, lured US officials with sex: sources - New York Post",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T17:34:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "New York Post",
+      "publisher_domain": "nypost.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "c36ada73bfe5fec057bad442728d2573f9badfff",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXFNR1BrOUVSV0tYWTBWRW5rSW8tbEw2enhHem9PcFhpSlk3eEFYLTJKeXBoUEN5YmhDNnhNM3ZpYkRqWUp0VzhFSFA4RDNINmVOalJ3a1RyYUxNWlY3aDc5UElpYWpid2xFOWctaVczYUFfOWE1TVdtQUVPZWhRWHlOdmxwbFI3MUhpQmRXckZLSGtVMmlyY2dHZklFMWN3UlE?oc=5",
       "title": "Suspicious Polymarket bets hit big just before the US strike on Cuba - AP News",
@@ -1063,6 +2097,23 @@
       "image_is_thumbnail": false,
       "publisher": "AP News",
       "publisher_domain": "apnews.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "394827ce9030aec2194dec2d861e3a4bd168d71a",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDJwWmxheXJYSEFka05senlGakNVNGZ2LUVMN1FYeVY0TGo0N29hcVZwRTZmbVFIWFJ5ek1fc0w5TGZPOUIyZXJfZy1oS3I0VzBYcU9ObEJsMlRqTFpYNGFzaGFGa01XNmplYnpEMGZVU0RPT2VpVWRKYTVlT0c5WTM4SHNQenpQTUx5WnZ5OGNwZw?oc=5",
+      "title": "Deadly Sikh temple shooting stemmed from rivalry, religious leaders say - San Francisco Chronicle",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T17:16:11Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "San Francisco Chronicle",
+      "publisher_domain": "www.sfchronicle.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -1135,6 +2186,23 @@
       "image_is_thumbnail": false,
       "publisher": "CNN",
       "publisher_domain": "www.cnn.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "e46ab9c7ef9c07518aedca20be782c10bab2dc4c",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTk2WG5VX1JHRGt0cklDUGZUcm5SMWtKUFBQM3djYXJrcHFKTEJXYlR1WnB6NGFTLWVUcFpHelhER3dGNGl0SXRVZmYwV1RkOXVUdFBPcGIzNTFuOG5PR2t3R1F6ZTB5TkwxcUV1Vkh0YkRTZEhEb0RUWUF6b2V0Rm9jMHdrVW1SMTFFRFQ3TG1qRE0?oc=5",
+      "title": "Judge Threatens to Rein In Natalie Harp’s Truth Social Posts - The Daily Beast",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T16:57:16Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The Daily Beast",
+      "publisher_domain": "www.thedailybeast.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -1575,6 +2643,23 @@
       "summary_mine": null
     },
     {
+      "id": "728023a04979eb05ab7a44ce4bac16356041442d",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGdxcVNjb0FHV292OFdYMFV1SkFuSTdmNkdIMGxWQ1ZuT3JkYmRCTTNnZUk0cUdIQzAxWGtnSTlZVjlOaWVycGtnX19RVWwzb3RxYUlVcElxYmpaX3RCVVo5STBEOTltc25Pdi12WWk0a1pZM1UzV1FxdDNsTHJnMTM2dEM4d0xTamVxU1BDTQ?oc=5",
+      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats - The Guardian",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T15:37:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "The Guardian",
+      "publisher_domain": "www.theguardian.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "2dc39b93fbc6e10b72ae6042436cf90e342c1c1f",
       "url": "https://wccftech.com/savemyframes-is-a-free-pc-gaming-optimization-hub-that-helps-you-boost-fps-without-sacrificing-visual-quality/",
       "title": "SaveMyFrames Is a Free PC Gaming Optimization Hub That Helps You Boost FPS Without Sacrificing Visual Quality",
@@ -1771,6 +2856,23 @@
       "publisher_domain": null,
       "image_tried_at": "2026-12-30T18:38:05Z",
       "image_attempts": 1,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "33e355399d4e867074cda1d66666705a2616ad64",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VVHdZdzRMTmZpZ0s0NjJNejhqNXV2SGZBVkZxby1oYjNfWkhwNzZiUVhsUENXd0I3MFM1MmQwQTZ4UkY4UkRQaUJyZG9qcUZtS01rRlpMczZweUpCWl9EaExwb1pvZU1QN1BDY0d2TEdDMWZG?oc=5",
+      "title": "Snap joins Meta in striking historic social media settlement over child safety - Axios",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T14:32:50Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Axios",
+      "publisher_domain": "www.axios.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -2480,6 +3582,23 @@
       "summary_mine": null
     },
     {
+      "id": "6d0754aad4bec31ef6180aa788050b14f0b825eb",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeDNqN0NFNTNuRUlPeTdxZDJpRmRTM1UtYXk1TjFDNEU2ZXZaaVR4S1NiNlJZYlBiMXV0OGd2T3VKWFlQWXVNZTc2ZUJIR1B0eDB4MVlpa0RCOHFaMkJXZjR1TFZOR3E1UURtM0ZENUV1UWRoN2VnbWt0ZXVlN1ZmNTlBTHcwbThDN0dKYjI4ZzVSNlFJdUhfWGgzSGdZVk1tYTJlaE5PbFhxYTB1d1N1SnpJd1kwWUI3N09OQ1ZDQmJrRWZLZkIzQWJkU1k3dlpwTEktS3Uyci1VZkhvQ0p1QWtuZFppSVpya19zajdlRTDSAYQCQVVfeXFMTVNWWmoxNTNNa1B5VVhldXgtVVVQMjBELWhraHloSDRQQ2ZvWm50RTBNMWo1RHY5akxWYXk5ZmNRekw1TEU4eVR0NHpMdVF1U1M0RzFzZl9XUHpqZ3g0dlFibGw2M3RkTjE0Wlo4azJNTE16T0xGN1lDc1U5eXNTM2pJRXpyZWowU0N4emNtaElSUkxHb1dNUzVsUlZxaVZXWE52T3RWMVcwNHV0aHd2M0JhRk9NZTVuNlRheWVNOFRxM193Sm02ZUExMU55bmE2VjJ5X0d5endTUmljemtBTjhnV0Rrbk9nS0RPYWxKTzZaT3Bfa20tbVRwalN3LU9ZOGViaXE?oc=5",
+      "title": "Jonesboro Mayor Donya Sartor faces three felony warrants for alleged evidence tampering - WSB-TV",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T11:49:40Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "WSB-TV",
+      "publisher_domain": "www.wsbtv.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "cc7efc3bba1affadbe735d587ba98aab8ff9503e",
       "url": "https://dailygalaxy.com/2026/12/german-company-sold-egyptian-mummy-powder/",
       "title": "In 1924, a German Pharmaceutical Giant Was Still Selling Powdered Egyptian Mummy as Medicine, for 12 Gold Marks a Kilogram",
@@ -2641,8 +3760,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-30T11:02:54Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -2768,8 +3887,8 @@
       "image_is_thumbnail": true,
       "publisher": null,
       "publisher_domain": null,
-      "image_tried_at": "2026-12-30T11:02:54Z",
-      "image_attempts": 1,
+      "image_tried_at": "2026-12-31T15:12:51Z",
+      "image_attempts": 2,
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -2809,9 +3928,43 @@
       "summary_mine": null
     },
     {
+      "id": "b2caaeb7edcaba5c2e2877b1a618b6c004d5fe96",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OSXhwbEV1N0w0Zmw5ZjhWbXVPYVhHXzJrSmttdGg4OC1nOUlaVlB4eUNPbTBEdklYcHl6WVgtUW03aXRkdjhJYlJGX3R1TDgzQUhVNFFwV1ZGdGREbzA3UkpFSHY1UWZSaFg2c0VicE4wRUI1ZmtqbVlITQ?oc=5",
+      "title": "‘2028 makes people nervous’: Republicans brace for an uphill fight to keep the White House - MS NOW",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T10:00:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "MS NOW",
+      "publisher_domain": "www.ms.now",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
       "id": "6ea4df0609930c582166833850142e00a9bdf929",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS1JEd1g0THFTNVhMbmRhYy1WZHNKUHlQMDZHaUhxR0ZObGpaT29rSGt3YXd1QVhlWWhYQlFpYkUyeXM0c2hiclFhM3FQSDNYOXBtTFY2b2lVdzV6RWlrc0N2TDJidTljY0lTSDRMOUtaR1Jqb3AtNi12cHFPVlp2LWN5MW5ONUxfV2JVeGNWRFM2SXhscXZ1RzVR?oc=5",
       "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve - NPR",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T10:00:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "NPR",
+      "publisher_domain": "www.npr.org",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "349f101aaeecc16e7d985dc36e54aba5a2527251",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZaUsyU2JXUGJVSGFuWlRlQ19COW5DOXdtRGFEOXFNLTU3QUQ1YjdVY2VOOHpXSlE3ZGVvaUx5NXpQRzZQMk5YQWVXS2xELUpuTjBFdVVKODlFaFM1Y3BXMGF1YXh2TVhHR1Z5YnAxanFyYTVWZ21oNlh3?oc=5",
+      "title": "8 things that inspire optimism as we head into 2027 - NPR",
       "source_id": "gnews-us",
       "published": "2026-12-30T10:00:00Z",
       "topics": [
@@ -2929,6 +4082,23 @@
       "image_is_thumbnail": false,
       "publisher": null,
       "publisher_domain": null,
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "6a1eaa8bfb75c81d059e5d72288bfa53f079a062",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUhQblltS0NCSjQ1V0hkaTIwTXF3SEZNdzAtYVMzZEhRdUdtanlIZld6NWVGeTFMcF9hRW1YVHNTZldBNWpLaDRmcl96TDVmQUtoUlEyMS1MaFMyWlNVbDZiZGNpVVoxSFlLZ29hbHNLdXFOWnlxYWlvNHoycjBqd19uaWhBSk1qTTM2aE56SjZxYm9QM1k5Qg?oc=5",
+      "title": "Flooding closes roads in Redwood City, San Carlos - Redwood City Pulse",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T07:06:17Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Redwood City Pulse",
+      "publisher_domain": "www.rwcpulse.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -3051,6 +4221,23 @@
       "image_is_thumbnail": false,
       "publisher": "USA Today",
       "publisher_domain": "www.usatoday.com",
+      "summary_neutral": null,
+      "summary_mine": null
+    },
+    {
+      "id": "420bf62a8192bfc5b776ba4674cc59c4580cacc5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeEMzU0Rib25yZzdWQVl6YzFaejVtSC1Bc2JWcXFCZVNBSTNUWTNMdC1WM01XdjdYR3FOa1d2dzFKNVpmUHJjVXJEaUR2czhFU2UtV0xSaHF3aHFzeFJSOFp3UGdMb2R4eEFIVnZJNWZuMU41MXVPdk5qTnVONmJZb0RFekk5Z3lTZ010dzZzV0txLVhDMEpDczlUWTFGOGRuYUhqZtIBuAFBVV95cUxNM2UxU0MzY0VwQlFzQWNtLWxzLXZ4MVlpdGhrUG9LSkl4aGVJUktGR3hTUk8tQlRkdkZoZVExanlvN0RQSG0xaUprVEtPZ2FhbDIwa0NlWjYyU1Ztb2g5T3ZLWFd3N2tVZTkwQ0MxSk1uRWVjbTYzV1o4aWxsZnl6cl9KRGZXUEtob1ZNNnd5TmlrVXpaNEVuXzBDRUl5R1hJcHlGeHpkUGV2MXVLYTVRTnQwYkxvQ3Zt?oc=5",
+      "title": "Car travels nearly length of Hobby Lobby in crash; 3 treated at hospital - Action News 5",
+      "source_id": "gnews-us",
+      "published": "2026-12-30T02:44:00Z",
+      "topics": [
+        "us"
+      ],
+      "excerpt": "",
+      "image": null,
+      "image_is_thumbnail": false,
+      "publisher": "Action News 5",
+      "publisher_domain": "www.actionnews5.com",
       "summary_neutral": null,
       "summary_mine": null
     },
@@ -7719,1240 +8906,6 @@
       "publisher_domain": null,
       "image_tried_at": "2026-12-30T03:21:39Z",
       "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "349e4aaffa4476c6f588bd14ef36ba1083bf7974",
-      "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
-      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "source_id": "physorg",
-      "published": "2026-12-28T19:00:04Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and collected the photons it emitted. This fluorescence makes it possible to measure the ion's motional frequen",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/stability-of-liquid-he.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-30T03:21:39Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "688676ea67ae3c9db5db1e97af43eab0e71ac111",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0o4Ym5BbEJHLWtnbzhGanZsMHZMMXA1SHN1UHlGMm1takl5MHlMNXRWMTV5REhYTHplOXVTdS1HZTBfcHRGVE1GTTJ0bDJkajZhTTRQZzhXWHN6VV9jRUpkeXdWSTBTTWRyMzBFZjVuTE13RWR3VjlrTmNZYkhJRFZSblo0MnBWRXd1cEh0bw?oc=5",
-      "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\" - CBS News",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T18:56:40Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "CBS News",
-      "publisher_domain": "www.cbsnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "0a2ed3daf3284e91c234dd4102e28323293de9a0",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemVoYVR3akdlU3liRDBQWUNkQm9jMVNPZkw1UU1NbFpvLTlCenF2SlJYWUVXRGRDSzU5a3lKOFRHYVZHUVpSQWx6dU5ZVmRpYzlkRnNsTGdEZ0RHaVdBTmowWlRkMjd5V3JIaW5OLUNBSEU5ZW1zZEFGeGNvTUJsR2NlYw?oc=5",
-      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects - The New York Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T18:52:58Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "955bdcce9e8a9500a22ac68a72ed8f81213d8502",
-      "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
-      "title": "Color by numbers: A simple formula predicts how dyes absorb light",
-      "source_id": "physorg",
-      "published": "2026-12-28T18:40:03Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make the search for useful new dyes much faster.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/color-by-numbers-a-sim.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-30T03:21:39Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "260d584c20af18b495756152d297241e29545549",
-      "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
-      "title": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
-      "source_id": "physorg",
-      "published": "2026-12-28T18:40:01Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through the analysis of dental wear in two fossil populations of vervet monkeys (cf. Chlorocebus) from the Middle Awash region of Ethiopia, highlighting the potential of combining different dental analytical tec",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dental-wear-reveals-ne.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-30T03:21:39Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "f9953106f95595f04fda1dc19e97d29731d08948",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkNUbmcwN3MwUDdveTM3SlF3aFgxZGgtcFVJS3ZCWGM2blpfeWoyYk1GMFNuMWJ1WW9wRGxsdzNoM2ZkN1BMV085S0JsN0lJWWUwM200UjRlaGZQb2o5YUk2VGRwakI1YUhHOHVhTlZqWVl3al9ES2NGUVZpZzd5X0xPZGVjbmNoal91N2xQdWExQdIBlwFBVV95cUxPMHJoeUhIM2d2eEZtY0M3eGhON0dJdkZwOHFENGtlQ2RpOXp1dDdaVnVNOFpudUFoQk5DTnpRcVBIcFBuWVN0S1VPRXRYa0plYlU0d0dwY2ozLUxJd3R2cXFQSVA4QXgzQUNOcTFmdVpBWFNLYktSMUlzclY4QXZMUzY4b185bGRKdFpmS0VjOGg3RWZHWEdV?oc=5",
-      "title": "Georgia Supreme Court pauses order overturning state House Democrat’s victory - The Hill",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T18:40:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The Hill",
-      "publisher_domain": "thehill.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "624ebf551fa3193a4137185431267ce631ccba79",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVW1vTzhNdlBaUEV6UUVvdkNNVURWUXBCUVgzNER0ZU5CRTN5Q0VDMi1vLVd1U05LaFhVdEc0SFY3cXljVk1ubXpJTnc2RmZvVlcyWFVOWHJ4YmJ1ejZCSEZHYUtOVG83N3l6YzNPYTAzdGtNaDBzWkl2cHpHU1lDeFUteGQ2Sk9lNWpOZFRVNjlEMWRuVklvWHBRdmUyR0dLQmdzZ3dzbE5TeW1WMEFwdjUwQWczalNHS05nNWU5NzQyLU5mdkRDWFZLSzRralhUVXc?oc=5",
-      "title": "Bomb cyclone hammers mid-Atlantic and Northeast with snow, flooding and power outages - AccuWeather",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T18:32:50Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "AccuWeather",
-      "publisher_domain": "www.accuweather.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "54bdfb6aed89c1f830e0a3c524359f8a4ec13ec9",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbU5sRWYwZ1MxbV9aakczRW54alVHbDNkZWlmbWoxSU1ScGRtcl9rU1cyVmdOUTRLQ2Q2eThabEczcjZIX3lPV0hrZEx0cG1xeWl1UGdXUjE4UWQySThkVFhMaTJfdThBVnVkNTA2NXo3b3BIbEhidmR1ejlvRDdoZE9TSDVkMnBGQXVPQW5aakdKaTM5d19jaE5IcFFOSlJMSFFRZGVxaUhZd1ppaDk3eGRZc0xvelNydUEw?oc=5",
-      "title": "AI guardrails and pet-custody disputes top list of new laws taking effect in states - PBS",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T18:31:50Z",
-      "topics": [
-        "ai",
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "PBS",
-      "publisher_domain": "www.pbs.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "17ea0fe88e214ae7df8dba861f535f83f47c64d0",
-      "url": "https://wccftech.com/ghost-of-yotei-unofficial-pc-port-dlss-ray-tracing-frame-generation/",
-      "title": "Ghost of Yōtei’s Unofficial PC Port Is Out Now, Featuring NVIDIA DLSS, Hardware Ray Tracing and Frame Generation via Modder alielmorsy’s KytyPS5-Based Build",
-      "source_id": "wccftech",
-      "published": "2026-12-28T18:30:00Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Sucker Punch's Ghost of Yōtei was possibly the very first PlayStation exclusive to have its already planned PC port cut due to Sony's multiplatform policy change, but now a modder has released an unofficial port. Ghost of Tsushima: Director's Cut, a definitive version of the previous entry in the open world franchise, launched for PC on May 16, 2024, having been ported to the platform by specialis",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Ghost-of-Yotei-Art-HD-1456x819.jpeg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "216820b9c5e54e3c7ac5f2865d75f2db64cdc793",
-      "url": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
-      "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
-      "source_id": "physorg",
-      "published": "2026-12-28T18:20:04Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial transfer RNAs (tRNAs) of budding yeast. The study, published in Nature Communications, shows that these modifications change selectively in response to limited metabolite supply and heat stress.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-complete-trna-modifi.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "f3e11350243b1e41b0a74142867198f073ed630a",
-      "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
-      "title": "Open global sound library captures the buzz of 53 mosquito species",
-      "source_id": "physorg",
-      "published": "2026-12-28T18:20:01Z",
-      "topics": [
-        "ai",
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used to detect mosquitoes and identify their species. These technologies can use either photos (of whole mosquitoes or their wings) or, interestingly, sounds. However, AI models require ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-open-global-dataset.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "a04086380deeddfb585882ecb44f40aee163c762",
-      "url": "https://wccftech.com/lucky-gamer-christmas-gift-4tb-wd-black-sn850x-sentinels-signed/",
-      "title": "Lucky Gamer Gets One Of The Best Christmas Gifts Of 2026; A 4TB WD_BLACK SN850X NVMe SSD, With A Box Signed By VALORANT E-Sports Team Sentinels",
-      "source_id": "wccftech",
-      "published": "2026-12-28T18:17:10Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "The Christmas season brings out the generosity in nearly all of us, but the DRAM crisis has guaranteed that only a handful will purchase expensive memory kits or SSDs, let alone gift them to someone, but here’s one instance that might surprise you. Not only did one individual get gifted a brand-new 4TB WD_BLACK SN850X NVMe SSD, but the black retail box had autographs from the Sentinels e-sports ro",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/WD_BLACK-SN850X-with-4TB-capacity-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "e2cc49a1b60b7c32d1c20a771f5e5c3ef17329f9",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sNDNyekIyNWZtdGlXNnNja29zZmlOQkNudXZhc1pqTUlGazBwS19NMXpyQzQ1WlhzX2ZET2s4dlFEV2FqdDZyYUdjUGJRZWFHUXdaTUd4a19pcEpqU3dkT1FQbmtGVlNY?oc=5",
-      "title": "‘It's About the Corruption’: Chris Murphy Dismantles Trump's Justifications for Illegal Cuba Attack - Common Dreams",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T18:05:10Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Common Dreams",
-      "publisher_domain": "www.commondreams.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b60ef01555e75952991367bd09af82b0960a670d",
-      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-      "source_id": "physorg",
-      "published": "2026-12-28T18:00:06Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in space at infrared wavelengths.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-infrared-detecti.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "26fc75b321863a509483c42aa42c3fed15513c43",
-      "url": "https://phys.org/news/2026-12-house-airborne-chemicals-small.html",
-      "title": "Some house paints can release airborne 'forever chemicals,' small study finds",
-      "source_id": "physorg",
-      "published": "2026-12-28T18:00:04Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Volatile organic compounds (VOCs) evaporate into the air from drying paint, even when it's labeled \"low VOC\" or \"zero VOC.\" Some house paints contain PFAS and other fluorinated compounds because these substances can help create smooth or glossy finishes. \"Considering how widely paints are used in indoor environments, we became interested in investigating whether these materials could release fluor",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/some-house-paints-can.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "c0282f30a197a52245287a1d7ac07a697a9575ab",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEdNUVNweXhRdXhVNkhxYjU2c0lzS1o2aW11TUtCQUVaQkc3dGVuc3VYcUdRaWJCd2ZlMHdnT1dmV0dtVE94Y0lzSDNYS3JNNG0zMGVubzB1SVFlUmNlYnNpNGlDX2l5Wm5nOFJqaV92SU10eDBIWWIyOWNEa0otYkVrYnRTY3k0N056NUgxcHd1V1VWVE1uZ1o0UWtYQUZKSXc?oc=5",
-      "title": "The Key Power Players in Cuban Leadership - Bloomberg.com",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:56:53Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Bloomberg.com",
-      "publisher_domain": "www.bloomberg.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "c69ad8d603d2a841071fb515d90ecc34fd09f631",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0J0SUJXR3FVTkVpdkpBRV9kbFNTU01kLVg0cnNUcHp2RDc4SkR6QTZfdFRDRTlGdERuYjE3cXZOdXZzTW1WQzdOdkl4T3F6QVctQlRQQ1J0UFlTamV4Q3pRRWlJd1VXREstdjlEbFI0R2NubWhMUGpwVGV1UnV4cGw0OFpYQWstUWgzdlJMVkZIY1AtTGVxVno4RFlSeTFpMXMwUEJ3VGVsdklCMzcyRGZ6VDNBQQ?oc=5",
-      "title": "Powerful nor’easter threatens 60 million with floods and high winds on East Coast - NBC News",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:56:15Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC News",
-      "publisher_domain": "www.nbcnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d64accc99474264f4b8c3cfb3bb17b035b066b99",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2h4Ym10MGIwdkpESVdmU2hpMXdmaEVtMkZkaHBCTFdHR2pqWWJYOGJ1dGFRSXNZTUZua082b2ZvRlQ1MWc3UVdBbllpTENQbTYtZ2RySWVDSjQzS3E0eVBkNnp6bnZRZThRaHVQb0o4dWZaeTdtLVAtR0MtSjU5VnEtNnRWWXdTNWVzTw?oc=5",
-      "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program - The New York Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:56:03Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "ae8214dd7ee920fc04e4d1921989d348faf1ff8e",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVYyUFhDYng4b1NpVjFySTZfd01nbURHbnpKSXRRVEZ0N0w3d3F1NU5wX0RwWGdYeUx0SGFWYWw1WFQyRWtaUnQ2UzR6NDFUNG1XUTlzMWVJdlVDZE5mTjJ2eDBzYkRJdkg0Q2V0ZVQ0VXY3dVY5ckxFWTdwd0FTZlc1enpLTXpiLUM2dHlzN19CYlZrd2c?oc=5",
-      "title": "Woman stabbed 17 times at Altamonte Mall by man she had protection order against - WESH",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:55:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WESH",
-      "publisher_domain": "www.wesh.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d100e82ed2641d63709f463677ea5293cd7d37ff",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVVnR2ZKdlVrbVBhV2xTaVVONlQ1bVlWS1lxWGlQUTc3S1MtSXBmOC1aZ004NnBjY0xUMzIzS3JWVW5KWUFkdnRRaXNOQW9xdnR4MHB0N3NPbFN4ZkcyUXNMMkFIbnk1ZFhmZnpSRS1WUHoyYXdUNG95UHlyUDlwdFdjY2NTdmhudnJmbl9zeGREQlpTc1BWN3RpZnNZakhFd0NqZmtnSEFtcDgzanBldzNJaWJkYnkxYV9heVB2YWpNWl92RUZr?oc=5",
-      "title": "Man charged in stolen tractor-trailer chase spanning multiple East Tennessee counties appears in court - WVLT",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:46:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WVLT",
-      "publisher_domain": "www.wvlt.tv",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "dcaced205a1367c5ab4010024fa841e0b6893711",
-      "url": "https://dailygalaxy.com/2026/12/the-moon-appeared-have-glowing-companions/",
-      "title": "The Moon Appeared to Have Glowing Companions in a Stunning Display Captured in Canada",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-28T17:45:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "An extraordinary photograph captured in Canada reveals how tiny atmospheric ice crystals can transform the familiar appearance of the Moon.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/The-Moon-Appeared-to-Have-Glowing-Companions-in-a-Stunning-Display-Captured-in-Canada-scaled-1.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "2aa8129ebe724a9433b46ec7f49890522b1620f0",
-      "url": "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html",
-      "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
-      "source_id": "physorg",
-      "published": "2026-12-28T17:40:06Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is essential for proper cell function, known as RNA polymerase III, recovers when it becomes stalled during the process of transcribing the genetic information contained in DNA. The study has been published in the journal Natu",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/csic-researchers-visua.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d3037fea5f3d905aa8feb77cf580e7a6fb27a386",
-      "url": "https://wccftech.com/wccftechs-best-horror-games-of-2026-new-and-returning-nightmares-for-some-bone-chilling-fun/",
-      "title": "Wccftech’s Best Horror Games of 2026 – New and Returning Nightmares for Some Bone-Chilling Fun",
-      "source_id": "wccftech",
-      "published": "2026-12-28T17:30:00Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "A year when new entries in the Resident Evil and Silent Hill series launch is a year when the horror genre thrives, yet 2026 would have been notable even if that weren't the case. With a remake of a beloved niche survival-horror game, the return of a studio that defined a new era for co-op horror, and the long-awaited gaming debut of a classic horror franchise, 2026 had something to offer every ho",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Wccftech-Best-Horror-Games-of-2026-1456x820.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "bebabc89f7b56ca5efa4a78feb4932f701cb0ed7",
-      "url": "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html",
-      "title": "Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry",
-      "source_id": "physorg",
-      "published": "2026-12-28T17:20:03Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized by the distinct molecular composition of its inner and outer layers. The outer layer is rich in phosphatidylcholine (PC) and sphingolipids, while the cytoplasm-facing inner layer has more phosphatidylserine (PS) and phosph",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/membrane-insertable-pe.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3ad6ede22b66bf692aa6c0da34f5efc05950b750",
-      "url": "https://www.discovermagazine.com/humans-may-be-able-to-hear-the-gravitational-waves-produced-by-merging-black-holes-50187",
-      "title": "Humans May Be Able to Hear the Gravitational Waves Produced by Merging Black Holes",
-      "source_id": "discover",
-      "published": "2026-12-28T17:16:00Z",
-      "topics": [
-        "vesolje",
-        "znanost"
-      ],
-      "excerpt": "Learn how gravitational waves are not exactly beyond our senses.",
-      "image": "https://cdn.discovermagazine.com/assets/image/61368/gravitational-waves-t.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3689645162da2128d2323b550ba652078c87afe8",
-      "url": "https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html",
-      "title": "New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules",
-      "source_id": "physorg",
-      "published": "2026-12-28T17:13:00Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Viral infections and host antiviral immunity are locked in a continuous and complex battle. How viruses deploy diverse strategies to evade host antiviral defenses is a fundamental question in virology. Stress granules (SGs) are dynamic cytoplasmic assemblies composed of RNA, translation initiation factors and various RNA-binding proteins, and recent studies have highlighted their important roles i",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/microscope.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d0defc0d5948015c81893d42d766faa6c67fc74d",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CQjNmNlYxOXgzc255ZWFUbncySjEtSGs4SmFJZmdoUmp0WGl1cUVzSEY2RjMzQS1QLWQwSVFCTE4xVXlZMk1UVWMyYWxGWl8zMi0tUkxFb1YtSGpieldKeHF0XzJIUDM2T1pVQ2x3cEU?oc=5",
-      "title": "Vance was not heavily involved in planning or execution of Cuba operation, sources say - CBS News",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:08:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "CBS News",
-      "publisher_domain": "www.cbsnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "6cf12b8c903ecd53d1e6a72ee05304feac4670fa",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRW4ybXRJY09JTnNKX2Q5QUY1UnV1UE5VbkZmLVIwbG4zVmY5RWVpc3F6bWpiZEJzX0V3LU41MU1zU1RRdERpX2RRZW5jMGo2bV95b2pIckVPVGMxWkVVN2JIUDNSMExZVURJZEF5VkVOc1FrTDVrRXMxSHEtYVVBTXMxMndMc3p2YmhmNUpsWDJuTF9CTm13ZzJhRVpUb0hIR0RvaTBKeUQwTEdLUjVoMm9MUTczZ1VTOFhZZi0wV3lYdl9kejgtSA?oc=5",
-      "title": "16-year-old girl fatally stabs father on Christmas in argument over cell phone: Cops - Syracuse.com",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:06:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Syracuse.com",
-      "publisher_domain": "www.syracuse.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "635e65267f3cdb326cad7d7be4a20081935e7b77",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3RJdTJwczFtMUtGMzd3aHV4MzVERnFpWUpFb3FhMXhzVTBqa1hFb2puRjhGenRablRHbUNGbS1NeEpBVzQtTlNKLXQySi1aeW0xcjFhV2xtQ2pZVC15aHUyQkFzbXUzd1g0Y1hCYzhXRGVQLXV5S0RuNnpYaEFPb3dfR1ROc19TNnpEUmh3dGlyWXc?oc=5",
-      "title": "Nancy Guthrie’s daughter and son-in-law speaks on missing case for first time: ‘There’s no end in sight’ - The Guardian",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:01:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The Guardian",
-      "publisher_domain": "www.theguardian.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "6bca95ab4a9d52fe31ab3f73fac5ed3039c6c65f",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdm1iM0pYa2V5RUh1cjJRNTg1Sm05QTRiUHZhSTZaeGlxYWhKenI0dFEyOFJlc2NpeDlnQ2kxZGotbks2dzBKZFVTZDlZSjFjSFVOX0M4blUyX2lFaWpEenBSaVlPX014cUtuak5BRG1qbXFlb1NQYlI3elczTkYtd01OOFJFd0ZNMnJhb0tUTW4wclV5MEFKUWxKdTQ0eE12dnhEal9DNURxUW_SAbABQVVfeXFMUDRYbGdjdHZWRUpDVUQ3MkdWc3RwZjVwMFVfbmtvS0ZERDdoaVBoMVVDWG5Wc0hPbHN4aG54cjVKcXFlWklfUzFpNkNUS3BKcjc1cE94RUFjeWVnZ0oxWThyOWJtLWZ6ZXlBZ0NYYWVVd0FmWnFybFZ2MHFkWlZ6OExmMkw0QXUwelFfb0d2aUYzaEtoSEV2N2UyQ1ZJM3l5OTJwUm03UklzZXFkdE55Wm4?oc=5",
-      "title": "St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life - FOX 13 Tampa Bay",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T17:00:35Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "FOX 13 Tampa Bay",
-      "publisher_domain": "www.fox13news.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "7c8f4e26503de5d99ec55f1a08c40d0673107c10",
-      "url": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
-      "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
-      "source_id": "physorg",
-      "published": "2026-12-28T17:00:05Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A systematic review of 60 studies on scaffold-free 3D biological constructs found that almost half did not quantitatively analyze all the imaging ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extracting-more-inform-2.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "1ec12e32fc7cdded76c577e3368631e16d46973f",
-      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
-      "title": "New technology enables gut bacteria to record environmental changes in their DNA",
-      "source_id": "physorg",
-      "published": "2026-12-28T17:00:03Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfully reconstructed past events in the gut using fecal samples alone. The technology could open new aven",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-technol.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "535441e6bf763b966a374e7e44e2b73e65116fe2",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUw1ajRhX1hLSnRDa3VoQnhVRklPRzlFNDZRaHZhNmhUbWlvcVV1Vk9DZF94b2ZOTGtxSUliN0NlX1JMaXc4bFo3azNPWmZfSUt0YzVseEZzdkl3WjJNRmdWY0dpd3VSa1Byc2RqdDRoeUkxa0RJT3pJd2pzVUxqZF9iQVB3dUNNQWNtM0tmUlhvMjZkWGVkTnNiLUgyOUZDTVHSAacBQVVfeXFMTlZBMF9PNmFwbGtLUXhhTkF2S2ltcHBkS2pQWk55V2hzblh4eUFzQklzdi1mVDlEOVpFSFNqck9OLW8ycElscHFOM2poMlhMM1lrcmRYTHdDcmx0WjNici1udDhIckYxOW9UdzA3TkdqX0pHSm9hNTh1YVZmNlpaRVM1TTZxMFBzV3dMWDJoSG0yckpZeEtTcFNRYmNmUkFwVHJraGhKWDQ?oc=5",
-      "title": "Georgia Supreme Court pauses David Dillie election disqualification - FOX 5 Atlanta",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:54:20Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "FOX 5 Atlanta",
-      "publisher_domain": "www.fox5atlanta.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "aea31ecc2c9ae7f2f8264e2e11ffd96f92c9acf8",
-      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
-      "source_id": "marktechpost",
-      "published": "2026-12-28T16:51:35Z",
-      "topics": [
-        "ai"
-      ],
-      "excerpt": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "8112a299167d5316aa95cab83af34a6cb29446e2",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGNLWmxGVXNTOWVYZWYtMTNZNlJqUktSSlJqczdvNEZCSFI3aS1YMC1odDJYU1FOamp4Q21IbFFVRHc5Nm5UMEh4bTFCaTMtVDRvenFqWmhiMDFDa2FrdzE3SzZUaVhuS3ZXTDBGdFQzMFZ3Y1dNb3UxNnZSc1pmakh0SWRpODZqOGRFcHRVa0d0MktkdFAtTGdMX1d1WWd0SnVUTXRpRTJRclZ1UjhqeDNYZ0xMUEx6bWx1NkhudXN2N3fSAcsBQVVfeXFMTmQzWjVINmFxdm1aN0pCaUMxMlljajJ3aEtFVlk0U1hrTkl4TFRjNEVHQ1hVZkJaSTZHdjliVG1WVXV0eURrYWJ0elN2TGRZcGdOX19YQ3owNFpMSkxHZm1VdFUtSVBybHhLTXdwZzRsNUx0d1pDaXhJUHEtUVp5alZMU2N1WGJmNkZRVjlwVWU1eHh2SFdiN2VQUGZCcTFoU2M5R01MQlJHRXJlamw5VlpUNlZmY3BFTVdGYVg3R0FseWJPYWU5MnU4elk?oc=5",
-      "title": "Woman dies after trying to save her pets during North Philly house fire - NBC10 Philadelphia",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:50:38Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC10 Philadelphia",
-      "publisher_domain": "www.nbcphiladelphia.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "f860dee14725b19cdecce06dfd8903b916a544cf",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEx6SEItVHJBckV4bFo1N0tKVFAwMDVGSVNYeE13elIya2ktdU11VkVWcnFOQjI1OTJpcWs3V004VkctMktzSjhmV3FVdEJocktncGtGYkZYOENsUTdpcV8tU2dXUkFuR08xZFpEb2V6cHo4aHJVeWVMWk9kNjl4WHJHekFzOVAyTW9WOXVhUHdxYlRGVDVmb3JONkFySXBrTWJrSQ?oc=5",
-      "title": "Heavy rain spreads across Maryland with strong wind gusts - WBAL-TV",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:48:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WBAL-TV",
-      "publisher_domain": "www.wbaltv.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "9abd95bf8be141e39292581fc7eda5ceb35e391a",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
-      "title": "Shooting at Northern California Sikh temple leaves 6 hospitalized - AP News",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:46:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "AP News",
-      "publisher_domain": "apnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b74304c5633111a1b82d11682ddeee443299a179",
-      "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
-      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
-      "source_id": "physorg",
-      "published": "2026-12-28T16:40:01Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS) has developed a gas adsorption crystallography method through three-dimensional electron diffraction (3D ED). The method enables the atomic-scale structural evolution of zeolites to be resolved at different gas pr",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-dimensional-elec.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3c31cb20b98bef78e3947d369bdab2f441b7caac",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJWMkNLMWJmLVNwMlp5cE5KTlJkOHFReHlScGpveHJnYUQtY0k5NGlHZUdRTTQyQ2FQSkFLVGxHX3VZWFRnTnpOa3ZUcWNET3RRa2k5X0RONldWMmk5Snp2YlViUzJGcU5fVjh5d1RsZ1A3MGExc3Q0dVRuLVZqQllHNE9JanZTMzQ3cDdmd3Nra3hKM1E?oc=5",
-      "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say - The New York Times",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:36:54Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "The New York Times",
-      "publisher_domain": "www.nytimes.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "96d88d6b1a2aa9ea1ef1d52d0efa029a15eb56a3",
-      "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
-      "title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off",
-      "source_id": "wccftech",
-      "published": "2026-12-28T16:32:01Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Despite Microsoft's unprecedented investments in artificial intelligence infrastructure, CEO Satya Nadella is questioning whether the industry's relentless pursuit of increasingly intelligent AI models will necessarily translate into a better society. The executive is also calling for stringent external controls over autonomous AI agents, including an emergency shutdown mechanism that authorized h",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Nadella-Feature-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "9dfa885d670fad8d8c81b68f6691c084e204e5f0",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-      "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg.com",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:28:17Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Bloomberg.com",
-      "publisher_domain": "www.bloomberg.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "73b27823e13608eeef802294376ce79da4122904",
-      "url": "https://wccftech.com/intel-xe4-druid-consumer-gaming-cards-wont-likely-see-a-launch/",
-      "title": "Prominent Leaker Says Intel’s Xe4 “Druid” Consumer Gaming Cards Planned For 2027 Won’t Likely See A Launch",
-      "source_id": "wccftech",
-      "published": "2026-12-28T16:26:14Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "It looks like not only Intel is skipping the Celestial dGPU series for the consumer market, but also the upcoming Druid series. Intel May Not Launch Xe4 Druid Gaming GPUs After All as Leaker Says \"The Gaming dGPU Market Sucks\" Earlier this year, Intel outlined the annual GPU development cadence, confirming Xe3P for 2026 and Xe \"Next,\" aka Xe4, for 2027. The company said the Xe Next, or Xe4, will p",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2025/12/Intel-Arc-Xe4-GPUs-1-1456x815.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "176b3b1cc76f6444fd2bef62396d4da9c9e9945b",
-      "url": "https://wccftech.com/square-enix-secret-of-mana-hd-2d-remaster-march-2027/",
-      "title": "Square Enix Remade Secret of Mana in 2018, but an Unofficial HD-2D Remaster Targeting March 2027 Looks Closer to the SNES Original",
-      "source_id": "wccftech",
-      "published": "2026-12-28T16:21:19Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Unlike Chrono Trigger and Xenogears, Square Enix did release a modern reimagining of Secret of Mana in 2018, but an unofficial HD-2D recompilation revealed on December 28, 2026, and targeting a March 2027 release is set to surpass it with its remade locations and 2D sprites faithful to the original Super Nintendo release. The new HD-2D project, developed with the help of AI and following the Chron",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Secret-of-Mana-HD2D-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "184a01840270d0b5d0b7a5224f1c6553ed53d04a",
-      "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
-      "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
-      "source_id": "physorg",
-      "published": "2026-12-28T16:20:04Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA receptor respond rapidly to GABA. The study involved Ehime University, Kindai University and Heinrich Heine University Düsseldorf and was pub",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/comparison-of-chloride.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "542f114806da0da8b74bee26e9fd7b831d594cba",
-      "url": "https://dailygalaxy.com/2026/12/turtle-shaped-bowl-flooded-caribbean-cave/",
-      "title": "Divers Found a Turtle-Shaped Bowl Deep Inside a Flooded Caribbean Cave, and Its Clay Reveals It Was Made Somewhere Else",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-28T16:15:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "When divers reached the end of a narrow passage in a flooded Caribbean cave, they found an ancient bowl waiting in shallow water. Bringing it out safely took great care, and restoring it took years. What was this vessel, and how did it end up there?",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Divers-Found-a-Turtle-Shaped-Bowl-Deep-Inside-a-Flooded-Caribbean-Cave-and-Its-Clay-Reveals-It-Was-Made-Somewhere-Else-scaled.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "2e924d1171665d5f6f43ce2829c3cd16755ab4e0",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUk5eVp0WFItSWY0RlRqQjhpV1JPTjdIYTRBMnhZWWZLWHF0ZjljX0xyckhTZkdRbWxIV0JEWHFYQThXWFQwcDQ0UVVFRUJScWk3YnYwbkhvZUpselpScjhOWS1PVDgtSHZkd3BBT1RuRG9rdzUydkxTb1RoTkJvMWI4dERwSEZBdUE?oc=5",
-      "title": "Dems vow to rein in Trump after ‘foolish and illegal’ Cuba strikes - Politico",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:06:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Politico",
-      "publisher_domain": "www.politico.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "64c2995b4e19a9ebf4d3d3cbeba3df43643f93c8",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjkzUFlBMmtjN2ptOUFMSzNWZllUeUpRdHRnQlluWmdkbUxraXZudkRZd01ET0pNZlFtYjBycjRxV3V1MjZuUHdPelpDSjZlUG9VbWdJZDV1RkZsMTVkZXFocUxlNmZva1JzTXEwVHEtZ0R2bjJSZjl3YU9ZSk1sWEJoTUt5RzBRQ0ZZeGs2TDBIa2VtOFplSzQ5WnBFM1VCT0o5OGpYNmFUcEN2VHQwcmd3MVliQdIBvgFBVV95cUxQZWU5eXhZZWhDcFpFUlV2RGZnWDFXZFZwbTVsSzIxbklyR1psMzRjUnBKX0lnVUh0V1I2RmJFdzNaamlydVNGc2x0TGF3cENSTHhwektiWG9jN0NzSEtDd3hxWWVrUFlhZ2puWk9pMzN0Mnk3RkpNZ28yNEw1bTFZVEQxWWdFWGttVnZXbUYzVG5Dd2MtQUVvNGRNOVItYkRSQzFGUldadmxRTVhqMkJqaUhaSldTU3pxVFpjcnln?oc=5",
-      "title": "Man charged in 1993 murder of teen at SEPTA station in Lansdale - NBC10 Philadelphia",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T16:05:36Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "NBC10 Philadelphia",
-      "publisher_domain": "www.nbcphiladelphia.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "45f64e770382863deea20eae5ab5bac674e4d805",
-      "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
-      "title": "Researchers identify protein switch in early human embryonic development",
-      "source_id": "physorg",
-      "published": "2026-12-28T16:00:01Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few embryos could develop beyond the eight-cell stage. The study, published in Developmental Cell on Dec. 24, was led by Professor Guo Fan from the Institute of Zoology of the Chinese A",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-p-18.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "0d8e3e80ae31c7f8fb7692d7d43cdde434d95453",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMTVtLUotMURrNGpRYVhxMmc0TlB2NTV5SV9peHl2aHJkcHN2Tk9YRUpZMS00U0J5QThQbG1DblRPZmhXVnhUZ2h1dDhkZmdpQUh5Sjhjak9CWEdQbUhVVGZKYUpfb1gwLUtrdW9xMEZKTXFCejdKTlZFakJFLVZxd2t1endub3kyaTRRclBLZGk4LXFXSU1lTnZjMnZ6NVM2ekdEamt6RGVZdnRuTlRDdXNPbk83TU9CaWZ0MXdxTWFEQUwwMXBzczdSSDZCOW5EZHdxQjlBQjNBUUZxUzJsbnpMdzZ5NGtmU1dkUC1jaWtUMGpJZUE4?oc=5",
-      "title": "Incoming Senate Foreign Relations Chair Says Rubio Alerted Him Before Attack - WSJ",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T15:56:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WSJ",
-      "publisher_domain": "www.wsj.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "6589afbe4027e9fa7647527af68890b9469060ba",
-      "url": "https://wccftech.com/modder-unlocks-additional-256-cuda-cores-on-nvidia-geforce-rtx-4080/",
-      "title": "NVIDIA GeForce RTX 4080 Gets 256 Extra CUDA Cores, Reaching 9,984, Through A Modder’s Unlock Without A Modified VBIOS",
-      "source_id": "wccftech",
-      "published": "2026-12-28T15:52:48Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "A modification performed by a Redditor reportedly enables two disabled Streaming Multiprocessors on the GeForce RTX 4080, bumping its CUDA core count to 9,984. Experimental GPU Modification Raises CUDA Core Count on GeForce RTX 4080 by 256, While a Similar 512-Core Unlock for RTX 4090 is Also Being Explored Redditor u/itscrss says he was successful in unlocking two additional SMs (Stream Multiproc",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/RTX-4080-CUDA-unlock-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "44bfc47b8de46865da3632f89255ad9d4cf8786e",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdEVtT19nWU92N182bzU1RW0tdWt6MWFhbFpBdlV3NHEyZXFiUkRwekt1Y2RhbWdCcy1kOVcweEFxMEhiTHdkMWZwWGNadGdVZGxMS1NtZEJwVnhwdDh4R05Wd2Z4MlRuT0dEY3RpR2VHdUFNaHpyVDRmM1VQM05mZy1UcEhEUzhVOVpUNmhGNS10VXNnRFJ5RWpOQlBkanJyODlqOWlIWkZCbEthQ3JOZklR0gHGAUFVX3lxTE4tRV9vM0RfdWVBNHhLcnJfc2ZpU1Z1UmJLXy00bXlFV0tZd2dZQW43RDJWT3FjRXF3VVZpR3NCT25zMWZOOHN1Y2RodnBKb1VCWjBLVURoaDZfNDJ0WWhlY3NKOTlaVEw3RHNqWjhVXzFoMGFqeDlNMzRZVWlIWjRCenh5QXJXYmltZGFnN2VZTE83am92QXUyQjBwZTBEUmM4cXdOanVHSFU5TkVRV2l5NlJxdGVrN2NBa2E2eUl4Vm5nQUI2QQ?oc=5",
-      "title": "‘Where did we go wrong?’ Wolfchase fight prompts officials to call for parental accountability, policy change - Action News 5",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T15:52:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Action News 5",
-      "publisher_domain": "www.actionnews5.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "d4ec01adac9ea73cdb41f1af16ebd7a47f3aece5",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1Rsdl9rakt0eXc2MC0tMlJ0YmJ0Y1c1RGJvSnR2Q0VmLU50a3ZYOWJBVThHd3R3cHdXaUdCZ21qR2xnV3VGVEhnSGRoc0pLTUpiMDk3V2xRWnhXTTlGOHJ0TE4xRUUwRUtPVkN2NEM5SEc3SWN3MFNtcnNjR3p3Snp4R0t5TVZSRzVaTGhaeWs0U1BabldlbUV5a0JXYkhhRXVRZS1MRlhFUQ?oc=5",
-      "title": "Here's why experts say the U.S. attack on Cuba violates international law - PBS",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T15:51:17Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "PBS",
-      "publisher_domain": "www.pbs.org",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "9ee3b483c9df20a02dff9a8ded627ac9fa63e3eb",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0hid2l4RVdxR3RBNGM3a053Q3FOcVlCeVJ1QmRLdENSOFcycTFzV2M1SXdWZkpKRUdFREQ1YVMwU05UR0RmR2gwSUlqUkIwZXhOX05PR2RkSWxsVEdLcldJa2lzZFJZUkhhM3c5eGZOSm9nOTdqOEU4NjI4bVFsS2R5eWtuaEE?oc=5",
-      "title": "Man found dead in Bellevue home after shooting call - KETV",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T15:50:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "KETV",
-      "publisher_domain": "www.ketv.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "94766a438a820d2f0b9affdba7a6e701ce7deedf",
-      "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
-      "title": "NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU",
-      "source_id": "wccftech",
-      "published": "2026-12-28T15:48:43Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "While modern graphics cards are increasingly being leveraged for workloads beyond gaming and AI, software compilation remains a predominantly CPU-driven task. However, an ambitious new open-source project called gpucc seeks to change that, demonstrating remarkable compilation speeds on NVIDIA's six-year-old GeForce RTX 3090. Experimental CUDA-Based C Compiler Delivers Up To 61x Faster Compilation ",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPUCC-Feature-1456x819.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "04bfa8ff4322ed6156fc8f709359c2870e0fbe0d",
-      "url": "https://dailygalaxy.com/2026/12/astronomers-have-found-a-way-to-see-fainter-stars-with-a-surprisingly-tiny-piece-of-glass/",
-      "title": "Astronomers Have Found A Way To See Fainter Stars With A Surprisingly Tiny Piece Of Glass",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-28T15:45:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "A remarkably small glass chip has achieved an astronomical feat that could change how scientists observe distant stars and their surroundings.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Astronomers-Have-Found-A-Way-To-See-Fainter-Stars-With-A-Surprisingly-Tiny-Piece-Of-Glass-scaled-1.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b1c276f5d938362f5cb4a1a7990d1524dd2078c7",
-      "url": "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html",
-      "title": "A guessing game hints at when children's pattern predictions become more adultlike",
-      "source_id": "physorg",
-      "published": "2026-12-28T15:40:03Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-moving-star-reveals.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "97d3194b5f9d649ef4e942089cf6e93061a12660",
-      "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-      "title": "Researchers propose a new method for detecting quantum coherence",
-      "source_id": "physorg",
-      "published": "2026-12-28T15:40:01Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation, but in practice, the process can be extremely resource-intensive.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-a-4.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "74aa43ebbb215b34fed1b89d0961fcf09d011d8d",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
-      "title": "Trump seeks to ban remittances from US to Somalia - Reuters",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T15:32:42Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Reuters",
-      "publisher_domain": "www.reuters.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "591d1873e40bfa229fbe42bbb7af25a36be7e476",
-      "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
-      "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
-      "source_id": "physorg",
-      "published": "2026-12-28T15:20:02Z",
-      "topics": [
-        "energija",
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the United States' demand for REEs. Yet the waste material from U.S. aluminum refineries is brimming with REEs. Researchers simply hadn't found a cost-effective way to extract them. But now, a new study published in Science repor",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/more-than-70-of-the-ra.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "6eb6de8c377b75dda28d7b329626017a94d32521",
-      "url": "https://dailygalaxy.com/2026/12/scientists-floating-robot-venus-clouds/",
-      "title": "Scientists Want to Send a Floating Robot Into Venus’ Clouds to Uncover the Planet’s Greatest Mysteries",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-28T15:15:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "An ambitious mission concept could send a floating robot into Venus’ atmosphere to investigate the planet’s mysterious past and potential habitability.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/Scientists-Want-to-Send-a-Floating-Robot-Into-Venus-Clouds-to-Uncover-the-Planets-Greatest-Mysteries-scaled-1.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "3bb3daea0d000bbfc8e61d93096e5fe6f16a310e",
-      "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
-      "title": "Scientists predict magnetic structure of materials for spintronics",
-      "source_id": "physorg",
-      "published": "2026-12-28T15:00:01Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space groups,\" the team proposed a two-step method to efficiently predict spins for electrons on complex crystalline lattices. Across a wide range of materials, their method predicted t",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-predict-mag.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "1f8113b9af9e974c84d4320126ed7a4e52a58d89",
-      "url": "https://www.discovermagazine.com/equipped-with-a-drill-and-crab-walking-abilities-the-rosalind-franklin-rover-could-help-search-for-life-on-mars-50129",
-      "title": "Equipped with a Drill and Crab-Walking Abilities, the Rosalind Franklin Rover Could Help Search for Life on Mars",
-      "source_id": "discover",
-      "published": "2026-12-28T15:00:00Z",
-      "topics": [
-        "vesolje",
-        "znanost"
-      ],
-      "excerpt": "Learn more about the Rosalind Franklin rover and how, after years of delays, it may finally have a launch date.",
-      "image": "https://cdn.discovermagazine.com/assets/image/61269/martian-rover-t.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "b9ad485d613bf4d8dac3b61d2cdc8e01ceeb03d9",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUE2OFB4UUtwUkhacjFvVmIwYlczVXBWdmRDOFNaTXlmc3pHUWNISkx2bzZqMGxaSEw4TjJoUDVQdmFjLTlYcnY4cjYtMEcwYnJaX25USGdLeXIwSGgwRzgxRVJtWnlJOFBOLWxXcEIwVU9RSXdHUEY0U0ZVZGRNZElKZjJSWW80ZDRmLWp1Zw?oc=5",
-      "title": "American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes - CBS News",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T14:58:00Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "CBS News",
-      "publisher_domain": "www.cbsnews.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "f1a7cf14e7d8014019599fc21db6324071cde65a",
-      "url": "https://dailygalaxy.com/2026/12/nasa-artemis-iii-rocket-to-the-launch-pad/",
-      "title": "NASA Rolls Out ‘Short Stack’ Artemis III Rocket To The Launch Pad For The First Time",
-      "source_id": "dailygalaxy",
-      "published": "2026-12-28T14:50:00Z",
-      "topics": [
-        "vesolje"
-      ],
-      "excerpt": "NASA's Artemis III rocket is heading to the launch pad in an unusual configuration ahead of a crucial engineering test.",
-      "image": "https://dailygalaxy.com/wp-content/uploads/2026/12/NASA-Rolls-Out-‘Short-Stack-Artemis-III-Rocket-To-The-Launch-Pad-For-The-First-Time-scaled-1.png",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "20fef762801c8d6c4f58ac735d6a180eeb2f6f33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-      "title": "Trump calls Taiwan part of China in social media post - Reuters",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T14:38:41Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "Reuters",
-      "publisher_domain": "www.reuters.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "55663b4c5af119aee5c955f5d3bb06314a792527",
-      "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
-      "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
-      "source_id": "physorg",
-      "published": "2026-12-28T14:32:59Z",
-      "topics": [
-        "fizika",
-        "vesolje"
-      ],
-      "excerpt": "In a new study led by Hiroto Yanagisawa of the University of Tokyo, astronomers spotted two faint little red dots just 150 parsecs (about 490 light-years) apart. Nicknamed \"Red Eyes,\" the pair is located in a galaxy seen roughly 700 million years after the Big Bang. This was revealed through James Webb Space Telescope (JWST) observations of the pair's host galaxy, which was strongly magnified by a",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/red-eyes-two-faint-lit.jpg",
-      "image_is_thumbnail": true,
-      "publisher": null,
-      "publisher_domain": null,
-      "summary_neutral": null,
-      "summary_mine": null,
-      "image_tried_at": "2026-12-29T22:59:25Z",
-      "image_attempts": 2
-    },
-    {
-      "id": "f65936639ac7c7dca16a77c0582483648e94b0ae",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVRscDBsM0hWT25zRWxXYnVyRHpuNmxLdzM5YVN4Q2JCTUhBUG5tSk9UQzhaMUlVcHNfYzctaXdWVm9TYTVwTEZDbWNmT2VhRkQyZzltV1R3eTVKbzJLTUFobl9Zal9TLWdBM2R5VDlTd1Z3M0JoS2JOelgyajI5Q0dmMktWWk8ybjF3SHEzam1mMnZTd2NpbXpERUlrQdIBowFBVV95cUxPVWlsa2hHcDRObWdoRlBwVVlnRmFUcGdHVGdZRDk4ZnBzZjJ2SXZNVGsyQTBvbGVQSU1ZMDJlalNCY3FtVU5abTJFR3R3SGs0aXNGNkdjbm5wYklVeTE5cW4ydmZnTVpNbzdTclR3VVo2MDlXRno5cVRLWEhSUXRCNnBEWF9DZldPbHcyWmJreWtVSlI0RzRKZU9MdjlxZ0ZZZ0Zr?oc=5",
-      "title": "Flood Watches continue, roads closed as storm moves out - WPRI.com",
-      "source_id": "gnews-us",
-      "published": "2026-12-28T14:22:13Z",
-      "topics": [
-        "us"
-      ],
-      "excerpt": "",
-      "image": null,
-      "image_is_thumbnail": false,
-      "publisher": "WPRI.com",
-      "publisher_domain": "www.wpri.com",
-      "summary_neutral": null,
-      "summary_mine": null
-    },
-    {
-      "id": "16dcda05cadf88ce70f34fc491e87bcb1a86ca5e",
-      "url": "https://wccftech.com/metroid-prime-4-beyond-gets-a-new-native-pc-port-with-amd-fsr-4-uncapped-fps-and-ultrawide-support/",
-      "title": "Metroid Prime 4: Beyond Gets a New Native PC Port With AMD FSR 4, Uncapped FPS, and Ultrawide Support",
-      "source_id": "wccftech",
-      "published": "2026-12-28T14:21:28Z",
-      "topics": [
-        "ai",
-        "strojna-oprema"
-      ],
-      "excerpt": "Just over a year after its release exclusively for the Nintendo Switch and Switch 2, Metroid Prime 4: Beyond has received a new unofficial native PC port courtesy of developer NoWarning1337. Dubbed Prime4PC, the project introduces several modern PC gaming features, including AMD's machine learning-powered FSR 4 upscaling technology. Originally released on December 4, 2025, Metroid Prime 4: Beyond ",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Metroid-4-Beyond-Prime4PC-Feature-1456x729.jpg",
-      "image_is_thumbnail": false,
-      "publisher": null,
-      "publisher_domain": null,
       "summary_neutral": null,
       "summary_mine": null
     }
