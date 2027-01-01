@@ -1,16 +1,15 @@
 {
-  "checked_at": "2027-01-01T09:37:07Z",
+  "checked_at": "2027-01-01T17:53:30Z",
   "sources": [
     {
       "id": "nature",
-      "ok": true,
-      "count": 0,
-      "feed_url": "https://www.nature.com/nature.rss"
+      "ok": false,
+      "warning": "ValueError"
     },
     {
       "id": "sciam",
       "ok": true,
-      "count": 26,
+      "count": 24,
       "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
     },
     {
@@ -46,7 +45,7 @@
     {
       "id": "gnews-us",
       "ok": true,
-      "count": 50,
+      "count": 56,
       "feed_url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNRGxqTjNjd0VnVmxiaTFWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
     },
     {
