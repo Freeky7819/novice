@@ -1,11 +1,10 @@
 {
-  "checked_at": "2027-01-01T23:10:03Z",
+  "checked_at": "2027-01-02T03:36:01Z",
   "sources": [
     {
       "id": "nature",
-      "ok": true,
-      "count": 0,
-      "feed_url": "https://www.nature.com/nature.rss"
+      "ok": false,
+      "warning": "ValueError"
     },
     {
       "id": "sciam",
